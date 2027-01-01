@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Pembantu hak pekerja</title>
+<meta name="claude:search" content="Pembantu soal jawab undang-undang pekerjaan Malaysia dalam Bahasa Melayu dan Inggeris untuk pekerja swasta dan penjawat awam. Pilih tempat kerja, taip soalan, dan dapatkan jawapan dengan petikan seksyen yang disemak. Bilingual labour law Q&A assistant, Employment Act chatbot, RAG demo. Rupa kad perakam waktu kuning air atas latar hijau kebiruan, dengan carta ketepatan carian.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Tanya hak anda di tempat kerja, swasta atau Kerajaan. Setiap jawapan datang dengan petikan undang-undang.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/gaya.css">
+</head>
+<body>
+<header class="band atas">
+  <nav><a class="nama" href="#atas">Pembantu hak pekerja</a><span><a href="#topik">Semua topik</a><a href="#ketepatan">Ketepatan</a><a href="#sumber">Sumber</a><span class="bahasa" role="group" aria-label="Bahasa / Language"><button type="button" id="b-ms" lang="ms" aria-pressed="true">BM</button><button type="button" id="b-en" lang="en" aria-pressed="false">English</button></span></span></nav>
+  <div class="hero" id="atas">
+    <form class="kad" id="borang">
+      <h1>Tanya hak anda di tempat kerja</h1>
+      <fieldset>
+        <legend>Saya bekerja di</legend>
+        <div class="kump">
+          <label><input type="radio" name="kump" value="sm" id="k-sm" checked><span><b>Swasta</b>Semenanjung, Labuan</span></label>
+          <label><input type="radio" name="kump" value="sb" id="k-sb"><span><b>Swasta</b>Sabah</span></label>
+          <label><input type="radio" name="kump" value="sw" id="k-sw"><span><b>Swasta</b>Sarawak</span></label>
+          <label><input type="radio" name="kump" value="kj" id="k-kj"><span><b>Kerajaan</b>Penjawat awam</span></label>
+        </div>
+      </fieldset>
+      <label for="soalan">Soalan anda</label>
+      <textarea id="soalan" rows="3" maxlength="1500" placeholder="Contoh: bos tak bayar OT, apa saya boleh buat?">Berapa lama notis kalau saya nak berhenti kerja?</textarea>
+      <div class="baris"><button class="utama" type="submit">Cari jawapan</button><p>Jangan tulis nama, no. IC atau nama majikan.</p></div>
+    </form>
+    <div class="jam" aria-hidden="true">
+      <svg viewBox="0 0 360 440">
+        <path d="M22 60 46 34H330L338 60Z" fill="#8fb9b6"/><rect x="22" y="60" width="316" height="300" rx="10" fill="#d9e5e1"/><path d="M262 60H328a10 10 0 0 1 10 10V350a10 10 0 0 1-10 10H262Z" fill="#b5cbc7"/>
+        <circle cx="146" cy="170" r="86" fill="#17302f"/><circle cx="146" cy="166" r="84" fill="#fffdf4"/><g id="tanda" stroke="#17302f"></g>
+        <g stroke="#17302f" stroke-linecap="round"><line id="jj" x1="146" y1="166" x2="146" y2="118" stroke-width="8"/><line id="jm" x1="146" y1="166" x2="146" y2="96" stroke-width="5"/></g><circle cx="146" cy="166" r="8" fill="#d2302a"/>
+        <rect x="276" y="92" width="48" height="76" rx="8" fill="#17302f"/><rect x="282" y="98" width="36" height="52" rx="5" fill="#d2302a"/><path d="M282 138h36v7a5 5 0 0 1-5 5h-26a5 5 0 0 1-5-5Z" fill="#9c1d19"/>
+        <rect x="40" y="290" width="212" height="18" rx="5" fill="#17302f"/>
+        <g id="kadjam"><path d="M56 300H236V426H74L56 408Z" fill="#fbeebf"/><path d="M56 300H236v12H56Z" fill="#c9b777"/><g stroke="#b79f52" stroke-width="2"><path d="M56 338H236M56 362H236M56 386H236M116 314V426M176 314V426"/></g><text x="86" y="355" class="cap">8:02</text><text x="146" y="355" class="cap">13:00</text><text x="206" y="355" class="cap">17:31</text><text x="86" y="379" class="cap">7:58</text><text x="146" y="379" class="cap">13:04</text><text x="206" y="379" class="cap ot">20:15</text></g>
+      </svg>
+    </div>
+  </div>
+  <div class="contoh" id="contoh"></div>
+</header>
+
+<main>
+<section class="band" id="hasil" aria-live="polite" tabindex="-1"><p>Memuatkan teks undang-undang…</p></section>
+
+<section class="band tona" id="topik">
+  <h2>43 topik yang diliputi pembantu ini</h2>
+  <p class="anak">Tekan satu topik untuk baca jawapannya bagi tempat kerja yang anda pilih di atas.</p>
+  <div id="senarai"></div>
+</section>
+
+<section class="band" id="ketepatan">
+  <h2>Carian jumpa topik yang betul untuk 69 daripada 85 soalan BM dan 33 daripada 46 soalan Inggeris</h2>
+  <p class="anak">Soalan ini ditulis orang lain: soalan lazim JPA, firma guaman dan laman kerjaya. Enjin setiap bahasa dibekukan dahulu, kemudian diuji sekali.</p>
+  <div class="dua">
+    <div><h3>Kaedah carian, 85 soalan BM</h3><div id="c-kaedah" class="carta"></div><p>Model makna bersaiz 118 MB dan gabungannya lebih lemah daripada kata kunci, jadi laman ini tidak memuat turun sebarang model.</p></div>
+    <div><h3>Topik betul di tempat pertama, ikut sumber</h3><div id="c-sumber" class="carta"></div><p>Soalan pekerja swasta paling lemah. Topik yang betul masih ada dalam tiga teratas untuk 17 daripada 18 soalan BM dan 39 daripada 46 soalan Inggeris.</p></div>
+  </div>
+  <div class="had">
+    <h3>Apa yang angka ini tidak buktikan</h3>
+    <ul>
+      <li>Angka ini mengukur sama ada carian jumpa topik yang betul. Ketepatan jawapan yang ditulis AI belum diukur.</li>
+      <li>Enjin sudah dibaiki selepas melihat kesilapan larian pertama. Skor baharunya 105 daripada 119 (BM) dan 42 daripada 46 (Inggeris), tetapi itu bukan lagi ujian bebas.</li>
+      <li>Label topik ditetapkan oleh seorang penilai sahaja, iaitu model AI Claude. Belum ada peguam yang menyemaknya.</li>
+      <li>Enjin mengaku tidak pasti untuk 35 daripada 36 soalan BM di luar liputan, tetapi hanya 11 daripada 18 soalan Inggeris. Dalam Bahasa Inggeris ia lebih mudah memberi topik yang salah.</li>
+      <li>Ia juga terlalu berhati-hati pada larian pertama: untuk 54 daripada 85 soalan BM dalam liputan, ia menunjukkan pilihan topik dahulu.</li>
+      <li>Tiada soalan Inggeris bebas daripada penjawat awam ditemui, jadi bahagian itu belum diuji secara bebas.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band tona" id="sumber">
+  <h2>Semua petikan datang daripada teks rasmi ini</h2>
+  <p class="anak">Undang-undang boleh berubah selepas tarikh yang ditunjukkan. Teks disemak pada 1 Januari 2027.</p>
+  <ul id="s-senarai"></ul>
+  <div class="had">
+    <h3>Yang perlu anda tahu</h3>
+    <ul>
+      <li>Ini maklumat umum, bukan nasihat guaman, dan laman ini bukan laman Kerajaan.</li>
+      <li>Undang-undang swasta dipetik dalam Bahasa Inggeris kerana tiada teks BM yang disatukan ditemui di portal rasmi. Huraian BM dan Inggeris ialah ringkasan laman ini.</li>
+      <li>Kontrak, perjanjian kolektif atau surat tawaran anda mungkin memberi hak yang lebih baik daripada minimum ini.</li>
+      <li>KWSP, PERKESO, pencen, cukai dan pekerja gig tidak diliputi.</li>
+      <li>Pekerja swasta boleh mengadu di Jabatan Tenaga Kerja negeri masing-masing. Penjawat awam boleh bermula dengan Ketua Jabatan atau bahagian sumber manusia.</li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="band"><p>Projek portfolio. Carian berjalan dalam pelayar anda dan soalan tidak disimpan. Soalan hanya dihantar ke Claude apabila anda menekan butang AI.</p></footer>
+
+<script src="js/carian.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/bahasa.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

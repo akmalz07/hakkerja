@@ -1,0 +1,2842 @@
+[
+{
+"id": "notis",
+"taj": "Notis berhenti kerja",
+"kat": "Berhenti dan buang kerja",
+"soalan": [
+"Berapa lama notis kalau saya nak berhenti kerja?",
+"Nak resign kena bagi notis berapa bulan?",
+"Majikan nak tamatkan kontrak saya, berapa minggu notis?"
+],
+"kata": "notis berhenti resign letak jawatan peletakan penamatan kontrak minggu tempoh",
+"jaw": {
+"sm": {
+"a": "Ikut tempoh notis yang tertulis dalam kontrak. Kalau kontrak tidak sebut apa-apa, notis minimum ialah 4 minggu (kerja kurang 2 tahun), 6 minggu (2 hingga kurang 5 tahun) atau 8 minggu (5 tahun ke atas).",
+"p": [
+"Tempoh notis mesti sama untuk majikan dan pekerja.",
+"Mana-mana pihak boleh mengetepikan hak mendapat notis."
+],
+"q": [
+{
+"id": "ea-12",
+"petik": "(2) The length of such notice shall be the same for both employer and employee and shall be determined by a provision made in writing for such notice in the terms of the contract of service, or, in the absence of such provision in writing, shall not be less than— (a) four weeks’ notice if the employee has been so employed for less than two years on the date on which the notice is given; (b) six weeks’ notice if he has been so employed for two years or more but less than five years on such date; (c) eight weeks’ notice if he has been so employed for five years or more on such date"
+}
+],
+"n": "Pekerja domestik dikecualikan daripada seksyen ini."
+},
+"sb": {
+"a": "Ikut tempoh notis yang tertulis dalam kontrak. Kalau kontrak tidak sebut apa-apa, notis minimum ialah 4 minggu (kerja kurang 2 tahun), 6 minggu (2 hingga kurang 5 tahun) atau 8 minggu (5 tahun ke atas).",
+"p": [
+"Tempoh notis mesti sama untuk majikan dan pekerja.",
+"Mana-mana pihak boleh mengetepikan hak mendapat notis."
+],
+"q": [
+{
+"id": "sabah-11",
+"petik": "(2) The length of such notice shall be the same for both employer and employee and shall be determined by a provision made in writing for such notice in the terms of the contract of service, or, in the absence of such provision in writing, shall not be less than— (a) four weeks’ notice if the employee has been so employed for less than two years on the date on which the notice is given; (b) six weeks’ notice if he has been so employed for two years or more but less than five years on such date; (c) eight weeks’ notice if he has been so employed for five years or more on such date"
+}
+],
+"n": "Pekerja domestik dikecualikan daripada seksyen ini."
+},
+"sw": {
+"a": "Ikut tempoh notis yang tertulis dalam kontrak. Kalau kontrak tidak sebut apa-apa, notis minimum ialah 4 minggu (kerja kurang 2 tahun), 6 minggu (2 hingga kurang 5 tahun) atau 8 minggu (5 tahun ke atas).",
+"p": [
+"Tempoh notis mesti sama untuk majikan dan pekerja.",
+"Mana-mana pihak boleh mengetepikan hak mendapat notis."
+],
+"q": [
+{
+"id": "swk-12",
+"petik": "(2) The length of such notice shall be the same for both employer and employee and shall be determined by a provision made in writing for such notice in the terms of the contract of service, or, in the absence of such provision in writing, shall not be less than— (a) four weeks’ notice if the employee has been so employed for less than two years on the date on which the notice is given; (b) six weeks’ notice if he has been so employed for two years or more but less than five years on such date; (c) eight weeks’ notice if he has been so employed for five years or more on such date"
+}
+],
+"n": "Pekerja domestik dikecualikan daripada seksyen ini."
+},
+"kj": {
+"a": "Pegawai lantikan tetap perlu beri notis bertulis 30 hari, atau bayar sebulan gaji sebagai ganti notis. Pegawai bukan tetap ikut syarat pelantikan; kalau syarat itu tidak sebut, 30 hari juga.",
+"p": [
+"Hantar notis kepada Ketua Jabatan. Ketua Jabatan mesti keluarkan akuan terima.",
+"Ketua Jabatan boleh pendekkan notis atas sebab tertentu, contohnya masalah kesihatan atau tawaran jawatan awam lain (Peraturan 56)."
+],
+"q": [
+{
+"id": "p1-54",
+"petik": "(a) bagi pegawai yang dilantik secara tetap, tiga puluh hari sebelum peletakan jawatan itu berkuat kuasa atau sebulan gaji sebagai ganti notis; dan"
+},
+{
+"id": "p1-54",
+"petik": "(b) bagi pegawai yang dilantik selain dari secara tetap, mengikut syarat pelantikan pegawai itu, atau jika tempoh itu tidak diperuntukkan dalam syarat pelantikannya, tiga puluh hari sebelum peletakan jawatan itu berkuat kuasa atau sebulan gaji sebagai ganti notis."
+}
+],
+"n": "Peraturan ini untuk pegawai yang tertakluk kepada P.U. (A) 1/2012. Pegawai kontrak semak surat pelantikan."
+}
+}
+},
+{
+"id": "tanpa-notis",
+"taj": "Berhenti serta-merta atau notis 24 jam",
+"kat": "Berhenti dan buang kerja",
+"soalan": [
+"Boleh tak saya berhenti serta-merta?",
+"Resign 24 jam kena bayar apa?",
+"Kalau tak habiskan notis kena ganti duit ke?"
+],
+"kata": "serta-merta serta merta 24 jam ganti rugi notis pampasan indemniti tanpa notis bayar balik sebulan gaji",
+"jaw": {
+"sm": {
+"a": "Boleh, dengan membayar pihak lain jumlah gaji bagi tempoh notis yang tidak dipenuhi. Notis juga tidak perlu jika pihak lain sengaja melanggar syarat kontrak.",
+"p": [
+"Majikan yang tidak bayar gaji mengikut undang-undang disifatkan telah melanggar kontrak."
+],
+"q": [
+{
+"id": "ea-13",
+"petik": "(1) Either party to a contract of service may terminate such contract of service without notice or, if notice has already been given in accordance with section 12, without waiting for the expiry of that notice, by paying to the other party an indemnity of a sum equal to the amount of wages which would have accrued to the employee during the term of such notice or during the unexpired term of such notice."
+},
+{
+"id": "ea-13",
+"petik": "(2) Either party to a contract of service may terminate such contract of service without notice in the event of any wilful breach by the other party of a condition of the contract of service."
+}
+],
+"n": ""
+},
+"sb": {
+"a": "Boleh, dengan membayar pihak lain jumlah gaji bagi tempoh notis yang tidak dipenuhi. Notis juga tidak perlu jika pihak lain sengaja melanggar syarat kontrak.",
+"p": [
+"Majikan yang tidak bayar gaji mengikut undang-undang disifatkan telah melanggar kontrak."
+],
+"q": [
+{
+"id": "sabah-12",
+"petik": "(1) Either party to a contract of service may terminate such contract of service without notice or, if notice has already been given in accordance with section 11, without waiting for the expiry of that notice, by paying to the other party an indemnity of a sum equal to the amount of wages which would have accrued to the employee during the term of such notice or during the unexpired term of such notice."
+},
+{
+"id": "sabah-12",
+"petik": "(2) Either party to a contract of service may terminate such contract of service without notice in the event of any wilful breach by the other party of a condition of the contract of service."
+}
+],
+"n": ""
+},
+"sw": {
+"a": "Boleh, dengan membayar pihak lain jumlah gaji bagi tempoh notis yang tidak dipenuhi. Notis juga tidak perlu jika pihak lain sengaja melanggar syarat kontrak.",
+"p": [
+"Majikan yang tidak bayar gaji mengikut undang-undang disifatkan telah melanggar kontrak."
+],
+"q": [
+{
+"id": "swk-13",
+"petik": "(1) Either party to a contract of service may terminate such contract of service without notice or, if notice has already been given in accordance with section 12, without waiting for the expiry of that notice, by paying to the other party an indemnity of a sum equal to the amount of wages which would have accrued to the employee during the term of such notice or during the unexpired term of such notice."
+},
+{
+"id": "swk-13",
+"petik": "(2) Either party to a contract of service may terminate such contract of service without notice in the event of any wilful breach by the other party of a condition of the contract of service."
+}
+],
+"n": ""
+},
+"kj": {
+"a": "Pegawai tetap boleh ganti notis 30 hari dengan sebulan gaji. Ketua Jabatan juga boleh membenarkan notis dipendekkan atas sebab tertentu.",
+"p": [
+"Peletakan jawatan yang sudah berkuat kuasa tidak boleh ditarik balik (Peraturan 55)."
+],
+"q": [
+{
+"id": "p1-54",
+"petik": "(a) bagi pegawai yang dilantik secara tetap, tiga puluh hari sebelum peletakan jawatan itu berkuat kuasa atau sebulan gaji sebagai ganti notis; dan"
+},
+{
+"id": "p1-56",
+"petik": "Ketua Jabatan boleh membenarkan tempoh notis peletakan jawatan mana-mana pegawai dipendekkan atas mana-mana sebab yang berikut:"
+}
+],
+"n": ""
+}
+}
+},
+{
+"id": "buang-kerja",
+"taj": "Dibuang kerja kerana salah laku",
+"kat": "Berhenti dan buang kerja",
+"soalan": [
+"Boleh ke majikan buang saya terus tanpa siasatan?",
+"Bos pecat saya sebab salah laku, apa prosedurnya?",
+"Apa itu siasatan dalaman atau domestic inquiry?"
+],
+"kata": "buang pecat dipecat salah laku siasatan dalaman domestic inquiry di tatatertib sebab proses prosedur",
+"jaw": {
+"sm": {
+"a": "Majikan boleh membuang pekerja tanpa notis kerana salah laku, tetapi hanya selepas siasatan yang wajar. Tanpa siasatan, tindakan itu boleh dipertikaikan.",
+"p": [
+"Selain buang kerja, majikan boleh menurunkan pangkat atau mengenakan hukuman yang lebih ringan.",
+"Gantung kerja tanpa gaji sebagai hukuman tidak boleh melebihi 2 minggu."
+],
+"q": [
+{
+"id": "ea-14",
+"petik": "(1) An employer may, on the grounds of misconduct inconsistent with the fulfilment of the express or implied conditions of his service, after due inquiry— (a) dismiss without notice the employee; (b) downgrade the employee; or (c) impose any other lesser punishment as he deems just and fit, and where a punishment of suspension without wages is imposed, it shall not exceed a period of two weeks."
+}
+],
+"n": ""
+},
+"sb": {
+"a": "Majikan boleh membuang pekerja tanpa notis kerana salah laku, tetapi hanya selepas siasatan yang wajar. Tanpa siasatan, tindakan itu boleh dipertikaikan.",
+"p": [
+"Selain buang kerja, majikan boleh menurunkan pangkat atau mengenakan hukuman yang lebih ringan.",
+"Gantung kerja tanpa gaji sebagai hukuman tidak boleh melebihi 2 minggu."
+],
+"q": [
+{
+"id": "sabah-13",
+"petik": "(1) An employer may, on the grounds of misconduct inconsistent with the fulfilment of the express or implied conditions of his service, after due inquiry— (a) dismiss without notice the employee; (b) downgrade the employee; or (c) impose any other lesser punishment as he deems just and fit, and where a punishment of suspension without wages is imposed, it shall not exceed a period of two weeks."
+}
+],
+"n": ""
+},
+"sw": {
+"a": "Majikan boleh membuang pekerja tanpa notis kerana salah laku, tetapi hanya selepas siasatan yang wajar. Tanpa siasatan, tindakan itu boleh dipertikaikan.",
+"p": [
+"Selain buang kerja, majikan boleh menurunkan pangkat atau mengenakan hukuman yang lebih ringan.",
+"Gantung kerja tanpa gaji sebagai hukuman tidak boleh melebihi 2 minggu."
+],
+"q": [
+{
+"id": "swk-14",
+"petik": "(1) An employer may, on the grounds of misconduct inconsistent with the fulfilment of the express or implied conditions of his service, after due inquiry— (a) dismiss without notice the employee; (b) downgrade the employee; or (c) impose any other lesser punishment as he deems just and fit, and where a punishment of suspension without wages is imposed, it shall not exceed a period of two weeks."
+}
+],
+"n": ""
+},
+"kj": {
+"a": "Pegawai tidak boleh dibuang kerja atau diturunkan pangkat sebelum diberitahu alasannya secara bertulis dan diberi peluang yang munasabah untuk didengar.",
+"p": [
+"Anda ada 21 hari untuk membuat representasi bertulis selepas menerima pertuduhan (Peraturan 37).",
+"Ada pengecualian, contohnya jika pertuduhan jenayah sudah dibuktikan di mahkamah."
+],
+"q": [
+{
+"id": "p395-34",
+"petik": "tiada seorang pegawai pun boleh dibuang kerja atau diturunkan pangkat dalam apa-apa prosiding tatatertib di bawah Bahagian ini, melainkan jika pegawai itu telah terlebih dahulu diberitahu secara bertulis mengenai alasan-alasan yang berdasarkannya tindakan itu dicadangkan dan pegawai itu telah diberi peluang yang munasabah untuk didengar."
+}
+],
+"n": "Ini peraturan tatatertib untuk pegawai Persekutuan. Kakitangan negeri, badan berkanun dan pihak berkuasa tempatan perlu semak sama ada majikan mereka sudah menerima pakai peraturan ini."
+}
+}
+},
+{
+"id": "tak-adil",
+"taj": "Rayuan buang kerja tidak adil",
+"kat": "Berhenti dan buang kerja",
+"soalan": [
+"Saya dibuang kerja tanpa sebab, macam mana nak tuntut?",
+"Berapa lama boleh failkan kes buang kerja tak adil?",
+"Nak minta kerja balik selepas dipecat"
+],
+"kata": "unfair dismissal tidak adil tanpa sebab tuntut rayu rayuan perhubungan perusahaan mahkamah 60 hari kerja semula failkan kes",
+"jaw": {
+"sm": {
+"a": "Buat representasi bertulis kepada Jabatan Perhubungan Perusahaan dalam tempoh 60 hari dari tarikh dibuang kerja. Lewat daripada itu, kes tidak akan dilayan.",
+"p": [
+"Representasi boleh difailkan di pejabat yang paling dekat dengan tempat kerja anda.",
+"Kalau anda dibuang dengan notis, anda boleh failkan semasa notis masih berjalan, selewat-lewatnya 60 hari selepas notis tamat.",
+"Akta 177 terpakai di Semenanjung, Sabah dan Sarawak."
+],
+"q": [
+{
+"id": "ira-20",
+"petik": "(1) Where a workman, irrespective of whether he is a member of a trade union of workmen or otherwise, considers that he has been dismissed without just cause or excuse by his employer, he may make representations in writing to the Director General to be reinstated in his former employment;"
+},
+{
+"id": "ira-20",
+"petik": "(1A) The Director General shall not entertain any representations under subsection (1) unless such representations are filed within sixty days of the dismissal"
+}
+],
+"n": ""
+},
+"sb": {
+"a": "Buat representasi bertulis kepada Jabatan Perhubungan Perusahaan dalam tempoh 60 hari dari tarikh dibuang kerja. Lewat daripada itu, kes tidak akan dilayan.",
+"p": [
+"Representasi boleh difailkan di pejabat yang paling dekat dengan tempat kerja anda.",
+"Kalau anda dibuang dengan notis, anda boleh failkan semasa notis masih berjalan, selewat-lewatnya 60 hari selepas notis tamat.",
+"Akta 177 terpakai di Semenanjung, Sabah dan Sarawak."
+],
+"q": [
+{
+"id": "ira-20",
+"petik": "(1) Where a workman, irrespective of whether he is a member of a trade union of workmen or otherwise, considers that he has been dismissed without just cause or excuse by his employer, he may make representations in writing to the Director General to be reinstated in his former employment;"
+},
+{
+"id": "ira-20",
+"petik": "(1A) The Director General shall not entertain any representations under subsection (1) unless such representations are filed within sixty days of the dismissal"
+}
+],
+"n": ""
+},
+"sw": {
+"a": "Buat representasi bertulis kepada Jabatan Perhubungan Perusahaan dalam tempoh 60 hari dari tarikh dibuang kerja. Lewat daripada itu, kes tidak akan dilayan.",
+"p": [
+"Representasi boleh difailkan di pejabat yang paling dekat dengan tempat kerja anda.",
+"Kalau anda dibuang dengan notis, anda boleh failkan semasa notis masih berjalan, selewat-lewatnya 60 hari selepas notis tamat.",
+"Akta 177 terpakai di Semenanjung, Sabah dan Sarawak."
+],
+"q": [
+{
+"id": "ira-20",
+"petik": "(1) Where a workman, irrespective of whether he is a member of a trade union of workmen or otherwise, considers that he has been dismissed without just cause or excuse by his employer, he may make representations in writing to the Director General to be reinstated in his former employment;"
+},
+{
+"id": "ira-20",
+"petik": "(1A) The Director General shall not entertain any representations under subsection (1) unless such representations are filed within sixty days of the dismissal"
+}
+],
+"n": ""
+},
+"kj": {
+"a": "Laluan 60 hari di bawah Akta Perhubungan Perusahaan tidak terpakai kepada pekerja Kerajaan. Perlindungan anda datang daripada peraturan tatatertib: alasan bertulis dan peluang untuk didengar sebelum dibuang kerja.",
+"p": [],
+"q": [
+{
+"id": "ira-52",
+"petik": "(1) Parts II, III, IV, V and VI shall not apply to any Government service or to any service of any statutory authority or to any workman employed by Government or by any statutory authority."
+},
+{
+"id": "p395-34",
+"petik": "tiada seorang pegawai pun boleh dibuang kerja atau diturunkan pangkat dalam apa-apa prosiding tatatertib di bawah Bahagian ini, melainkan jika pegawai itu telah terlebih dahulu diberitahu secara bertulis mengenai alasan-alasan yang berdasarkannya tindakan itu dicadangkan dan pegawai itu telah diberi peluang yang munasabah untuk didengar."
+}
+],
+"n": "Cara merayu keputusan tatatertib belum ada dalam sumber laman ini. Rujuk unit sumber manusia atau urus setia lembaga tatatertib anda."
+}
+}
+},
+{
+"id": "gantung",
+"taj": "Digantung atau ditahan kerja",
+"kat": "Berhenti dan buang kerja",
+"soalan": [
+"Saya kena gantung kerja, dapat gaji tak?",
+"Berapa lama majikan boleh gantung kerja masa siasatan?",
+"Kena tahan kerja sementara siasatan"
+],
+"kata": "gantung digantung penggantungan tahan kerja ditahan suspend suspension separuh gaji siasatan",
+"jaw": {
+"sm": {
+"a": "Semasa siasatan, majikan boleh menggantung anda paling lama 2 minggu dan mesti membayar sekurang-kurangnya separuh gaji.",
+"p": [
+"Jika siasatan tidak menemui salah laku, gaji yang ditahan mesti dibayar semula sepenuhnya."
+],
+"q": [
+{
+"id": "ea-14",
+"petik": "(2) For the purposes of an inquiry under subsection (1), the employer may suspend the employee from work for a period not exceeding two weeks but shall pay him not less than half his wages for such period"
+}
+],
+"n": ""
+},
+"sb": {
+"a": "Semasa siasatan, majikan boleh menggantung anda paling lama 2 minggu dan mesti membayar sekurang-kurangnya separuh gaji.",
+"p": [
+"Jika siasatan tidak menemui salah laku, gaji yang ditahan mesti dibayar semula sepenuhnya."
+],
+"q": [
+{
+"id": "sabah-13",
+"petik": "(2) For the purposes of an inquiry under subsection (1), the employer may suspend the employee from work for a period not exceeding two weeks but shall pay him not less than half his wages for such period"
+}
+],
+"n": ""
+},
+"sw": {
+"a": "Semasa siasatan, majikan boleh menggantung anda paling lama 2 minggu dan mesti membayar sekurang-kurangnya separuh gaji.",
+"p": [
+"Jika siasatan tidak menemui salah laku, gaji yang ditahan mesti dibayar semula sepenuhnya."
+],
+"q": [
+{
+"id": "swk-14",
+"petik": "(2) For the purposes of an inquiry under subsection (1), the employer may suspend the employee from work for a period not exceeding two weeks but shall pay him not less than half his wages for such period"
+}
+],
+"n": ""
+},
+"kj": {
+"a": "Pegawai yang disyaki melakukan kesalahan jenayah atau kesalahan tatatertib serius boleh ditahan kerja sehingga 2 bulan untuk memudahkan siasatan.",
+"p": [
+"Tahan kerja yang lebih lama boleh dibuat jika prosiding jenayah atau tatatertib sudah dimulakan (Peraturan 44)."
+],
+"q": [
+{
+"id": "p395-43",
+"petik": "Pihak Berkuasa Tatatertib yang berkenaan yang mempunyai bidang kuasa untuk mengenakan hukuman buang kerja atau turun pangkat ke atas pegawai itu boleh menahan kerja pegawai itu bagi suatu tempoh tidak melebihi dua bulan bagi maksud memudahkan penyiasatan terhadap pegawai itu."
+}
+],
+"n": ""
+}
+}
+},
+{
+"id": "tunjuk-sebab",
+"taj": "Surat tunjuk sebab dan hukuman",
+"kat": "Berhenti dan buang kerja",
+"soalan": [
+"Dapat surat tunjuk sebab, berapa hari nak jawab?",
+"Apa hukuman tatatertib yang boleh dikenakan?",
+"Kena warning letter, apa hak saya?"
+],
+"kata": "surat tunjuk sebab show cause amaran warning letter tatatertib hukuman denda representasi jawab hari",
+"jaw": {
+"sm": {
+"a": "Undang-undang tidak menetapkan berapa hari untuk menjawab surat tunjuk sebab. Yang ditetapkan ialah majikan mesti membuat siasatan yang wajar sebelum menghukum.",
+"p": [
+"Jawab secara bertulis, ikut tarikh dalam surat, dan simpan salinannya."
+],
+"q": [
+{
+"id": "ea-14",
+"petik": "(1) An employer may, on the grounds of misconduct inconsistent with the fulfilment of the express or implied conditions of his service, after due inquiry"
+}
+],
+"n": ""
+},
+"sb": {
+"a": "Undang-undang tidak menetapkan berapa hari untuk menjawab surat tunjuk sebab. Yang ditetapkan ialah majikan mesti membuat siasatan yang wajar sebelum menghukum.",
+"p": [
+"Jawab secara bertulis, ikut tarikh dalam surat, dan simpan salinannya."
+],
+"q": [
+{
+"id": "sabah-13",
+"petik": "(1) An employer may, on the grounds of misconduct inconsistent with the fulfilment of the express or implied conditions of his service, after due inquiry"
+}
+],
+"n": ""
+},
+"sw": {
+"a": "Undang-undang tidak menetapkan berapa hari untuk menjawab surat tunjuk sebab. Yang ditetapkan ialah majikan mesti membuat siasatan yang wajar sebelum menghukum.",
+"p": [
+"Jawab secara bertulis, ikut tarikh dalam surat, dan simpan salinannya."
+],
+"q": [
+{
+"id": "swk-14",
+"petik": "(1) An employer may, on the grounds of misconduct inconsistent with the fulfilment of the express or implied conditions of his service, after due inquiry"
+}
+],
+"n": ""
+},
+"kj": {
+"a": "Anda ada 21 hari dari tarikh dimaklumkan untuk membuat representasi bertulis. Hukuman yang boleh dikenakan ialah amaran, denda, lucut hak emolumen, tangguh pergerakan gaji, turun gaji, turun pangkat atau buang kerja.",
+"p": [
+"Untuk penamatan perkhidmatan biasa (bukan tatatertib), tempoh tunjuk sebab ialah sekurang-kurangnya 14 hari (P.U. (A) 1/2012, Peraturan 52)."
+],
+"q": [
+{
+"id": "p395-36",
+"petik": "memberi pegawai itu peluang untuk membuat representasi bertulis dalam tempoh dua puluh satu hari dari tarikh dia dimaklumkan mengenai fakta itu."
+},
+{
+"id": "p395-38",
+"petik": "(a) amaran; (b) denda; (c) lucut hak emolumen; (d) tangguh pergerakan gaji; (e) turun gaji; (f) turun pangkat; (g) buang kerja."
+}
+],
+"n": ""
+}
+}
+},
+{
+"id": "ponteng",
+"taj": "Tidak hadir kerja tanpa cuti",
+"kat": "Berhenti dan buang kerja",
+"soalan": [
+"Apa jadi kalau saya ponteng kerja dua hari?",
+"Tak datang kerja tanpa beritahu, boleh kena buang?",
+"Gaji kena potong sebab tak hadir"
+],
+"kata": "ponteng tak datang tidak hadir absent awol tanpa cuti tanpa kebenaran dua hari berturut",
+"jaw": {
+"sm": {
+"a": "Jika anda tidak hadir lebih daripada 2 hari bekerja berturut-turut tanpa cuti, anda disifatkan melanggar kontrak. Ini tidak terpakai jika anda ada alasan munasabah dan sudah cuba memaklumkan majikan.",
+"p": [],
+"q": [
+{
+"id": "ea-15",
+"petik": "(2) An employee shall be deemed to have broken his contract of service with the employer if he has been continuously absent from work for more than two consecutive working days without prior leave from his employer, unless he has a reasonable excuse for such absence and has informed or attempted to inform his employer of such excuse prior to or at the earliest opportunity during such absence."
+}
+],
+"n": ""
+},
+"sb": {
+"a": "Jika anda tidak hadir lebih daripada 2 hari bekerja berturut-turut tanpa cuti, anda disifatkan melanggar kontrak. Ini tidak terpakai jika anda ada alasan munasabah dan sudah cuba memaklumkan majikan.",
+"p": [],
+"q": [
+{
+"id": "sabah-13A",
+"petik": "(2) An employee shall be deemed to have broken his contract of service with the employer if he has been continuously absent from work for more than two consecutive working days without prior leave from his employer, unless he has reasonable excuse for such absence and has informed or attempted to inform his employer of such excuse prior to or at the earliest opportunity during such absence."
+}
+],
+"n": ""
+},
+"sw": {
+"a": "Jika anda tidak hadir lebih daripada 2 hari bekerja berturut-turut tanpa cuti, anda disifatkan melanggar kontrak. Ini tidak terpakai jika anda ada alasan munasabah dan sudah cuba memaklumkan majikan.",
+"p": [],
+"q": [
+{
+"id": "swk-14A",
+"petik": "(2) An employee shall be deemed to have broken his contract of service with the employer if he has been continuously absent from work for more than two consecutive working days without prior leave from his employer, unless he has reasonable excuse for such absence and has informed or attempted to inform his employer of such excuse prior to or at the earliest opportunity during such absence."
+}
+],
+"n": ""
+},
+"kj": {
+"a": "Tidak hadir tanpa cuti atau sebab munasabah boleh membawa tindakan tatatertib, dan emolumen untuk tempoh itu terlucut hak jika anda didapati bersalah.",
+"p": [],
+"q": [
+{
+"id": "p395-24",
+"petik": "Ketidakhadiran untuk bertugas oleh seseorang pegawai tanpa cuti atau tanpa terlebih dahulu mendapat kebenaran atau tanpa sebab yang munasabah boleh menyebabkan pegawai itu dikenakan tindakan tatatertib."
+},
+{
+"id": "p395-27",
+"petik": "pegawai itu tidak berhak kepada apa-apa emolumen bagi tempoh ketidakhadirannya"
+}
+],
+"n": ""
+}
+}
+},
+{
+"id": "retrench",
+"taj": "Diberhentikan kerana lebihan pekerja",
+"kat": "Berhenti dan buang kerja",
+"soalan": [
+"Syarikat buang pekerja sebab kurang bisnes, dapat pampasan tak?",
+"Berapa pampasan retrenchment?",
+"Kilang tutup, apa hak saya?"
+],
+"kata": "retrench retrenchment lebihan pekerja pampasan faedah penamatan vss tutup syarikat kilang layoff lay-off pemberhentian",
+"jaw": {
+"sm": {
+"a": "Faedah penamatan ditetapkan oleh peraturan berasingan. Di Semenanjung dan Labuan, pekerja yang sudah berkhidmat 12 bulan ke atas layak menerima 10 hari gaji setahun (kurang 2 tahun), 15 hari (2 hingga kurang 5 tahun) atau 20 hari (5 tahun ke atas). Notis penamatan juga wajib.",
+"p": [],
+"q": [
+{
+"id": "ea-12",
+"petik": "(3) Notwithstanding anything contained in subsection (2), where the termination of service of the employee is attributable wholly or mainly to the fact that— (a) the employer has ceased, or intends to cease to carry on the business for the purposes of which the employee was employed;"
+}
+],
+"n": "Kadar faedah ini ringkasan daripada Peraturan-Peraturan Kerja (Faedah-Faedah Penamatan dan Rentikerja Sentara) 1980, bukan petikan asal. Semak teks penuhnya di laman JTKSM."
+},
+"sb": {
+"a": "Apabila perniagaan ditutup atau pekerja menjadi lebihan, notis penamatan tetap wajib. Faedah penamatan pula ditetapkan oleh kaedah-kaedah berasingan di bawah Ordinan, yang belum dimasukkan dalam laman ini.",
+"p": [],
+"q": [
+{
+"id": "sabah-11",
+"petik": "(3) Notwithstanding anything contained in subsection (2), where the termination of service of the employee is attributable wholly or mainly to the fact that— (a) the employer has ceased, or intends to cease, to carry on the business for the purposes of which the employee was employed;"
+}
+],
+"n": "Untuk kadar faedah, hubungi Jabatan Tenaga Kerja Sabah."
+},
+"sw": {
+"a": "Apabila perniagaan ditutup atau pekerja menjadi lebihan, notis penamatan tetap wajib. Faedah penamatan pula ditetapkan oleh kaedah-kaedah berasingan di bawah Ordinan, yang belum dimasukkan dalam laman ini.",
+"p": [],
+"q": [
+{
+"id": "swk-12",
+"petik": "(3) Notwithstanding anything contained in subsection (2), where the termination of service of the employee is attributable wholly or mainly to the fact that— (a) the employer has ceased, or intends to cease, to carry on the business for the purposes of which the employee was employed;"
+}
+],
+"n": "Untuk kadar faedah, hubungi Jabatan Tenaga Kerja Sarawak."
+},
+"kj": {
+"a": "Faedah penamatan dalam Akta Kerja ialah untuk pekerja swasta. Pemansuhan jawatan dalam perkhidmatan awam ada peraturan persaraan sendiri, yang belum ada dalam sumber laman ini.",
+"p": [],
+"q": [],
+"n": "Rujuk unit sumber manusia anda atau Jabatan Perkhidmatan Awam.",
+"tiada": true
+}
+}
+},
+{
+"id": "percubaan",
+"taj": "Tempoh percubaan",
+"kat": "Berhenti dan buang kerja",
+"soalan": [
+"Berapa lama tempoh percubaan?",
+"Masa probation boleh kena buang tanpa notis ke?",
+"Bila saya disahkan jawatan?"
+],
+"kata": "percubaan probation pengesahan sahkan confirm disahkan jawatan tempoh",
+"jaw": {
+"sm": {
+"a": "Akta Kerja 1955 tidak menetapkan tempoh percubaan, jadi lihat kontrak anda. Pekerja dalam percubaan tetap seorang pekerja: notis minimum 4 minggu terpakai jika kontrak tidak menyebut tempoh notis.",
+"p": [],
+"q": [
+{
+"id": "ea-12",
+"petik": "(a) four weeks’ notice if the employee has been so employed for less than two years on the date on which the notice is given;"
+}
+],
+"n": ""
+},
+"sb": {
+"a": "Ordinan Buruh Sabah tidak menetapkan tempoh percubaan, jadi lihat kontrak anda. Pekerja dalam percubaan tetap seorang pekerja: notis minimum 4 minggu terpakai jika kontrak tidak menyebut tempoh notis.",
+"p": [],
+"q": [
+{
+"id": "sabah-11",
+"petik": "(a) four weeks’ notice if the employee has been so employed for less than two years on the date on which the notice is given;"
+}
+],
+"n": ""
+},
+"sw": {
+"a": "Ordinan Buruh Sarawak tidak menetapkan tempoh percubaan, jadi lihat kontrak anda. Pekerja dalam percubaan tetap seorang pekerja: notis minimum 4 minggu terpakai jika kontrak tidak menyebut tempoh notis.",
+"p": [],
+"q": [
+{
+"id": "swk-12",
+"petik": "(a) four weeks’ notice if the employee has been so employed for less than two years on the date on which the notice is given;"
+}
+],
+"n": ""
+},
+"kj": {
+"a": "Setiap pegawai yang dilantik perlu menjalani percubaan antara 6 hingga 24 bulan. Suruhanjaya boleh memendekkannya dalam keadaan khas.",
+"p": [
+"Jika perkhidmatan hendak ditamatkan, anda mesti diberi peluang menunjukkan sebab sekurang-kurangnya 14 hari (Peraturan 52)."
+],
+"q": [
+{
+"id": "p1-28",
+"petik": "(1) Setiap pegawai yang dilantik dikehendaki berkhidmat dalam percubaan bagi tempoh enam bulan hingga dua puluh empat bulan."
+}
+],
+"n": ""
+}
+}
+},
+{
+"id": "kontrak",
+"taj": "Kontrak kerja dan surat tawaran",
+"kat": "Kontrak dan perlindungan",
+"soalan": [
+"Majikan tak bagi kontrak bertulis, sah ke?",
+"Saya kerja tanpa surat tawaran",
+"Kerja tak ada kontrak masih dilindungi undang-undang?"
+],
+"kata": "kontrak bertulis surat tawaran offer letter tiada kontrak perjanjian pekerja lepas freelance",
+"jaw": {
+"sm": {
+"a": "Kontrak kerja yang melebihi sebulan mesti dibuat secara bertulis. Kalau tiada kontrak, undang-undang tetap boleh menganggap anda pekerja, contohnya jika majikan mengawal cara dan waktu kerja anda.",
+"p": [
+"Simpan bukti: slip gaji, mesej arahan kerja dan jadual waktu."
+],
+"q": [
+{
+"id": "ea-10",
+"petik": "(1) A contract of service for a specified period of time exceeding one month or for the performance of a specified piece of work, where the time reasonably required for the completion of the work exceeds or may exceed one month, shall be in writing."
+},
+{
+"id": "ea-101C",
+"petik": "(a) where his manner of work is subject to the control or direction of another person;"
+}
+],
+"n": ""
+},
+"sb": {
+"a": "Hubungi Jabatan Tenaga Kerja Sabah untuk syarat kontrak bertulis. Anda tetap pekerja di bawah Ordinan jika anda sudah membuat kontrak perkhidmatan, tanpa mengira jumlah gaji.",
+"p": [],
+"q": [
+{
+"id": "a1753-J1",
+"petik": "1. Any person who has entered into a contract of service"
+}
+],
+"n": "Seksyen khusus tentang kontrak bertulis dalam Ordinan belum dimasukkan dalam laman ini."
+},
+"sw": {
+"a": "Hubungi Jabatan Tenaga Kerja Sarawak untuk syarat kontrak bertulis. Anda tetap pekerja di bawah Ordinan jika anda sudah membuat kontrak perkhidmatan, tanpa mengira jumlah gaji.",
+"p": [],
+"q": [
+{
+"id": "a1754-J1",
+"petik": "1. Any person who has entered into a contract of service"
+}
+],
+"n": "Seksyen khusus tentang kontrak bertulis dalam Ordinan belum dimasukkan dalam laman ini."
+},
+"kj": {
+"a": "Pelantikan pegawai awam dibuat melalui surat pelantikan dan syarat skim perkhidmatan, bukan kontrak Akta Kerja. Sumber laman ini tidak memuatkan syarat surat itu.",
+"p": [],
+"q": [],
+"n": "Rujuk surat pelantikan anda atau unit sumber manusia.",
+"tiada": true
+}
+}
+},
+{
+"id": "siapa",
+"taj": "Siapa dilindungi undang-undang kerja",
+"kat": "Kontrak dan perlindungan",
+"soalan": [
+"Gaji saya lebih RM4000, Akta Kerja masih terpakai?",
+"Adakah Akta Kerja melindungi semua pekerja?",
+"Kakitangan kerajaan ikut Akta Kerja ke?"
+],
+"kata": "dilindungi perlindungan terpakai gaji lebih rm4000 4000 akta kerja semua pekerja skop liputan siapa layak",
+"jaw": {
+"sm": {
+"a": "Akta Kerja 1955 melindungi semua orang yang ada kontrak perkhidmatan. Jika gaji anda melebihi RM4,000 sebulan, hak asas seperti cuti dan notis masih terpakai, tetapi beberapa bayaran tambahan tidak, contohnya kadar lebih masa dan kerja pada hari rehat.",
+"p": [],
+"q": [
+{
+"id": "ea-J1",
+"petik": "1. Any person who has entered into a contract of service. 1A. Notwithstanding paragraph 1, the person whose wages exceeds four thousand ringgit a month"
+},
+{
+"id": "ea-J1",
+"petik": "Provision not applicable: Subsections 60(3), 60A(3), 60C(2A), 60D(3) and 60D(4) and section 60J"
+}
+],
+"n": "Pekerja domestik dikecualikan daripada beberapa seksyen."
+},
+"sb": {
+"a": "Ordinan Buruh Sabah melindungi semua orang yang ada kontrak perkhidmatan. Jika gaji anda melebihi RM4,000 sebulan, hak asas seperti cuti dan notis masih terpakai, tetapi beberapa bayaran tambahan tidak, contohnya kadar lebih masa dan kerja pada hari rehat.",
+"p": [],
+"q": [
+{
+"id": "a1753-J1",
+"petik": "1. Any person who has entered into a contract of service 2. Notwithstanding paragraph 1, the person whose wages exceeds four thousand ringgit a month"
+},
+{
+"id": "a1753-J1",
+"petik": "Provision not applicable: Definitions of “normal hours of work” and “overtime” in section 2, subsections (6) and (10) of section 103, subsection (6) of section 104, subsection (5) of section 104A, subsections (2), (3), (4) and (5) of section 104C, section 104F and Part IVA"
+}
+],
+"n": "Pekerja domestik dikecualikan daripada beberapa seksyen."
+},
+"sw": {
+"a": "Ordinan Buruh Sarawak melindungi semua orang yang ada kontrak perkhidmatan. Jika gaji anda melebihi RM4,000 sebulan, hak asas seperti cuti dan notis masih terpakai, tetapi beberapa bayaran tambahan tidak, contohnya kadar lebih masa dan kerja pada hari rehat.",
+"p": [],
+"q": [
+{
+"id": "a1754-J1",
+"petik": "1. Any person who has entered into a contract of service 2. Notwithstanding paragraph 1, the person whose wages exceeds four thousand ringgit a month"
+},
+{
+"id": "a1754-J1",
+"petik": "Provision not applicable: Definitions of “normal hours of work” and “overtime” in section 2, and subsections (6), (7), (8), (9) and (10) of section 104, and subsection (6) of section 105, and subsections (2), (3), (4) and (5) of section 105C, and section 105F, and paragraph (r) of subsection (2) of section 130O"
+}
+],
+"n": "Pekerja domestik dikecualikan daripada beberapa seksyen."
+},
+"kj": {
+"a": "Cuti, waktu bekerja dan tatatertib pegawai awam diatur oleh pekeliling JPA dan peraturan pegawai awam. Bahagian utama Akta Perhubungan Perusahaan juga tidak terpakai kepada pekerja Kerajaan.",
+"p": [],
+"q": [
+{
+"id": "ira-52",
+"petik": "(1) Parts II, III, IV, V and VI shall not apply to any Government service or to any service of any statutory authority or to any workman employed by Government or by any statutory authority."
+}
+],
+"n": "Akta Antigangguan Seksual 2022 terpakai kepada semua orang, termasuk pegawai awam."
+}
+}
+},
+{
+"id": "kesatuan",
+"taj": "Menyertai kesatuan sekerja",
+"kat": "Kontrak dan perlindungan",
+"soalan": [
+"Boleh ke majikan larang saya masuk union?",
+"Nak join kesatuan sekerja"
+],
+"kata": "kesatuan sekerja union persatuan pekerja larang join masuk",
+"jaw": {
+"sm": {
+"a": "Majikan tidak boleh menggunakan kontrak untuk menyekat anda menyertai atau bergiat dalam kesatuan sekerja berdaftar.",
+"p": [],
+"q": [
+{
+"id": "ea-8",
+"petik": "(a) to join a registered trade union; (b) to participate in the activities of a registered trade union, whether as an officer of such union or otherwise; or"
+}
+],
+"n": ""
+},
+"sb": {
+"a": "Majikan tidak boleh menggunakan kontrak untuk menyekat anda menyertai atau bergiat dalam kesatuan sekerja berdaftar.",
+"p": [],
+"q": [
+{
+"id": "sabah-9C",
+"petik": "(a) to join a registered trade union; (b) to participate in the activities of a registered trade union, whether as an officer of such union or otherwise; or"
+}
+],
+"n": ""
+},
+"sw": {
+"a": "Majikan tidak boleh menggunakan kontrak untuk menyekat anda menyertai atau bergiat dalam kesatuan sekerja berdaftar.",
+"p": [],
+"q": [
+{
+"id": "swk-10C",
+"petik": "(a) to join a registered trade union; (b) to participate in the activities of a registered trade union, whether as an officer of such union or otherwise; or"
+}
+],
+"n": ""
+},
+"kj": {
+"a": "Hak berkesatuan pegawai awam diatur oleh Akta Kesatuan Sekerja 1959, yang belum ada dalam sumber laman ini.",
+"p": [],
+"q": [],
+"n": "Rujuk Jabatan Hal Ehwal Kesatuan Sekerja atau CUEPACS.",
+"tiada": true
+}
+}
+},
+{
+"id": "kerja-luar",
+"taj": "Kerja sampingan",
+"kat": "Kontrak dan perlindungan",
+"soalan": [
+"Boleh tak buat part time selain kerja tetap?",
+"Penjawat awam boleh buat bisnes sampingan?",
+"Nak buat Grab lepas waktu kerja"
+],
+"kata": "kerja sampingan part time separuh masa bisnes berniaga perniagaan grab side income pekerjaan luar dua kerja",
+"jaw": {
+"sm": {
+"a": "Akta Kerja 1955 tidak melarang kerja sampingan. Semak kontrak anda, kerana banyak majikan memasukkan syarat eksklusif atau konflik kepentingan.",
+"p": [],
+"q": [],
+"n": "",
+"tiada": true
+},
+"sb": {
+"a": "Ordinan Buruh Sabah tidak melarang kerja sampingan. Semak kontrak anda, kerana banyak majikan memasukkan syarat eksklusif atau konflik kepentingan.",
+"p": [],
+"q": [],
+"n": "",
+"tiada": true
+},
+"sw": {
+"a": "Ordinan Buruh Sarawak tidak melarang kerja sampingan. Semak kontrak anda, kerana banyak majikan memasukkan syarat eksklusif atau konflik kepentingan.",
+"p": [],
+"q": [],
+"n": "",
+"tiada": true
+},
+"kj": {
+"a": "Tidak boleh tanpa kebenaran. Anda perlu kebenaran bertulis daripada Ketua Jabatan sebelum berniaga atau mengambil kerja berupah di luar.",
+"p": [],
+"q": [
+{
+"id": "p395-5",
+"petik": "(a) mengambil bahagian, sama ada secara langsung atau tidak langsung, dalam pengurusan atau urusan apa-apa pengusahaan komersial, pertanian atau perindustrian; (b) mengusahakan bagi mendapatkan upah apa-apa kerja dengan mana-mana institusi, syarikat, firma atau individu persendirian;"
+},
+{
+"id": "p395-5",
+"petik": "(2) Walau apa pun subperaturan (1), seseorang pegawai boleh, dengan terlebih dahulu mendapat kebenaran bertulis daripada Ketua Jabatannya, menjalankan mana-mana aktiviti atau melaksanakan mana-mana perkhidmatan yang dinyatakan dalam subperaturan itu"
+}
+],
+"n": ""
+}
+}
+},
+{
+"id": "media-sosial",
+"taj": "Mengkritik majikan atau Kerajaan secara terbuka",
+"kat": "Kontrak dan perlindungan",
+"soalan": [
+"Boleh ke penjawat awam kritik kerajaan di Facebook?",
+"Kena tindakan sebab post di media sosial",
+"Boleh viral kan bos di TikTok?"
+],
+"kata": "media sosial facebook tiktok twitter viral kritik komen kenyataan awam pernyataan post hantaran politik",
+"jaw": {
+"sm": {
+"a": "Akta Kerja 1955 tidak menyebut tentang hantaran di media sosial. Majikan boleh menganggapnya salah laku jika ia melanggar kontrak atau polisi syarikat, tetapi siasatan yang wajar masih diperlukan sebelum hukuman.",
+"p": [],
+"q": [],
+"n": "",
+"tiada": true
+},
+"sb": {
+"a": "Ordinan Buruh Sabah tidak menyebut tentang hantaran di media sosial. Majikan boleh menganggapnya salah laku jika ia melanggar kontrak atau polisi syarikat, tetapi siasatan yang wajar masih diperlukan sebelum hukuman.",
+"p": [],
+"q": [],
+"n": "",
+"tiada": true
+},
+"sw": {
+"a": "Ordinan Buruh Sarawak tidak menyebut tentang hantaran di media sosial. Majikan boleh menganggapnya salah laku jika ia melanggar kontrak atau polisi syarikat, tetapi siasatan yang wajar masih diperlukan sebelum hukuman.",
+"p": [],
+"q": [],
+"n": "",
+"tiada": true
+},
+"kj": {
+"a": "Pegawai awam tidak boleh membuat pernyataan awam, termasuk secara bertulis, yang memudaratkan dasar Kerajaan atau memalukan Kerajaan.",
+"p": [],
+"q": [
+{
+"id": "p395-19",
+"petik": "(1) Seseorang pegawai tidak boleh, secara lisan atau bertulis atau dengan apa-apa cara lain— (a) membuat apa-apa pernyataan awam yang boleh memudaratkan apa-apa dasar, rancangan atau keputusan Kerajaan tentang apa-apa isu; (b) membuat apa-apa pernyataan awam yang boleh memalukan atau memburukkan nama Kerajaan;"
+}
+],
+"n": ""
+}
+}
+},
+{
+"id": "gaji-lewat",
+"taj": "Gaji lewat atau tidak dibayar",
+"kat": "Gaji dan potongan",
+"soalan": [
+"Gaji bulan ni belum masuk, bila majikan wajib bayar?",
+"Bos lambat bayar gaji",
+"Majikan tak bayar gaji dua bulan"
+],
+"kata": "gaji lewat lambat tak bayar belum masuk tidak dibayar tertunggak tunggakan bila tarikh gaji hari ketujuh",
+"jaw": {
+"sm": {
+"a": "Gaji mesti dibayar selewat-lewatnya 7 hari selepas tempoh gaji berakhir. Bayaran lebih masa, hari rehat dan hari kelepasan am pula selewat-lewatnya pada akhir tempoh gaji berikutnya.",
+"p": [
+"Kalau gaji tidak dibayar, majikan disifatkan melanggar kontrak.",
+"Buat aduan di Pejabat Tenaga Kerja terdekat."
+],
+"q": [
+{
+"id": "ea-19",
+"petik": "not later than the seventh day after the last day of any wage period the wages, less lawful deductions earned by such employee during such wage period"
+},
+{
+"id": "ea-15",
+"petik": "(1) An employer shall be deemed to have broken his contract of service with the employee if he fails to pay wages in accordance with"
+}
+],
+"n": ""
+},
+"sb": {
+"a": "Gaji mesti dibayar selewat-lewatnya 7 hari selepas tempoh gaji berakhir. Bayaran lebih masa, hari rehat dan hari kelepasan am pula selewat-lewatnya pada akhir tempoh gaji berikutnya.",
+"p": [
+"Kalau gaji tidak dibayar, majikan disifatkan melanggar kontrak.",
+"Buat aduan di Jabatan Tenaga Kerja Sabah."
+],
+"q": [
+{
+"id": "a1753-108",
+"petik": "not later than the seventh day after the last day of any wage period the wages, less lawful deductions earned by such employee during such wage period"
+},
+{
+"id": "sabah-13A",
+"petik": "(1) An employer shall be deemed to have broken his contract of service with the employee if he fails to pay wages in accordance with"
+}
+],
+"n": ""
+},
+"sw": {
+"a": "Gaji mesti dibayar selewat-lewatnya 7 hari selepas tempoh gaji berakhir. Bayaran lebih masa, hari rehat dan hari kelepasan am pula selewat-lewatnya pada akhir tempoh gaji berikutnya.",
+"p": [
+"Kalau gaji tidak dibayar, majikan disifatkan melanggar kontrak.",
+"Buat aduan di Jabatan Tenaga Kerja Sarawak."
+],
+"q": [
+{
+"id": "a1754-109",
+"petik": "not later than the seventh day after the last day of any wage period the wages, less lawful deductions earned by such employee during such wage period"
+},
+{
+"id": "swk-14A",
+"petik": "(1) An employer shall be deemed to have broken his contract of service with the employee if he fails to pay wages in accordance with"
+}
+],
+"n": ""
+},
+"kj": {
+"a": "Tarikh pembayaran gaji pegawai awam tidak ditetapkan oleh Akta Kerja, dan pekeliling tentang tarikh gaji belum ada dalam sumber laman ini.",
+"p": [],
+"q": [],
+"n": "Jika gaji anda lewat, hubungi unit kewangan atau unit sumber manusia jabatan.",
+"tiada": true
+}
+}
+},
+{
+"id": "gaji-minimum",
+"taj": "Gaji minimum",
+"kat": "Gaji dan potongan",
+"soalan": [
+"Berapa gaji minimum sekarang?",
+"Gaji saya RM1500 sebulan, sah ke?",
+"Gaji minimum sejam berapa?",
+"Gaji permulaan paling rendah penjawat awam berapa?"
+],
+"kata": "gaji minimum minima paling rendah rm1700 1700 1500 sejam sehari sebulan gaji permulaan terendah gpt",
+"jaw": {
+"sm": {
+"a": "RM1,700 sebulan, atau RM8.72 sejam. Mulai 1 Ogos 2025 kadar ini terpakai kepada semua majikan, termasuk yang ada kurang daripada 5 pekerja.",
+"p": [
+"Kadar harian: RM65.38 (6 hari seminggu), RM78.46 (5 hari) atau RM98.08 (4 hari).",
+"Pekerja domestik dikecualikan."
+],
+"q": [
+{
+"id": "pgm-5",
+"petik": "(1) Kadar gaji minimum yang kena dibayar kepada seseorang pekerja berkuat kuasa mulai 1 Ogos 2025 hendaklah seperti yang berikut: Kadar gaji minimum Bulanan Harian Setiap jam Bilangan hari bekerja dalam seminggu RM1,700 6 5 4 RM8.72 RM65.38 RM78.46 RM98.08"
+}
+],
+"n": "Kadar ini boleh disemak semula oleh Kerajaan. Pastikan tiada perintah baharu sebelum membuat tuntutan."
+},
+"sb": {
+"a": "RM1,700 sebulan, atau RM8.72 sejam. Mulai 1 Ogos 2025 kadar ini terpakai kepada semua majikan, termasuk yang ada kurang daripada 5 pekerja.",
+"p": [
+"Kadar harian: RM65.38 (6 hari seminggu), RM78.46 (5 hari) atau RM98.08 (4 hari).",
+"Pekerja domestik dikecualikan."
+],
+"q": [
+{
+"id": "pgm-5",
+"petik": "(1) Kadar gaji minimum yang kena dibayar kepada seseorang pekerja berkuat kuasa mulai 1 Ogos 2025 hendaklah seperti yang berikut: Kadar gaji minimum Bulanan Harian Setiap jam Bilangan hari bekerja dalam seminggu RM1,700 6 5 4 RM8.72 RM65.38 RM78.46 RM98.08"
+}
+],
+"n": "Kadar ini boleh disemak semula oleh Kerajaan. Pastikan tiada perintah baharu sebelum membuat tuntutan."
+},
+"sw": {
+"a": "RM1,700 sebulan, atau RM8.72 sejam. Mulai 1 Ogos 2025 kadar ini terpakai kepada semua majikan, termasuk yang ada kurang daripada 5 pekerja.",
+"p": [
+"Kadar harian: RM65.38 (6 hari seminggu), RM78.46 (5 hari) atau RM98.08 (4 hari).",
+"Pekerja domestik dikecualikan."
+],
+"q": [
+{
+"id": "pgm-5",
+"petik": "(1) Kadar gaji minimum yang kena dibayar kepada seseorang pekerja berkuat kuasa mulai 1 Ogos 2025 hendaklah seperti yang berikut: Kadar gaji minimum Bulanan Harian Setiap jam Bilangan hari bekerja dalam seminggu RM1,700 6 5 4 RM8.72 RM65.38 RM78.46 RM98.08"
+}
+],
+"n": "Kadar ini boleh disemak semula oleh Kerajaan. Pastikan tiada perintah baharu sebelum membuat tuntutan."
+},
+"kj": {
+"a": "Gaji Permulaan Terendah di bawah SSPA ialah RM1,500 sebulan untuk Gred 1. Angka ini gaji pokok dan belum termasuk elaun.",
+"p": [],
+"q": [
+{
+"id": "sspa-43",
+"petik": "GPT ditambah baik kepada RM1,500 sebulan bagi pegawai di Gred 1."
+}
+],
+"n": "Kadar ini daripada PP 1/2024. Pelarasan selepas itu, jika ada, belum dimasukkan dalam laman ini."
+}
+}
+},
+{
+"id": "potongan",
+"taj": "Potongan gaji",
+"kat": "Gaji dan potongan",
+"soalan": [
+"Majikan potong gaji sebab barang rosak, boleh ke?",
+"Apa potongan gaji yang dibenarkan?",
+"Gaji kena potong tanpa kebenaran saya"
+],
+"kata": "potong potongan gaji deduct rosak hilang denda lewat pinjaman pendahuluan kebenaran",
+"jaw": {
+"sm": {
+"a": "Majikan hanya boleh membuat potongan yang dibenarkan undang-undang, contohnya gaji terlebih bayar, ganti notis, pendahuluan gaji dan potongan yang diwajibkan undang-undang lain.",
+"p": [
+"Potongan lain perlu permintaan bertulis daripada anda, dan sesetengahnya perlu kelulusan Jabatan Tenaga Kerja juga.",
+"Denda atau ganti rugi barang rosak tidak ada dalam senarai potongan yang dibenarkan secara automatik."
+],
+"q": [
+{
+"id": "ea-24",
+"petik": "(1) No deductions shall be made by an employer from the wages of an employee otherwise than in accordance with"
+},
+{
+"id": "ea-24",
+"petik": "(2) It shall be lawful for an employer to make the following deductions: (a) deductions to the extent of any overpayment of wages made during the immediately preceding three months from the month in which deductions are to be made, by the employer to the employee by the employer’s mistake;"
+}
+],
+"n": ""
+},
+"sb": {
+"a": "Majikan hanya boleh membuat potongan yang dibenarkan undang-undang, contohnya gaji terlebih bayar, ganti notis, pendahuluan gaji dan potongan yang diwajibkan undang-undang lain.",
+"p": [
+"Potongan lain perlu permintaan bertulis daripada anda, dan sesetengahnya perlu kelulusan Jabatan Tenaga Kerja juga.",
+"Denda atau ganti rugi barang rosak tidak ada dalam senarai potongan yang dibenarkan secara automatik."
+],
+"q": [
+{
+"id": "sabah-113",
+"petik": "(1) No deductions shall be made by an employer from the wages of an employee otherwise than in accordance with"
+},
+{
+"id": "sabah-113",
+"petik": "(2) It shall be lawful for an employer to make the following deductions: (a) deductions to the extent of any overpayment of wages made during the immediately preceding three months from the month in which deductions are to be made, by the employer to the employee by the employer’s mistake;"
+}
+],
+"n": ""
+},
+"sw": {
+"a": "Majikan hanya boleh membuat potongan yang dibenarkan undang-undang, contohnya gaji terlebih bayar, ganti notis, pendahuluan gaji dan potongan yang diwajibkan undang-undang lain.",
+"p": [
+"Potongan lain perlu permintaan bertulis daripada anda, dan sesetengahnya perlu kelulusan Jabatan Tenaga Kerja juga.",
+"Denda atau ganti rugi barang rosak tidak ada dalam senarai potongan yang dibenarkan secara automatik."
+],
+"q": [
+{
+"id": "swk-114",
+"petik": "(1) No deductions shall be made by an employer from the wages of an employee otherwise than in accordance with"
+},
+{
+"id": "swk-114",
+"petik": "(2) It shall be lawful for an employer to make the following deductions: (a) deductions to the extent of any overpayment of wages made during the immediately preceding three months from the month in which deductions are to be made, by the employer to the employee by the employer’s mistake;"
+}
+],
+"n": ""
+},
+"kj": {
+"a": "Emolumen anda boleh dilucuthakkan jika anda didapati bersalah kerana tidak hadir tanpa cuti. Lucut hak emolumen dan denda juga antara hukuman tatatertib.",
+"p": [
+"Anda mesti diberitahu secara bertulis tentang pelucuthakan itu."
+],
+"q": [
+{
+"id": "p395-27",
+"petik": "pegawai itu tidak berhak kepada apa-apa emolumen bagi tempoh ketidakhadirannya"
+},
+{
+"id": "p395-38",
+"petik": "(b) denda; (c) lucut hak emolumen;"
+}
+],
+"n": "Potongan lain seperti pinjaman perumahan belum ada dalam sumber laman ini."
+}
+}
+},
+{
+"id": "gaji-akhir",
+"taj": "Gaji terakhir selepas berhenti",
+"kat": "Gaji dan potongan",
+"soalan": [
+"Bila majikan kena bayar gaji terakhir lepas saya resign?",
+"Dah berhenti tapi gaji akhir belum dapat",
+"Baki cuti boleh tukar duit bila berhenti?"
+],
+"kata": "gaji terakhir akhir last selepas berhenti resign baki cuti tukar duit final pay",
+"jaw": {
+"sm": {
+"a": "Jika kontrak tamat dengan notis biasa, gaji yang tertunggak mesti dibayar selewat-lewatnya pada hari terakhir anda bekerja. Baki cuti tahunan yang layak juga mesti dibayar.",
+"p": [
+"Baki cuti tidak dibayar jika anda dibuang kerja kerana salah laku."
+],
+"q": [
+{
+"id": "ea-20",
+"petik": "shall be paid to such employee not later than the day on which such contract of service so terminates."
+},
+{
+"id": "ea-60E",
+"petik": "(3A) If the contract of service has been terminated by either party before an employee has taken the paid annual leave to which he is entitled under this section, the employer shall pay the employee his ordinary rate of pay in respect of every day of such leave"
+}
+],
+"n": ""
+},
+"sb": {
+"a": "Jika kontrak tamat dengan notis biasa, gaji yang tertunggak mesti dibayar selewat-lewatnya pada hari terakhir anda bekerja.",
+"p": [],
+"q": [
+{
+"id": "a1753-108A",
+"petik": "shall be paid to such employee not later than the day on which such contract of service so terminates."
+}
+],
+"n": ""
+},
+"sw": {
+"a": "Jika kontrak tamat dengan notis biasa, gaji yang tertunggak mesti dibayar pada hari kontrak itu tamat. Jika majikan yang menamatkan dan itu tidak dapat dibuat, pada hari bekerja pertama selepasnya.",
+"p": [],
+"q": [
+{
+"id": "a1754-109A",
+"petik": "(1) The wages, less lawful deductions, earned by but not yet paid to an employee shall be paid to such employee on the day on which such contract of service is terminated in accordance with"
+},
+{
+"id": "a1754-109A",
+"petik": "or, if this is not possible, on the first day, not being a rest day or gazetted holiday, after the day on which such contract of service is terminated."
+}
+],
+"n": ""
+},
+"kj": {
+"a": "Peraturan pembayaran emolumen terakhir pegawai awam belum ada dalam sumber laman ini.",
+"p": [],
+"q": [],
+"n": "Tanya unit kewangan jabatan, terutama tentang baki cuti dan gaji bagi bulan terakhir.",
+"tiada": true
+}
+}
+},
+{
+"id": "waktu-kerja",
+"taj": "Waktu bekerja dan waktu rehat",
+"kat": "Waktu bekerja",
+"soalan": [
+"Berapa jam maksimum kerja seminggu?",
+"Saya kerja 10 jam sehari, boleh ke?",
+"Berapa lama waktu rehat masa kerja?",
+"Waktu pejabat penjawat awam pukul berapa?"
+],
+"kata": "jam waktu bekerja sehari seminggu 45 48 maksimum had rehat makan tengah hari pejabat masuk pulang fleksi wbf",
+"jaw": {
+"sm": {
+"a": "Had biasa ialah 8 jam sehari dan 45 jam seminggu. Anda juga mesti diberi rehat sekurang-kurangnya 30 minit selepas bekerja 5 jam berturut-turut.",
+"p": [
+"Dengan kerja lebih masa pun, jumlahnya tidak boleh melebihi 12 jam sehari kecuali dalam kecemasan tertentu.",
+"Waktu kerja dalam sehari, termasuk rehat, tidak boleh direntang melebihi 10 jam."
+],
+"q": [
+{
+"id": "ea-60A",
+"petik": "(a) more than five consecutive hours without a period of leisure of not less than thirty minutes duration; (b) more than eight hours in one day; (c) in excess of a spread over period of ten hours in one day; (d) more than forty-five hours in one week"
+}
+],
+"n": ""
+},
+"sb": {
+"a": "Had biasa ialah 8 jam sehari dan 45 jam seminggu (dahulu 48 jam, dipinda mulai 1 Mei 2025). Anda juga mesti diberi rehat sekurang-kurangnya 30 minit selepas bekerja 5 jam berturut-turut.",
+"p": [
+"Dengan kerja lebih masa pun, jumlahnya tidak boleh melebihi 12 jam sehari kecuali dalam kecemasan tertentu."
+],
+"q": [
+{
+"id": "sabah-104a",
+"petik": "(a) more than five consecutive hours without a period of leisure of not less than thirty minutes duration; (b) more than eight hours in one day;"
+},
+{
+"id": "a1753-104",
+"petik": "(b) dalam subseksyen (1), dengan menggantikan perkataan “forty-eight” di mana-mana jua terdapat dengan perkataan “forty-five”"
+}
+],
+"n": ""
+},
+"sw": {
+"a": "Had biasa ialah 8 jam sehari dan 45 jam seminggu (dahulu 48 jam, dipinda mulai 1 Mei 2025). Anda juga mesti diberi rehat sekurang-kurangnya 30 minit selepas bekerja 5 jam berturut-turut.",
+"p": [
+"Dengan kerja lebih masa pun, jumlahnya tidak boleh melebihi 12 jam sehari kecuali dalam kecemasan tertentu."
+],
+"q": [
+{
+"id": "swk-105a",
+"petik": "(a) more than five consecutive hours without a period of leisure of not less than thirty minutes duration; (b) more than eight hours in one day;"
+},
+{
+"id": "a1754-105",
+"petik": "(b) dalam subseksyen (1), dengan menggantikan perkataan “forty-eight” di mana-mana jua terdapat dengan perkataan “forty-five”"
+}
+],
+"n": ""
+},
+"kj": {
+"a": "Waktu pejabat ialah 9 jam sehari termasuk rehat. Dengan Waktu Bekerja Fleksi, anda boleh masuk antara 7.30 hingga 9.00 pagi dan pulang antara 4.30 hingga 6.00 petang.",
+"p": [
+"Di Kedah, Kelantan dan Terengganu, hari Khamis ialah 7 jam 30 minit."
+],
+"q": [
+{
+"id": "sr4-4.1.1",
+"petik": "waktu pejabat adalah bermula dari pukul 7.30 pagi hingga 6.00 petang kecuali pada hari Khamis di negeri Kedah, Kelantan dan Terengganu iaitu bermula dari pukul 7.30 pagi hingga 4.30 petang."
+}
+],
+"n": "Ini peraturan untuk pegawai Persekutuan. Kakitangan negeri, badan berkanun dan pihak berkuasa tempatan perlu semak sama ada majikan mereka sudah menerima pakai pekeliling ini."
+}
+}
+},
+{
+"id": "syif",
+"taj": "Kerja syif",
+"kat": "Waktu bekerja",
+"soalan": [
+"Kerja syif berapa jam maksimum?",
+"Syif 12 jam sehari sah ke?",
+"Jururawat kerja syif berapa jam seminggu?"
+],
+"kata": "syif shift giliran malam 12 jam bertugas purata",
+"jaw": {
+"sm": {
+"a": "Pekerja syif boleh bekerja lebih 8 jam sehari, tetapi puratanya tidak boleh melebihi 45 jam seminggu dalam tempoh 3 minggu.",
+"p": [
+"Had keseluruhan 12 jam sehari masih terpakai."
+],
+"q": [
+{
+"id": "ea-60C",
+"petik": "the average number of hours worked over any period of three weeks, or over any period exceeding three weeks as may be approved by the Director General, shall not exceed forty-five per week."
+}
+],
+"n": ""
+},
+"sb": {
+"a": "Had 12 jam sehari terpakai, walau apa pun jadual syif, kecuali dalam keadaan kecemasan tertentu. Had purata mingguan juga sudah dipinda daripada 48 kepada 45 jam.",
+"p": [],
+"q": [
+{
+"id": "sabah-104c",
+"petik": "no employer shall require any employee under any circumstances to work for more than twelve hours in any one day."
+}
+],
+"n": ""
+},
+"sw": {
+"a": "Had 12 jam sehari terpakai, walau apa pun jadual syif, kecuali dalam keadaan kecemasan tertentu. Had purata mingguan juga sudah dipinda daripada 48 kepada 45 jam.",
+"p": [],
+"q": [
+{
+"id": "swk-105c",
+"petik": "no employer shall require any employee under any circumstances to work for more than twelve hours in any one day."
+}
+],
+"n": ""
+},
+"kj": {
+"a": "Syif pegawai awam ialah 45 jam seminggu termasuk rehat, antara 8 hingga 12 jam sehari. Anda mesti diberi 1 hingga 3 hari rehat seminggu.",
+"p": [
+"Jika purata 4 minggu melebihi 45 jam, lebihan itu dikira kerja lebih masa."
+],
+"q": [
+{
+"id": "sr4-4.4.1",
+"petik": "(i) jumlah jam bekerja seminggu adalah 45 jam termasuk waktu rehat;"
+},
+{
+"id": "sr4-4.4.1",
+"petik": "(iv) jumlah jam bekerja sehari adalah di antara lapan (8) jam hingga 12 jam termasuk satu (1) jam rehat dalam tempoh waktu bekerja tersebut;"
+}
+],
+"n": "Ini peraturan untuk pegawai Persekutuan. Kakitangan negeri, badan berkanun dan pihak berkuasa tempatan perlu semak sama ada majikan mereka sudah menerima pakai pekeliling ini."
+}
+}
+},
+{
+"id": "lebih-masa",
+"taj": "Bayaran kerja lebih masa (OT)",
+"kat": "Waktu bekerja",
+"soalan": [
+"Macam mana kira OT?",
+"Berapa kadar overtime?",
+"Bos suruh kerja lebih masa tapi tak bayar",
+"Siapa layak elaun lebih masa penjawat awam?"
+],
+"kata": "ot overtime lebih masa elaun elm klm kadar kira pengiraan jam pekali tak bayar",
+"jaw": {
+"sm": {
+"a": "Sekurang-kurangnya 1.5 kali kadar gaji sejam anda untuk setiap jam lebih masa pada hari biasa.",
+"p": [
+"Pada hari rehat, sekurang-kurangnya 2 kali kadar sejam. Pada hari kelepasan am, sekurang-kurangnya 3 kali.",
+"Jumlah jam kerja sehari tidak boleh melebihi 12 jam."
+],
+"q": [
+{
+"id": "ea-60A",
+"petik": "(3) (a) For any overtime work carried out in excess of the normal hours of work, the employee shall be paid at a rate not less than one and half times his hourly rate of pay irrespective of the basis on which his rate of pay is fixed."
+}
+],
+"n": "Kadar ini tidak wajib di bawah undang-undang jika gaji anda melebihi RM4,000 sebulan. Semak kontrak anda."
+},
+"sb": {
+"a": "Sekurang-kurangnya 1.5 kali kadar gaji sejam anda untuk setiap jam lebih masa pada hari biasa.",
+"p": [
+"Pada hari rehat, sekurang-kurangnya 2 kali kadar sejam. Pada hari kelepasan am, sekurang-kurangnya 3 kali.",
+"Jumlah jam kerja sehari tidak boleh melebihi 12 jam."
+],
+"q": [
+{
+"id": "sabah-104b",
+"petik": "(6) For any overtime work carried out in excess of the normal hours of work, the employee shall be paid at a rate which is not less than one and a half times his hourly rate of pay irrespective of the basis on which his rate of pay is fixed."
+}
+],
+"n": "Kadar ini tidak wajib di bawah undang-undang jika gaji anda melebihi RM4,000 sebulan. Semak kontrak anda."
+},
+"sw": {
+"a": "Sekurang-kurangnya 1.5 kali kadar gaji sejam anda untuk setiap jam lebih masa pada hari biasa.",
+"p": [
+"Pada hari rehat, sekurang-kurangnya 2 kali kadar sejam. Pada hari kelepasan am, sekurang-kurangnya 3 kali.",
+"Jumlah jam kerja sehari tidak boleh melebihi 12 jam."
+],
+"q": [
+{
+"id": "swk-105b",
+"petik": "(6) For any overtime work carried out in excess of the normal hours of work, the employee shall be paid at a rate which is not less than one and a half times his hourly rate of pay irrespective of the basis on which his rate of pay is fixed."
+}
+],
+"n": "Kadar ini tidak wajib di bawah undang-undang jika gaji anda melebihi RM4,000 sebulan. Semak kontrak anda."
+},
+"kj": {
+"a": "Elaun Lebih Masa dikira: (gaji pokok x 12) ÷ (313 x 8) x pekali x jumlah jam. Pekali hari bekerja biasa ialah 1⅛ (siang) atau 1¼ (malam).",
+"p": [
+"Arahan kerja lebih masa mesti bertulis.",
+"Pengurusan Tertinggi, Pengurusan dan Profesional serta beberapa pasukan beruniform tidak layak ELM. Sesetengahnya boleh dapat Cuti Gantian."
+],
+"q": [
+{
+"id": "sr4-4.3.1b",
+"petik": "Gaji Pokok x 12 bulan x Pekali x Jumlah Jam KLM 313 hari x 8 jam"
+},
+{
+"id": "sr4-4.3.1b",
+"petik": "1. Kerja Siang 1 ⅛ kali 1 ¼ kali *1 ¾ kali 2. Kerja Malam 1 ¼ kali 1 ½ kali *2 kali"
+}
+],
+"n": "Ini peraturan untuk pegawai Persekutuan. Kakitangan negeri, badan berkanun dan pihak berkuasa tempatan perlu semak sama ada majikan mereka sudah menerima pakai pekeliling ini."
+}
+}
+},
+{
+"id": "hari-rehat",
+"taj": "Hari rehat mingguan",
+"kat": "Waktu bekerja",
+"soalan": [
+"Berapa hari cuti dalam seminggu?",
+"Boleh ke majikan paksa kerja hari Ahad?",
+"Kerja hari rehat dapat bayaran berapa?"
+],
+"kata": "hari rehat off day ahad sabtu mingguan paksa kerja cuti seminggu bayaran rest day",
+"jaw": {
+"sm": {
+"a": "Anda layak sekurang-kurangnya 1 hari rehat penuh setiap minggu, dan secara amnya tidak boleh dipaksa bekerja pada hari itu. Jika bekerja, pekerja bergaji bulanan dapat tambahan setengah hari gaji (kerja separuh hari atau kurang) atau sehari gaji (lebih daripada itu).",
+"p": [
+"Pekerja bergaji harian dapat 1 atau 2 hari gaji.",
+"Melebihi waktu biasa: sekurang-kurangnya 2 kali kadar sejam."
+],
+"q": [
+{
+"id": "ea-59",
+"petik": "(1) Every employee shall be allowed in each week a rest day of one whole day as may be determined from time to time by the employer"
+},
+{
+"id": "ea-60",
+"petik": "no employee shall be compelled to work on a rest day unless he is engaged in work which by reason of its nature requires to be carried on continuously or continually by two or more shifts"
+},
+{
+"id": "ea-60",
+"petik": "(b) In the case of an employee employed on a monthly or weekly rate of pay who works on a rest day, he shall be paid for any period of work— (i) which does not exceed half his normal hours of work, wages equivalent to half the ordinary rate of pay for work done on that day; or (ii) which is more than half but which does not exceed his normal hours of work, one day’s wages at the ordinary rate of pay for work done on that day."
+}
+],
+"n": "Kadar bayaran ini tidak wajib di bawah undang-undang jika gaji anda melebihi RM4,000 sebulan. Semak kontrak anda."
+},
+"sb": {
+"a": "Anda layak sekurang-kurangnya 1 hari rehat penuh setiap minggu, dan secara amnya tidak boleh dipaksa bekerja pada hari itu. Jika bekerja, pekerja bergaji bulanan dapat tambahan setengah hari gaji (kerja separuh hari atau kurang) atau sehari gaji (lebih daripada itu).",
+"p": [
+"Pekerja bergaji harian dapat 1 atau 2 hari gaji.",
+"Melebihi waktu biasa: sekurang-kurangnya 2 kali kadar sejam."
+],
+"q": [
+{
+"id": "sabah-104B",
+"petik": "(1) Every employee shall be allowed in each week a rest day of one whole day as may be determined from time to time by the employer"
+},
+{
+"id": "sabah-104Ca",
+"petik": "no employee shall be compelled to work on a rest day unless he is engaged in work which by reason of its nature requires to be carried on continuously or continually by two or more shifts"
+},
+{
+"id": "sabah-104Cb",
+"petik": "(3) An employee employed on a monthly rate of pay who works on a rest day shall be paid for any period of work— (a) which does not exceed half his normal hours of work, wages equivalent to half the ordinary rate of pay for work done on that day; or (b) which is more than half but which does not exceed his normal hours of work, one day’s wages at the ordinary rate of pay for work done on that day."
+}
+],
+"n": "Kadar bayaran ini tidak wajib di bawah undang-undang jika gaji anda melebihi RM4,000 sebulan. Semak kontrak anda."
+},
+"sw": {
+"a": "Anda layak sekurang-kurangnya 1 hari rehat penuh setiap minggu, dan secara amnya tidak boleh dipaksa bekerja pada hari itu. Jika bekerja, pekerja bergaji bulanan dapat tambahan setengah hari gaji (kerja separuh hari atau kurang) atau sehari gaji (lebih daripada itu).",
+"p": [
+"Pekerja bergaji harian dapat 1 atau 2 hari gaji.",
+"Melebihi waktu biasa: sekurang-kurangnya 2 kali kadar sejam."
+],
+"q": [
+{
+"id": "swk-105B",
+"petik": "(1) Every employee shall be allowed in each week a rest day of one whole day as may be determined from time to time by the employer"
+},
+{
+"id": "swk-105Ca",
+"petik": "no employee shall be compelled to work on a rest day unless he is engaged in work which by reason of its nature requires to be carried on continuously or continually by two or more shifts"
+},
+{
+"id": "swk-105Cb",
+"petik": "(3) An employee employed on a monthly rate of pay who works on a rest day shall be paid for any period of work— (a) which does not exceed half his normal hours of work, wages equivalent to half the ordinary rate of pay for work done on that day; or (b) which is more than half but which does not exceed his normal hours of work, one day’s wages at the ordinary rate of pay for work done on that day."
+}
+],
+"n": "Kadar bayaran ini tidak wajib di bawah undang-undang jika gaji anda melebihi RM4,000 sebulan. Semak kontrak anda."
+},
+"kj": {
+"a": "Pegawai waktu pejabat bekerja 5 hari seminggu. Pegawai syif mesti diberi 1 hingga 3 hari rehat seminggu. Kerja yang diarahkan pada hari rehat dikira lebih masa dengan pekali 1¼ (siang) atau 1½ (malam).",
+"p": [],
+"q": [
+{
+"id": "sr4-4.4.1",
+"petik": "(vi) pegawai juga hendaklah diberikan minimum satu (1) hari rehat atau maksimum tiga (3) hari rehat dalam seminggu"
+},
+{
+"id": "sr4-4.3.1b",
+"petik": "1. Kerja Siang 1 ⅛ kali 1 ¼ kali *1 ¾ kali 2. Kerja Malam 1 ¼ kali 1 ½ kali *2 kali"
+}
+],
+"n": "Ini peraturan untuk pegawai Persekutuan. Kakitangan negeri, badan berkanun dan pihak berkuasa tempatan perlu semak sama ada majikan mereka sudah menerima pakai pekeliling ini."
+}
+}
+},
+{
+"id": "fleksi",
+"taj": "Kerja dari rumah dan waktu fleksibel",
+"kat": "Waktu bekerja",
+"soalan": [
+"Boleh ke saya minta kerja dari rumah?",
+"Nak mohon WFH",
+"Majikan tolak permohonan kerja fleksibel"
+],
+"kata": "wfh kerja dari rumah bdr bekerja dari rumah fleksibel fleksi hibrid remote mohon permohonan aturan kerja",
+"jaw": {
+"sm": {
+"a": "Anda boleh memohon secara bertulis untuk mengubah waktu, hari atau tempat kerja. Majikan mesti menjawab dalam 60 hari, dan jika menolak, mesti beri alasan. Ini hak untuk memohon, bukan hak untuk diluluskan.",
+"p": [],
+"q": [
+{
+"id": "ea-60P",
+"petik": "an employee may apply to an employer for a flexible working arrangement to vary the hours of work, days of work or place of work in relation to his employment."
+},
+{
+"id": "ea-60Q",
+"petik": "(2) Upon the application made under subsection (1), an employer shall, within sixty days from the date such application is received, approve or refuse the application."
+}
+],
+"n": ""
+},
+"sb": {
+"a": "Anda boleh memohon secara bertulis untuk mengubah waktu, hari atau tempat kerja. Majikan mesti menjawab dalam 60 hari, dan jika menolak, mesti beri alasan. Ini hak untuk memohon, bukan hak untuk diluluskan.",
+"p": [],
+"q": [
+{
+"id": "a1753-120A",
+"petik": "an employee may apply to an employer for a flexible working arrangement to vary hours of work, days of work or place of work in relation to his employment."
+},
+{
+"id": "a1753-120B",
+"petik": "(2) Upon application made under subsection (1), an employer shall, within sixty days from the date such application is received, approve or refuse the application."
+}
+],
+"n": ""
+},
+"sw": {
+"a": "Anda boleh memohon secara bertulis untuk mengubah waktu, hari atau tempat kerja. Majikan mesti menjawab dalam 60 hari, dan jika menolak, mesti beri alasan. Ini hak untuk memohon, bukan hak untuk diluluskan.",
+"p": [],
+"q": [
+{
+"id": "a1754-121A",
+"petik": "an employee may apply to an employer for a flexible working arrangement to vary the hours of work, days of work or place of work in relation to his employment."
+},
+{
+"id": "a1754-121B",
+"petik": "(2) Upon the application made under subsection (1), an employer shall, within sixty days from the date such application is received, approve or refuse the application."
+}
+],
+"n": ""
+},
+"kj": {
+"a": "Boleh, dengan permohonan dan kelulusan Ketua Jabatan. Bekerja Dari Rumah boleh dibuat sehari penuh atau separuh hari dan dikira sebagai hadir bertugas.",
+"p": [
+"Pegawai yang bekerja dari rumah tidak layak Elaun Lebih Masa."
+],
+"q": [
+{
+"id": "sr4-4.1.2",
+"petik": "7. BDR memperuntukkan pegawai melaksanakan tugas hakiki atau tugas-tugas rasmi lain dari Rumah pada hari bekerjanya sama ada secara sepenuh hari atau separuh hari bagi sesuatu tempoh, mengikut kesesuaian tertakluk kepada kepentingan perkhidmatan awam dan diambil kira sebagai hadir bertugas."
+},
+{
+"id": "sr4-4.1.2",
+"petik": "(iii) membuat permohonan dan mendapat kelulusan daripada Ketua Jabatan."
+}
+],
+"n": "Ini peraturan untuk pegawai Persekutuan. Kakitangan negeri, badan berkanun dan pihak berkuasa tempatan perlu semak sama ada majikan mereka sudah menerima pakai pekeliling ini."
+}
+}
+},
+{
+"id": "keluar-pejabat",
+"taj": "Keluar sekejap waktu kerja",
+"kat": "Waktu bekerja",
+"soalan": [
+"Boleh keluar pejabat sekejap untuk urusan peribadi?",
+"Nak ambil anak di sekolah masa waktu kerja",
+"Time off waktu pejabat berapa jam?"
+],
+"kata": "keluar pejabat sekejap urusan peribadi persendirian time off time-off meninggalkan pejabat ambil anak sekolah bank",
+"jaw": {
+"sm": {
+"a": "Akta Kerja 1955 tidak memberi hak khusus untuk keluar seketika pada waktu kerja. Ia bergantung pada budi bicara majikan atau polisi syarikat.",
+"p": [],
+"q": [],
+"n": "",
+"tiada": true
+},
+"sb": {
+"a": "Ordinan Buruh Sabah tidak memberi hak khusus untuk keluar seketika pada waktu kerja. Ia bergantung pada budi bicara majikan atau polisi syarikat.",
+"p": [],
+"q": [],
+"n": "",
+"tiada": true
+},
+"sw": {
+"a": "Ordinan Buruh Sarawak tidak memberi hak khusus untuk keluar seketika pada waktu kerja. Ia bergantung pada budi bicara majikan atau polisi syarikat.",
+"p": [],
+"q": [],
+"n": "",
+"tiada": true
+},
+"kj": {
+"a": "Boleh dengan kelulusan Pegawai Penyelia terlebih dahulu. Hadnya 4 jam sehari atau separuh waktu bekerja sehari, mana yang lebih rendah.",
+"p": [
+"Jika melebihi had itu, pegawai perlu menggunakan cuti.",
+"Penyelia boleh meminta anda menggantikan semula tempoh itu."
+],
+"q": [
+{
+"id": "sr4-4.2.2",
+"petik": "d) tempoh maksimum yang dibenarkan untuk tujuan meninggalkan pejabat dalam waktu bekerja hendaklah tidak melebihi 4 jam sehari atau separuh daripada waktu bekerja sehari (tidak termasuk waktu rehat), mana yang lebih rendah."
+}
+],
+"n": "Ini peraturan untuk pegawai Persekutuan. Kakitangan negeri, badan berkanun dan pihak berkuasa tempatan perlu semak sama ada majikan mereka sudah menerima pakai pekeliling ini."
+}
+}
+},
+{
+"id": "cuti-tahunan",
+"taj": "Cuti tahunan atau cuti rehat",
+"kat": "Cuti",
+"soalan": [
+"Berapa hari cuti tahunan saya layak?",
+"Annual leave berapa hari setahun?",
+"Cuti rehat penjawat awam gred 29 berapa hari?"
+],
+"kata": "cuti tahunan annual leave al cuti rehat berapa hari setahun gred layak",
+"jaw": {
+"sm": {
+"a": "8 hari setahun (kerja kurang 2 tahun), 12 hari (2 hingga kurang 5 tahun) atau 16 hari (5 tahun ke atas). Ini minimum; kontrak anda boleh beri lebih.",
+"p": [
+"Cuti tahunan adalah tambahan kepada hari rehat dan hari kelepasan am.",
+"Jika berhenti sebelum cukup setahun, cuti dikira mengikut bulan yang sudah genap."
+],
+"q": [
+{
+"id": "ea-60E",
+"petik": "(a) eight days for every twelve months of continuous service with the same employer if he has been employed by that employer for a period of less than two years; (b) twelve days for every twelve months of continuous service with the same employer if he has been employed by that employer for a period of two years or more but less than five years; and (c) sixteen days for every twelve months of continuous service with the same employer if he has been employed by that employer for a period of five years or more"
+}
+],
+"n": ""
+},
+"sb": {
+"a": "8 hari setahun (kerja kurang 2 tahun), 12 hari (2 hingga kurang 5 tahun) atau 16 hari (5 tahun ke atas). Ini minimum; kontrak anda boleh beri lebih.",
+"p": [
+"Cuti tahunan adalah tambahan kepada hari rehat dan hari kelepasan am.",
+"Jika berhenti sebelum cukup setahun, cuti dikira mengikut bulan yang sudah genap."
+],
+"q": [
+{
+"id": "sabah-104D",
+"petik": "(a) eight days for every twelve months of continuous service with the same employer if he has been employed by that employer for a period of less than two years; (b) twelve days for every twelve months of continuous service with the same employer if he has been employed by that employer for a period of two years or more but less than five years; and (c) sixteen days for every twelve months of continuous service with the same employer if he has been employed by that employer for a period of five years or more"
+}
+],
+"n": ""
+},
+"sw": {
+"a": "8 hari setahun (kerja kurang 2 tahun), 12 hari (2 hingga kurang 5 tahun) atau 16 hari (5 tahun ke atas). Ini minimum; kontrak anda boleh beri lebih.",
+"p": [
+"Cuti tahunan adalah tambahan kepada hari rehat dan hari kelepasan am.",
+"Jika berhenti sebelum cukup setahun, cuti dikira mengikut bulan yang sudah genap."
+],
+"q": [
+{
+"id": "swk-105D",
+"petik": "(a) eight days for every twelve months of continuous service with the same employer if he has been employed by that employer for a period of less than two years; (b) twelve days for every twelve months of continuous service with the same employer if he has been employed by that employer for a period of two years or more but less than five years; and (c) sixteen days for every twelve months of continuous service with the same employer if he has been employed by that employer for a period of five years or more"
+}
+],
+"n": ""
+},
+"kj": {
+"a": "Bagi lantikan pertama mulai 1 Januari 2009: Gred 1 hingga 20 dapat 20 hari, naik kepada 25 hari selepas 10 tahun. Gred 21 ke atas dapat 25 hari.",
+"p": [
+"Lantikan lebih awal yang menolak opsyen boleh dapat 20 hingga 35 hari.",
+"Kontrak dan sementara: 20 hari (Gred 1 hingga 20) atau 25 hari (Gred 21 ke atas).",
+"Guru yang mengajar, tentera, polis dan penguat kuasa maritim ada peraturan berasingan."
+],
+"q": [
+{
+"id": "sr5-5.1.1",
+"petik": "31 - 54 25 hari 25 hari 21 - 30 25 hari 25 hari 1 - 20 20 hari 25 hari"
+},
+{
+"id": "sr5-5.1.1",
+"petik": "(iv) bagi pegawai lantikan pertama mulai 1 Januari 2009, kadar kelayakan Cuti Rehat tahunan ditetapkan mengikut peruntukan dalam PP Bil. 14/2008 adalah seperti dalam Jadual 3 di atas."
+}
+],
+"n": "Ini peraturan untuk pegawai Persekutuan. Kakitangan negeri, badan berkanun dan pihak berkuasa tempatan perlu semak sama ada majikan mereka sudah menerima pakai pekeliling ini."
+}
+}
+},
+{
+"id": "bawa-cuti",
+"taj": "Bawa cuti ke tahun depan atau tukar duit",
+"kat": "Cuti",
+"soalan": [
+"Cuti tak habis boleh bawa ke tahun depan?",
+"Baki cuti tahunan hangus ke?",
+"Boleh tukar cuti jadi duit?"
+],
+"kata": "bawa hadapan carry forward tahun depan hangus luput baki cuti tak habis tukar duit encash kumpul",
+"jaw": {
+"sm": {
+"a": "Cuti mesti diambil dalam 12 bulan selepas tahun cuti itu tamat. Selepas itu ia luput, kecuali majikan minta anda tidak mengambilnya dan anda bersetuju secara bertulis; dalam kes itu anda dapat bayaran ganti.",
+"p": [],
+"q": [
+{
+"id": "ea-60E",
+"petik": "(2) The employer shall grant and the employee shall take such leave not later than twelve months after the end of every twelve months continuous service and any employee who fails to take such leave at the end of such period shall thereupon cease to be entitled thereto"
+}
+],
+"n": ""
+},
+"sb": {
+"a": "Cuti mesti diambil dalam 12 bulan selepas tahun cuti itu tamat. Selepas itu ia luput, kecuali majikan minta anda tidak mengambilnya dan anda bersetuju secara bertulis; dalam kes itu anda dapat bayaran ganti.",
+"p": [],
+"q": [
+{
+"id": "sabah-104D",
+"petik": "(4) The employer shall grant and the employee shall take such leave not later than twelve months after the end of every twelve months continuous service and any employee who fails to take such leave at the end of such period shall thereupon cease to be entitled thereto"
+}
+],
+"n": ""
+},
+"sw": {
+"a": "Cuti mesti diambil dalam 12 bulan selepas tahun cuti itu tamat. Selepas itu ia luput, kecuali majikan minta anda tidak mengambilnya dan anda bersetuju secara bertulis; dalam kes itu anda dapat bayaran ganti.",
+"p": [],
+"q": [
+{
+"id": "swk-105D",
+"petik": "(4) The employer shall grant and the employee shall take such leave not later than twelve months after the end of every twelve months continuous service and any employee who fails to take such leave at the end of such period shall thereupon cease to be entitled thereto"
+}
+],
+"n": ""
+},
+"kj": {
+"a": "Jika cuti tidak dapat diambil kerana kepentingan perkhidmatan, baki dua tahun boleh dikumpul ke tahun ketiga. Cuti tahun pertama yang tidak habis akan luput pada akhir tahun ketiga.",
+"p": [],
+"q": [
+{
+"id": "sr5-5.1.6",
+"petik": "dibenarkan mengumpul baki cuti rehatnya yang ia berkelayakan dalam tempoh dua tahun perkhidmatan, ke tahun ketiga. Cuti tahun pertama yang tidak dihabiskan dalam tahun ketiga akan luput pada akhir tahun ketiga."
+}
+],
+"n": "Ini peraturan untuk pegawai Persekutuan. Kakitangan negeri, badan berkanun dan pihak berkuasa tempatan perlu semak sama ada majikan mereka sudah menerima pakai pekeliling ini."
+}
+}
+},
+{
+"id": "cuti-sakit",
+"taj": "Cuti sakit (MC)",
+"kat": "Cuti",
+"soalan": [
+"Berapa hari MC setahun?",
+"Cuti sakit dibayar gaji tak?",
+"Masuk wad dapat cuti berapa hari?",
+"Majikan tak terima MC klinik swasta"
+],
+"kata": "mc cuti sakit medical leave sakit demam klinik swasta wad hospital sijil sakit bayar gaji doktor",
+"jaw": {
+"sm": {
+"a": "14 hari setahun (kerja kurang 2 tahun), 18 hari (2 hingga kurang 5 tahun) atau 22 hari (5 tahun ke atas), semuanya bergaji. Jika perlu masuk wad, ada 60 hari lagi yang dikira berasingan.",
+"p": [
+"Maklumkan majikan dalam 48 jam dari mula cuti sakit, jika tidak ia boleh dikira ponteng.",
+"Jika majikan ada doktor panel, gunakan doktor itu dahulu kecuali tidak praktikal."
+],
+"q": [
+{
+"id": "ea-60F",
+"petik": "(i) of fourteen days in the aggregate in each calendar year if the employee has been employed for less than two years; (ii) of eighteen days in the aggregate in each calendar year if the employee has been employed for two years or more but less than five years; (iii) of twenty-two days in the aggregate in each calendar year if the employee has been employed for five years or more"
+},
+{
+"id": "ea-60F",
+"petik": "(bb) of sixty days in the aggregate in each calendar year if hospitalization is necessary"
+}
+],
+"n": ""
+},
+"sb": {
+"a": "14 hari setahun (kerja kurang 2 tahun), 18 hari (2 hingga kurang 5 tahun) atau 22 hari (5 tahun ke atas), semuanya bergaji. Jika perlu masuk wad, ada 60 hari lagi yang dikira berasingan.",
+"p": [
+"Maklumkan majikan dalam 48 jam dari mula cuti sakit, jika tidak ia boleh dikira ponteng.",
+"Jika majikan ada doktor panel, gunakan doktor itu dahulu kecuali tidak praktikal."
+],
+"q": [
+{
+"id": "sabah-104Ea",
+"petik": "(i) of fourteen days in the aggregate in each calendar year if the employee has been employed for less than two years; (ii) of eighteen days in the aggregate in each calendar year if the employee has been employed for two years or more but less than five years; (iii) of twenty-two days in the aggregate in each calendar year if the employee has been employed for five years or more"
+},
+{
+"id": "sabah-104Eb",
+"petik": "(ab) of sixty days in the aggregate in each calendar year if hospitalisation is necessary"
+}
+],
+"n": ""
+},
+"sw": {
+"a": "14 hari setahun (kerja kurang 2 tahun), 18 hari (2 hingga kurang 5 tahun) atau 22 hari (5 tahun ke atas), semuanya bergaji. Jika perlu masuk wad, ada 60 hari lagi yang dikira berasingan.",
+"p": [
+"Maklumkan majikan dalam 48 jam dari mula cuti sakit, jika tidak ia boleh dikira ponteng.",
+"Jika majikan ada doktor panel, gunakan doktor itu dahulu kecuali tidak praktikal."
+],
+"q": [
+{
+"id": "swk-105Ea",
+"petik": "(i) of fourteen days in the aggregate in each calendar year if the employee has been employed for less than two years; (ii) of eighteen days in the aggregate in each calendar year if the employee has been employed for two years or more but less than five years; (iii) of twenty-two days in the aggregate in each calendar year if the employee has been employed for five years or more"
+},
+{
+"id": "swk-105Eb",
+"petik": "(ab) of sixty days in the aggregate in each calendar year if hospitalisation is necessary"
+}
+],
+"n": ""
+},
+"kj": {
+"a": "Sehingga 180 hari dalam satu tahun kalendar, termasuk sijil sakit swasta. 90 hari pertama diluluskan oleh Ketua Jabatan, selebihnya oleh kuasa melulus yang lebih tinggi.",
+"p": [],
+"q": [
+{
+"id": "sr5-5.4.9",
+"petik": "(iii) jumlah cuti sakit sama ada berasaskan sijil sakit swasta atau sijil sakit kerajaan yang diterima daripada pengamal perubatan berdaftar boleh diberikan adalah tidak melebihi 180 hari dalam sesuatu tahun kalendar"
+}
+],
+"n": "Ini peraturan untuk pegawai Persekutuan. Kakitangan negeri, badan berkanun dan pihak berkuasa tempatan perlu semak sama ada majikan mereka sudah menerima pakai pekeliling ini."
+}
+}
+},
+{
+"id": "sakit-panjang",
+"taj": "Sakit berpanjangan atau cedera semasa kerja",
+"kat": "Cuti",
+"soalan": [
+"Cuti sakit dah habis tapi belum sihat, macam mana?",
+"Cedera masa kerja dapat cuti apa?",
+"Sakit kronik cuti panjang"
+],
+"kata": "sakit lama panjang berpanjangan kronik kanser lanjutan cedera kemalangan kerja habis cuti sakit belum sembuh kecederaan",
+"jaw": {
+"sm": {
+"a": "Undang-undang memberi cuti sakit biasa dan 60 hari untuk kes wad. Selepas itu habis, tiada cuti tambahan yang wajib, jadi bincang dengan majikan. Kemalangan kerja pula dilindungi oleh PERKESO.",
+"p": [],
+"q": [
+{
+"id": "ea-60F",
+"petik": "(bb) of sixty days in the aggregate in each calendar year if hospitalization is necessary"
+}
+],
+"n": "Faedah PERKESO tidak diliputi laman ini. Rujuk perkeso.gov.my."
+},
+"sb": {
+"a": "Undang-undang memberi cuti sakit biasa dan 60 hari untuk kes wad. Selepas itu habis, tiada cuti tambahan yang wajib, jadi bincang dengan majikan. Kemalangan kerja pula dilindungi oleh PERKESO.",
+"p": [],
+"q": [
+{
+"id": "sabah-104Eb",
+"petik": "(ab) of sixty days in the aggregate in each calendar year if hospitalisation is necessary"
+}
+],
+"n": "Faedah PERKESO tidak diliputi laman ini. Rujuk perkeso.gov.my."
+},
+"sw": {
+"a": "Undang-undang memberi cuti sakit biasa dan 60 hari untuk kes wad. Selepas itu habis, tiada cuti tambahan yang wajib, jadi bincang dengan majikan. Kemalangan kerja pula dilindungi oleh PERKESO.",
+"p": [],
+"q": [
+{
+"id": "swk-105Eb",
+"petik": "(ab) of sixty days in the aggregate in each calendar year if hospitalisation is necessary"
+}
+],
+"n": "Faedah PERKESO tidak diliputi laman ini. Rujuk perkeso.gov.my."
+},
+"kj": {
+"a": "Selepas 180 hari cuti sakit dan cuti rehat habis, Cuti Sakit Lanjutan boleh diberi dengan perakuan Lembaga Perubatan: sehingga 90 hari separuh gaji setahun, kemudian tanpa gaji. Jika cedera semasa bertugas, ada Cuti Kecederaan bergaji penuh.",
+"p": [],
+"q": [
+{
+"id": "sr5-5.4.8",
+"petik": "(iii) Cuti Sakit Lanjutan secara separuh gaji yang boleh dipertimbangkan adalah seperti yang berikut: (a) tidak melebihi 90 hari bagi tempoh satu (1) tahun kalendar;"
+},
+{
+"id": "sr5-5.4.10",
+"petik": "sebagai Cuti Sakit tambahan bergaji penuh kepada pegawai yang tercedera semasa bertugas."
+}
+],
+"n": "Ini peraturan untuk pegawai Persekutuan. Kakitangan negeri, badan berkanun dan pihak berkuasa tempatan perlu semak sama ada majikan mereka sudah menerima pakai pekeliling ini."
+}
+}
+},
+{
+"id": "bersalin",
+"taj": "Cuti bersalin",
+"kat": "Cuti",
+"soalan": [
+"Cuti bersalin berapa hari?",
+"Elaun bersalin siapa layak?",
+"Maternity leave 98 hari bila boleh mula?",
+"Anak keenam dapat cuti bersalin tak?"
+],
+"kata": "bersalin maternity beranak 98 hari elaun bersalin anak kelahiran pantang mengandung mula",
+"jaw": {
+"sm": {
+"a": "Sekurang-kurangnya 98 hari berturut-turut bagi setiap kelahiran. Elaun bersalin dibayar jika anda bekerja dengan majikan itu sekurang-kurangnya 90 hari dalam 9 bulan sebelum bersalin, dan masih bekerja dengannya pada bila-bila masa dalam 4 bulan sebelum bersalin.",
+"p": [
+"Cuti boleh bermula paling awal 30 hari sebelum tarikh bersalin.",
+"Jika anda sudah ada 5 anak atau lebih yang masih hidup, cuti masih ada tetapi elaun tidak wajib."
+],
+"q": [
+{
+"id": "ea-37",
+"petik": "(ii) “eligible period” means a period of maternity leave of not less than ninety-eight consecutive days."
+},
+{
+"id": "ea-37",
+"petik": "(i) she has been employed by the employer for a period of, or periods amounting in the aggregate to, not less than ninety days during the nine months immediately before her confinement; and (ii) she has been employed by the employer at any time in the four months immediately before her confinement"
+}
+],
+"n": ""
+},
+"sb": {
+"a": "Sekurang-kurangnya 98 hari berturut-turut bagi setiap kelahiran (dahulu 60 hari, dipinda mulai 1 Mei 2025). Elaun bersalin bergantung pada tempoh anda bekerja dengan majikan itu sebelum bersalin.",
+"p": [
+"Cuti boleh bermula paling awal 30 hari sebelum tarikh bersalin.",
+"Jika anda sudah ada 5 anak atau lebih yang masih hidup, elaun tidak wajib."
+],
+"q": [
+{
+"id": "a1753-cb",
+"petik": "“eligible period” means a period of maternity leave of not less than ninety-eight consecutive days"
+},
+{
+"id": "sabah-83x",
+"petik": "(6) A female employee shall be entitled to receive maternity allowance for the eligible period from her employer if— (a) she has been employed by the employer at any time in the four months immediately before her confinement; and (b) she has been employed by the employer for a period of, or periods amounting in the aggregate to, not less than ninety days during the nine months immediately before her confinement"
+}
+],
+"n": ""
+},
+"sw": {
+"a": "Sekurang-kurangnya 98 hari berturut-turut bagi setiap kelahiran (dahulu 60 hari, dipinda mulai 1 Mei 2025). Elaun bersalin bergantung pada tempoh anda bekerja dengan majikan itu sebelum bersalin.",
+"p": [
+"Cuti boleh bermula paling awal 30 hari sebelum tarikh bersalin.",
+"Jika anda sudah ada 5 anak atau lebih yang masih hidup, elaun tidak wajib."
+],
+"q": [
+{
+"id": "a1754-cb",
+"petik": "“eligible period” means a period of maternity leave of not less than ninety-eight consecutive days"
+},
+{
+"id": "swk-84x",
+"petik": "(6) A female employee shall be entitled to receive maternity allowance for the eligible period from her employer if— (a) she has been employed by the employer at any time in the four months immediately before her confinement; and (b) she has been employed by the employer for a period of, or periods amounting in the aggregate to, not less than ninety days during the nine months immediately before her confinement"
+}
+],
+"n": ""
+},
+"kj": {
+"a": "Anda boleh pilih antara 60 hingga 98 hari bagi setiap kelahiran, bergaji penuh, dengan jumlah 490 hari sepanjang perkhidmatan.",
+"p": [
+"Boleh dipendekkan kepada tidak kurang 42 hari dengan pengesahan doktor.",
+"Boleh bermula 14 hari sebelum tarikh dijangka bersalin.",
+"Terpakai kepada pegawai tetap, sementara dan kontrak."
+],
+"q": [
+{
+"id": "sr5-5.4.1",
+"petik": "(i) kadar kelayakan Cuti Bersalin bergaji penuh ialah sebanyak 490 hari sepanjang tempoh perkhidmatan seseorang pegawai; (ii) tempoh maksimum Cuti Bersalin bagi setiap kelahiran adalah 98 hari dan tempoh mandatori minimum Cuti Bersalin ialah 60 hari bagi setiap kelahiran. Pegawai diberi fleksibiliti untuk menentukan sendiri tempoh Cuti Bersalin antara 60 hingga 98 hari bagi setiap kelahiran;"
+}
+],
+"n": "Ini peraturan untuk pegawai Persekutuan. Kakitangan negeri, badan berkanun dan pihak berkuasa tempatan perlu semak sama ada majikan mereka sudah menerima pakai pekeliling ini."
+}
+}
+},
+{
+"id": "mengandung",
+"taj": "Hak pekerja mengandung",
+"kat": "Cuti",
+"soalan": [
+"Boleh ke majikan buang saya sebab mengandung?",
+"Kena berhenti kerja sebab pregnant",
+"Mengandung boleh balik awal tak?"
+],
+"kata": "mengandung hamil pregnant buang berhenti diskriminasi pulang awal balik awal kandungan",
+"jaw": {
+"sm": {
+"a": "Majikan melakukan kesalahan jika menamatkan pekerja kerana mengandung atau sakit akibat kehamilan. Penamatan hanya dibenarkan atas sebab pelanggaran kontrak, salah laku atau penutupan perniagaan, dan majikan yang perlu membuktikannya.",
+"p": [],
+"q": [
+{
+"id": "ea-41A",
+"petik": "Where a female employee is pregnant or is suffering from an illness arising out of her pregnancy, it shall be an offence for her employer to terminate her services or give her notice of termination of service, except on the grounds of"
+},
+{
+"id": "ea-41A",
+"petik": "(2) Where the service of a female employee under subsection (1) is terminated, the burden of proving that such termination is not on the ground of her pregnancy or on the ground of illness arising out of her pregnancy, shall rest on the employer."
+}
+],
+"n": ""
+},
+"sb": {
+"a": "Majikan melakukan kesalahan jika menamatkan pekerja kerana mengandung atau sakit akibat kehamilan. Penamatan hanya dibenarkan atas sebab pelanggaran kontrak, salah laku atau penutupan perniagaan, dan majikan yang perlu membuktikannya.",
+"p": [],
+"q": [
+{
+"id": "a1753-86A",
+"petik": "Where a female employee is pregnant or is suffering from an illness arising out of her pregnancy, it shall be an offence for her employer to terminate her services or give her notice of termination of service, except on the grounds of"
+},
+{
+"id": "a1753-86A",
+"petik": "(2) Where the service of a female employee under subsection (1) is terminated, the burden of proving that such termination is not on the ground of her pregnancy or on the ground of illness arising out of her pregnancy shall rest on the employer."
+}
+],
+"n": ""
+},
+"sw": {
+"a": "Majikan melakukan kesalahan jika menamatkan pekerja kerana mengandung atau sakit akibat kehamilan. Penamatan hanya dibenarkan atas sebab pelanggaran kontrak, salah laku atau penutupan perniagaan, dan majikan yang perlu membuktikannya.",
+"p": [],
+"q": [
+{
+"id": "a1754-92B",
+"petik": "Where a female employee is pregnant or is suffering from an illness arising out of her pregnancy, it shall be an offence for her employer to terminate her service or give her notice of termination of service, except on the grounds of"
+},
+{
+"id": "a1754-92B",
+"petik": "(2) Where the service of a female employee under subsection (1) is terminated, the burden of proving that such termination is not on the ground of her pregnancy or on the ground of illness arising out of her pregnancy, shall rest on the employer."
+}
+],
+"n": ""
+},
+"kj": {
+"a": "Pegawai yang mengandung 22 minggu ke atas boleh dibenarkan pulang awal satu jam. Suami yang juga pegawai awam dan bekerja berdekatan boleh pulang bersama.",
+"p": [
+"Hantar borang seminggu sebelum kemudahan digunakan.",
+"Perkhidmatan pegawai tidak boleh ditamatkan sesuka hati; lihat topik buang kerja."
+],
+"q": [
+{
+"id": "sr4-4.2.1",
+"petik": "(ii) pegawai wanita yang mengandung lima bulan dan ke atas boleh dibenarkan menggunakan kemudahan ini;"
+}
+],
+"n": "Ini peraturan untuk pegawai Persekutuan. Kakitangan negeri, badan berkanun dan pihak berkuasa tempatan perlu semak sama ada majikan mereka sudah menerima pakai pekeliling ini."
+}
+}
+},
+{
+"id": "cuti-bapa",
+"taj": "Cuti isteri bersalin (paterniti)",
+"kat": "Cuti",
+"soalan": [
+"Isteri bersalin, suami dapat cuti berapa hari?",
+"Paternity leave berapa hari?",
+"Cuti bapa penjawat awam"
+],
+"kata": "isteri bersalin suami bapa paterniti paternity cuti ayah lelaki 7 hari",
+"jaw": {
+"sm": {
+"a": "7 hari berturut-turut bergaji bagi setiap kelahiran, sehingga 5 kelahiran. Anda mesti sudah bekerja sekurang-kurangnya 12 bulan dengan majikan itu.",
+"p": [
+"Maklumkan kehamilan kepada majikan 30 hari sebelum jangkaan bersalin, atau secepat mungkin selepas kelahiran."
+],
+"q": [
+{
+"id": "ea-60FA",
+"petik": "a married male employee shall be entitled to a paid paternity leave at his ordinary rate of pay for a period of seven consecutive days in respect of each confinement."
+},
+{
+"id": "ea-60FA",
+"petik": "(a) he has been employed by the same employer at least twelve months immediately before the commencement of such paternity leave; and (b) he has notified his employer of the pregnancy of his spouse at least thirty days from the expected confinement or as early as possible after the birth."
+}
+],
+"n": ""
+},
+"sb": {
+"a": "7 hari berturut-turut bergaji bagi setiap kelahiran, sehingga 5 kelahiran. Anda mesti sudah bekerja sekurang-kurangnya 12 bulan dengan majikan itu.",
+"p": [
+"Maklumkan kehamilan kepada majikan 30 hari sebelum jangkaan bersalin, atau secepat mungkin selepas kelahiran."
+],
+"q": [
+{
+"id": "a1753-104EA",
+"petik": "a married male employee shall be entitled to a paid paternity leave at his ordinary rate of pay for a period of seven consecutive days in respect of each confinement."
+},
+{
+"id": "a1753-104EA",
+"petik": "(a) he has been employed by the same employer at least twelve months immediately before the commencement of such paternity leave; and (b) he has notified his employer of the pregnancy of his spouse at least thirty days from the expected confinement or as early as possible after the birth."
+}
+],
+"n": ""
+},
+"sw": {
+"a": "7 hari berturut-turut bergaji bagi setiap kelahiran, sehingga 5 kelahiran. Anda mesti sudah bekerja sekurang-kurangnya 12 bulan dengan majikan itu.",
+"p": [
+"Maklumkan kehamilan kepada majikan 30 hari sebelum jangkaan bersalin, atau secepat mungkin selepas kelahiran."
+],
+"q": [
+{
+"id": "a1754-105EA",
+"petik": "a married male employee shall be entitled to a paid paternity leave at his ordinary rate of pay for a period of seven consecutive days in respect of each confinement."
+},
+{
+"id": "a1754-105EA",
+"petik": "(a) he has been employed by the same employer at least twelve months immediately before the commencement of such paternity leave; and (b) he has notified his employer of the pregnancy of his spouse at least thirty days from the expected confinement or as early as possible after the birth."
+}
+],
+"n": ""
+},
+"kj": {
+"a": "1 hingga 20 hari dalam setahun melalui CTR Kelompok, mengikut kelulusan Ketua Jabatan. Kemudahan ini terhad kepada 5 kali sepanjang perkhidmatan.",
+"p": [
+"Had 20 hari itu dikongsi dengan CTR lain seperti kematian keluarga, umrah dan menjaga keluarga sakit.",
+"Peraturan CTR Kelompok berkuat kuasa 18 Disember 2026."
+],
+"q": [
+{
+"id": "sr5-5.7.1b",
+"petik": "(i) Diberikan kepada pegawai lelaki untuk membantu urusan ketika isterinya bersalin;"
+},
+{
+"id": "sr5-5.7.1b",
+"petik": "(iv) Dihadkan kepada lima (5) kali sepanjang tempoh perkhidmatan;"
+}
+],
+"n": "Ini peraturan untuk pegawai Persekutuan. Kakitangan negeri, badan berkanun dan pihak berkuasa tempatan perlu semak sama ada majikan mereka sudah menerima pakai pekeliling ini."
+}
+}
+},
+{
+"id": "kematian",
+"taj": "Cuti kematian keluarga",
+"kat": "Cuti",
+"soalan": [
+"Ayah meninggal, dapat cuti berapa hari?",
+"Ada cuti kematian tak?",
+"Compassionate leave"
+],
+"kata": "kematian meninggal dunia cuti ihsan compassionate bereavement ayah mak ibu bapa adik nenek datuk pengebumian jenazah",
+"jaw": {
+"sm": {
+"a": "Akta Kerja 1955 tidak memperuntukkan cuti kematian. Ia bergantung pada kontrak atau polisi syarikat. Jika tiada, anda boleh menggunakan cuti tahunan.",
+"p": [],
+"q": [],
+"n": "",
+"tiada": true
+},
+"sb": {
+"a": "Ordinan Buruh Sabah tidak memperuntukkan cuti kematian. Ia bergantung pada kontrak atau polisi syarikat. Jika tiada, anda boleh menggunakan cuti tahunan.",
+"p": [],
+"q": [],
+"n": "",
+"tiada": true
+},
+"sw": {
+"a": "Ordinan Buruh Sarawak tidak memperuntukkan cuti kematian. Ia bergantung pada kontrak atau polisi syarikat. Jika tiada, anda boleh menggunakan cuti tahunan.",
+"p": [],
+"q": [],
+"n": "",
+"tiada": true
+},
+"kj": {
+"a": "1 hingga 20 hari dalam setahun melalui CTR Kelompok, mengikut kelulusan Ketua Jabatan. Ia meliputi pasangan, ibu bapa, ibu bapa mentua, anak, adik-beradik, nenek dan datuk.",
+"p": [
+"Had 20 hari itu dikongsi dengan CTR lain dalam tahun yang sama.",
+"Peraturan ini berkuat kuasa 18 Disember 2026."
+],
+"q": [
+{
+"id": "sr5-5.7.1b",
+"petik": "(iii) Ahli keluarga terdekat adalah suami, isteri, ibu kandung atau ibu angkat, bapa kandung atau bapa angkat, ibu mentua, bapa mentua, anak kandung, anak angkat yang sah di sisi undang-undang, anak angkat de facto, anak pelihara, adik-beradik, nenek dan datuk kepada pegawai;"
+}
+],
+"n": "Ini peraturan untuk pegawai Persekutuan. Kakitangan negeri, badan berkanun dan pihak berkuasa tempatan perlu semak sama ada majikan mereka sudah menerima pakai pekeliling ini."
+}
+}
+},
+{
+"id": "jaga-keluarga",
+"taj": "Cuti menjaga keluarga sakit",
+"kat": "Cuti",
+"soalan": [
+"Mak masuk hospital, ada cuti untuk jaga?",
+"Anak demam, boleh ambil cuti apa?",
+"Cuti separuh gaji untuk jaga suami sakit"
+],
+"kata": "jaga menjaga keluarga sakit anak demam mak ayah hospital cuti separuh gaji ibu bapa pasangan",
+"jaw": {
+"sm": {
+"a": "Akta Kerja 1955 tidak memperuntukkan cuti khas untuk menjaga keluarga yang sakit. Pilihan anda ialah cuti tahunan, polisi syarikat, atau memohon aturan kerja fleksibel.",
+"p": [],
+"q": [],
+"n": "",
+"tiada": true
+},
+"sb": {
+"a": "Ordinan Buruh Sabah tidak memperuntukkan cuti khas untuk menjaga keluarga yang sakit. Pilihan anda ialah cuti tahunan, polisi syarikat, atau memohon aturan kerja fleksibel.",
+"p": [],
+"q": [],
+"n": "",
+"tiada": true
+},
+"sw": {
+"a": "Ordinan Buruh Sarawak tidak memperuntukkan cuti khas untuk menjaga keluarga yang sakit. Pilihan anda ialah cuti tahunan, polisi syarikat, atau memohon aturan kerja fleksibel.",
+"p": [],
+"q": [],
+"n": "",
+"tiada": true
+},
+"kj": {
+"a": "Ada dua laluan: CTR Kelompok (sehingga 20 hari setahun, bergantung pada kelulusan) dan Cuti Separuh Gaji, yang layak 30 hari bagi setiap tahun perkhidmatan, maksimum 180 hari sepanjang perkhidmatan.",
+"p": [
+"Sertakan sijil sakit ahli keluarga daripada doktor berdaftar."
+],
+"q": [
+{
+"id": "sr5-5.1.2",
+"petik": "6. Kadar Cuti Separuh Gaji adalah maksimum 180 hari sepanjang perkhidmatan. Pegawai yang memohon Cuti Separuh Gaji perlu mempunyai perkhidmatan yang melayakkan, iaitu satu tahun perkhidmatan melayakkan 30 hari tempoh Cuti Separuh Gaji."
+},
+{
+"id": "sr5-5.7.1a",
+"petik": "Bilangan hari CTR Kelompok adalah maksimum 20 hari setahun kalendar. Penggunaannya adalah fleksibel mengikut keperluan pegawai tertakluk kepada kelulusan Ketua Jabatan."
+}
+],
+"n": "Ini peraturan untuk pegawai Persekutuan. Kakitangan negeri, badan berkanun dan pihak berkuasa tempatan perlu semak sama ada majikan mereka sudah menerima pakai pekeliling ini."
+}
+}
+},
+{
+"id": "jaga-anak",
+"taj": "Cuti menjaga anak",
+"kat": "Cuti",
+"soalan": [
+"Nak sambung cuti jaga anak lepas bersalin",
+"Cuti tanpa gaji jaga anak berapa lama?",
+"Bapa boleh ambil cuti menjaga anak?"
+],
+"kata": "cuti menjaga anak jaga anak tanpa gaji lepas bersalin sambung lima tahun childcare parental",
+"jaw": {
+"sm": {
+"a": "Akta Kerja 1955 tidak memperuntukkan cuti menjaga anak selepas cuti bersalin. Anda boleh memohon cuti tanpa gaji atau aturan kerja fleksibel, tertakluk kepada persetujuan majikan.",
+"p": [],
+"q": [],
+"n": "",
+"tiada": true
+},
+"sb": {
+"a": "Ordinan Buruh Sabah tidak memperuntukkan cuti menjaga anak selepas cuti bersalin. Anda boleh memohon cuti tanpa gaji atau aturan kerja fleksibel, tertakluk kepada persetujuan majikan.",
+"p": [],
+"q": [],
+"n": "",
+"tiada": true
+},
+"sw": {
+"a": "Ordinan Buruh Sarawak tidak memperuntukkan cuti menjaga anak selepas cuti bersalin. Anda boleh memohon cuti tanpa gaji atau aturan kerja fleksibel, tertakluk kepada persetujuan majikan.",
+"p": [],
+"q": [],
+"n": "",
+"tiada": true
+},
+"kj": {
+"a": "Ibu boleh ambil sehingga 5 tahun (1,825 hari) tanpa gaji sepanjang perkhidmatan, bersambung daripada cuti bersalin. Ibu atau bapa juga boleh ambil sehingga 1 tahun (365 hari) yang tidak terikat dengan cuti bersalin, sebelum anak berumur 5 tahun.",
+"p": [
+"Ia meliputi anak kandung, anak angkat, anak pelihara dan anak tiri tanggungan."
+],
+"q": [
+{
+"id": "sr5-5.2.2",
+"petik": "(ii) tempoh keseluruhan kemudahan Cuti Menjaga Anak termasuk Cuti Menjaga Anak yang tidak terikat dengan tempoh Cuti Bersalin terhad sehingga lima (5) tahun sepanjang tempoh perkhidmatan."
+},
+{
+"id": "sr5-5.2.2",
+"petik": "(ii) tempoh dibenarkan terhad sehingga satu (1) tahun sepanjang tempoh perkhidmatan atau sehingga anak mencapai umur lima (5) tahun, mengikut mana yang terdahulu;"
+}
+],
+"n": "Ini peraturan untuk pegawai Persekutuan. Kakitangan negeri, badan berkanun dan pihak berkuasa tempatan perlu semak sama ada majikan mereka sudah menerima pakai pekeliling ini."
+}
+}
+},
+{
+"id": "haji-umrah",
+"taj": "Cuti haji dan umrah",
+"kat": "Cuti",
+"soalan": [
+"Cuti haji berapa hari?",
+"Nak pergi umrah boleh guna cuti apa?"
+],
+"kata": "haji umrah mekah cuti haji 40 hari",
+"jaw": {
+"sm": {
+"a": "Akta Kerja 1955 tidak memperuntukkan cuti haji atau umrah. Semak kontrak atau guna cuti tahunan.",
+"p": [],
+"q": [],
+"n": "",
+"tiada": true
+},
+"sb": {
+"a": "Ordinan Buruh Sabah tidak memperuntukkan cuti haji atau umrah. Semak kontrak atau guna cuti tahunan.",
+"p": [],
+"q": [],
+"n": "",
+"tiada": true
+},
+"sw": {
+"a": "Ordinan Buruh Sarawak tidak memperuntukkan cuti haji atau umrah. Semak kontrak atau guna cuti tahunan.",
+"p": [],
+"q": [],
+"n": "",
+"tiada": true
+},
+"kj": {
+"a": "Cuti Haji bergaji penuh sehingga 40 hari, sekali sepanjang perkhidmatan, untuk pegawai Islam yang berjawatan tetap. Umrah menggunakan CTR Kelompok, maksimum 20 hari setahun.",
+"p": [],
+"q": [
+{
+"id": "sr5-5.3.1",
+"petik": "(ii) Ketua Jabatan boleh meluluskan Cuti Haji bergaji penuh sehingga 40 hari, termasuk Hari Rehat Mingguan, Hari Kelepasan Mingguan dan Hari Kelepasan Am."
+},
+{
+"id": "sr5-5.3.1",
+"petik": "(iii) Cuti Haji hanya boleh diluluskan sekali sahaja dalam tempoh perkhidmatan;"
+}
+],
+"n": "Ini peraturan untuk pegawai Persekutuan. Kakitangan negeri, badan berkanun dan pihak berkuasa tempatan perlu semak sama ada majikan mereka sudah menerima pakai pekeliling ini."
+}
+}
+},
+{
+"id": "ctr-lain",
+"taj": "Cuti Tanpa Rekod untuk urusan lain",
+"kat": "Cuti",
+"soalan": [
+"Cuti peperiksaan penjawat awam",
+"Kena hadir mahkamah sebagai saksi, guna cuti apa?",
+"Cuti untuk mengundi"
+],
+"kata": "ctr kelompok tanpa rekod peperiksaan exam mahkamah saksi sapina koperasi musabaqah khidmat masyarakat plkn mengundi pilihan raya hemodialisis dialisis keagamaan perayaan good friday thaipusam lawatan kebudayaan",
+"jaw": {
+"sm": {
+"a": "Akta Kerja 1955 tidak memperuntukkan cuti khas untuk peperiksaan, hadir mahkamah atau urusan seumpamanya. Semak kontrak, polisi syarikat atau guna cuti tahunan.",
+"p": [],
+"q": [],
+"n": "",
+"tiada": true
+},
+"sb": {
+"a": "Ordinan Buruh Sabah tidak memperuntukkan cuti khas untuk peperiksaan, hadir mahkamah atau urusan seumpamanya. Semak kontrak, polisi syarikat atau guna cuti tahunan.",
+"p": [],
+"q": [],
+"n": "",
+"tiada": true
+},
+"sw": {
+"a": "Ordinan Buruh Sarawak tidak memperuntukkan cuti khas untuk peperiksaan, hadir mahkamah atau urusan seumpamanya. Semak kontrak, polisi syarikat atau guna cuti tahunan.",
+"p": [],
+"q": [],
+"n": "",
+"tiada": true
+},
+"kj": {
+"a": "CTR Kelompok meliputi 18 jenis urusan, termasuk peperiksaan, hadir mahkamah di luar, aktiviti koperasi, khidmat masyarakat, hari mengundi, hemodialisis, keagamaan dan perayaan. Jumlah semuanya maksimum 20 hari setahun dengan kelulusan Ketua Jabatan.",
+"p": [
+"Sesetengah urusan ada bilangan hari yang tetap. Semak Lampiran SR.5.7.1(A) untuk urusan anda."
+],
+"q": [
+{
+"id": "sr5-5.7.1c",
+"petik": "Jumlah keseluruhan bilangan hari CTR Kelompok yang diambil ialah maksimum 20 hari setahun kalendar"
+},
+{
+"id": "sr5-5.7.1a",
+"petik": "(v) kelulusan permohonan adalah tertakluk kepada pertimbangan Ketua Jabatan."
+}
+],
+"n": "Ini peraturan untuk pegawai Persekutuan. Kakitangan negeri, badan berkanun dan pihak berkuasa tempatan perlu semak sama ada majikan mereka sudah menerima pakai pekeliling ini."
+}
+}
+},
+{
+"id": "cuti-gantian",
+"taj": "Cuti gantian",
+"kat": "Cuti",
+"soalan": [
+"Kerja hari cuti boleh dapat cuti ganti?",
+"Cuti gantian luput bila?",
+"Majikan bagi replacement leave bukan duit OT"
+],
+"kata": "cuti gantian ganti replacement leave off in lieu time off in lieu cg ganti cuti",
+"jaw": {
+"sm": {
+"a": "Majikan boleh menggantikan sesetengah hari kelepasan am dengan hari lain, biasanya dengan persetujuan anda. Tetapi kerja lebih masa dan kerja pada hari kelepasan ada kadar bayaran yang ditetapkan, dan undang-undang tidak menyebut cuti sebagai pengganti bayaran itu.",
+"p": [],
+"q": [
+{
+"id": "ea-60D",
+"petik": "by agreement between the employer and an employee any other day or days may be substituted for one or more of the remaining six gazetted public holidays provided for in paragraph (1)(a)"
+}
+],
+"n": "Kadar bayaran ini tidak wajib di bawah undang-undang jika gaji anda melebihi RM4,000 sebulan. Semak kontrak anda."
+},
+"sb": {
+"a": "Majikan boleh menggantikan sesetengah hari kelepasan am dengan hari lain, biasanya dengan persetujuan anda. Tetapi kerja lebih masa dan kerja pada hari kelepasan ada kadar bayaran yang ditetapkan, dan undang-undang tidak menyebut cuti sebagai pengganti bayaran itu.",
+"p": [],
+"q": [
+{
+"id": "sabah-103x",
+"petik": "any employee may be required by his employer to work on any paid holiday to which he is entitled under those subsections, and in such event he shall, in addition to the holiday pay he is entitled to for that day— (a) in the case of an employee employed on a monthly, weekly, daily, hourly, or other similar rate of pay, be paid two days’ wages at the ordinary rate of pay;"
+}
+],
+"n": "Kadar bayaran ini tidak wajib di bawah undang-undang jika gaji anda melebihi RM4,000 sebulan. Semak kontrak anda."
+},
+"sw": {
+"a": "Majikan boleh menggantikan sesetengah hari kelepasan am dengan hari lain, biasanya dengan persetujuan anda. Tetapi kerja lebih masa dan kerja pada hari kelepasan ada kadar bayaran yang ditetapkan, dan undang-undang tidak menyebut cuti sebagai pengganti bayaran itu.",
+"p": [],
+"q": [
+{
+"id": "swk-104x",
+"petik": "any employee may be required by his employer to work on any paid holiday to which he is entitled under those subsections, and in such event he shall, in addition to the holiday pay he is entitled to for that day— (a) in the case of an employee employed on a monthly, weekly, daily, hourly, or other similar rate of pay, be paid two days’ wages at the ordinary rate of pay;"
+}
+],
+"n": "Kadar bayaran ini tidak wajib di bawah undang-undang jika gaji anda melebihi RM4,000 sebulan. Semak kontrak anda."
+},
+"kj": {
+"a": "9 jam kerja lebih masa bersamaan 1 hari Cuti Gantian, untuk pegawai yang tidak layak bayaran lebih masa. Gunakan dalam 6 bulan dari tarikh diluluskan.",
+"p": [],
+"q": [
+{
+"id": "sr5-5.6.1",
+"petik": "(ii) Cuti Gantian yang boleh diluluskan adalah sama banyak dengan masa dipanggil bertugas lebih masa iaitu 9 jam kerja lebih masa boleh diberi satu (1) hari Cuti Gantian; (iii) Cuti Gantian boleh digunakan dalam tempoh enam (6) bulan dari tarikh kelulusan Ketua Jabatan dan tidak tertakluk kepada tahun semasa;"
+}
+],
+"n": "Ini peraturan untuk pegawai Persekutuan. Kakitangan negeri, badan berkanun dan pihak berkuasa tempatan perlu semak sama ada majikan mereka sudah menerima pakai pekeliling ini."
+}
+}
+},
+{
+"id": "cuti-umum",
+"taj": "Hari kelepasan am (cuti umum)",
+"kat": "Cuti",
+"soalan": [
+"Berapa hari cuti umum yang majikan wajib bagi?",
+"Majikan tak bagi cuti Hari Malaysia, boleh ke?",
+"Cuti umum jatuh hari Ahad dapat ganti?"
+],
+"kata": "cuti umum public holiday hari kelepasan am berapa hari wajib merdeka hari malaysia pekerja deepavali raya gantian jatuh ahad",
+"jaw": {
+"sm": {
+"a": "Sekurang-kurangnya 11 hari setahun yang bergaji. Lima daripadanya wajib: Hari Kebangsaan, Hari Keputeraan YDPA, Hari Keputeraan Raja atau Yang di-Pertua Negeri (atau Hari Wilayah), Hari Pekerja dan Hari Malaysia.",
+"p": [
+"Cuti umum tambahan yang diisytihar di bawah seksyen 8 Akta Hari Kelepasan 1951 juga perlu diberi.",
+"Jika cuti jatuh pada hari rehat, hari bekerja berikutnya menjadi cuti."
+],
+"q": [
+{
+"id": "ea-60D",
+"petik": "(a) on eleven of the gazetted public holidays, five of which shall be— (i) the National Day; (ii) the Birthday of the Yang di-Pertuan Agong; (iii) the Birthday of the Ruler or the Yang di-Pertua Negeri, as the case may be, of the State in which the employee wholly or mainly works under his contract of service, or the Federal Territory Day, if the employee wholly or mainly works in the Federal Territory; (iv) the Workers’ Day; and (v) Malaysia Day;"
+}
+],
+"n": ""
+},
+"sb": {
+"a": "Sekurang-kurangnya 15 hari setahun yang bergaji (dahulu 14). Lima daripadanya wajib, termasuk Hari Kebangsaan, Hari Pekerja dan Hari Malaysia.",
+"p": [
+"Jika cuti jatuh pada hari rehat, hari bekerja berikutnya menjadi cuti."
+],
+"q": [
+{
+"id": "a1753-103",
+"petik": "(i) dengan menggantikan perkataan “fourteen” dengan perkataan “fifteen”; (ii) dengan menggantikan perkataan “four” dengan perkataan “five”;"
+},
+{
+"id": "a1753-103",
+"petik": "“(v) the Malaysia Day"
+}
+],
+"n": ""
+},
+"sw": {
+"a": "Sekurang-kurangnya 18 hari setahun yang bergaji (dahulu 16). Enam daripadanya wajib, termasuk Hari Kebangsaan, Hari Pekerja, Hari Malaysia dan Hari Kemerdekaan Sarawak.",
+"p": [
+"Jika cuti jatuh pada hari rehat, hari bekerja berikutnya menjadi cuti."
+],
+"q": [
+{
+"id": "a1754-104",
+"petik": "(i) dengan menggantikan perkataan “sixteen” dengan perkataan “eighteen”; (ii) dengan menggantikan perkataan “four” dengan perkataan “six”;"
+},
+{
+"id": "a1754-104",
+"petik": "“(v) the Malaysia Day; and (vi) the Sarawak Independence Day"
+}
+],
+"n": ""
+},
+"kj": {
+"a": "Pejabat Kerajaan tutup pada hari kelepasan am yang diwartakan, tetapi senarai dan bilangannya tidak ada dalam sumber laman ini. Jika anda diarah bekerja pada hari itu, pekali lebih masa ialah 1¾ (siang) atau 2 (malam).",
+"p": [],
+"q": [
+{
+"id": "sr4-4.3.1b",
+"petik": "1. Kerja Siang 1 ⅛ kali 1 ¼ kali *1 ¾ kali 2. Kerja Malam 1 ¼ kali 1 ½ kali *2 kali"
+}
+],
+"n": "Ini peraturan untuk pegawai Persekutuan. Kakitangan negeri, badan berkanun dan pihak berkuasa tempatan perlu semak sama ada majikan mereka sudah menerima pakai pekeliling ini."
+}
+}
+},
+{
+"id": "kerja-cuti-umum",
+"taj": "Bayaran kerja pada cuti umum",
+"kat": "Waktu bekerja",
+"soalan": [
+"Kerja masa public holiday dapat berapa kali gaji?",
+"Kerja hari raya kena bayar triple ke?",
+"Bayaran kerja cuti umum"
+],
+"kata": "kerja cuti umum public holiday ph triple double pay bayaran raya deepavali krismas kali gaji hari kelepasan",
+"jaw": {
+"sm": {
+"a": "Anda dapat gaji hari kelepasan itu seperti biasa, tambah 2 hari gaji lagi. Kerja melebihi waktu biasa pada hari itu dibayar sekurang-kurangnya 3 kali kadar sejam.",
+"p": [],
+"q": [
+{
+"id": "ea-60D",
+"petik": "(i) in the case of an employee employed on a monthly, weekly, daily, hourly, or other similar rate of pay, be paid two days’ wages at the ordinary rate of pay"
+},
+{
+"id": "ea-60D",
+"petik": "not less than three times his hourly rate of pay"
+}
+],
+"n": "Kadar ini tidak wajib di bawah undang-undang jika gaji anda melebihi RM4,000 sebulan. Semak kontrak anda."
+},
+"sb": {
+"a": "Anda dapat gaji hari kelepasan itu seperti biasa, tambah 2 hari gaji lagi. Kerja melebihi waktu biasa pada hari itu dibayar sekurang-kurangnya 3 kali kadar sejam.",
+"p": [],
+"q": [
+{
+"id": "sabah-103x",
+"petik": "(a) in the case of an employee employed on a monthly, weekly, daily, hourly, or other similar rate of pay, be paid two days’ wages at the ordinary rate of pay"
+},
+{
+"id": "sabah-103x",
+"petik": "not less than three times his hourly rate of pay"
+}
+],
+"n": "Kadar ini tidak wajib di bawah undang-undang jika gaji anda melebihi RM4,000 sebulan. Semak kontrak anda."
+},
+"sw": {
+"a": "Anda dapat gaji hari kelepasan itu seperti biasa, tambah 2 hari gaji lagi. Kerja melebihi waktu biasa pada hari itu dibayar sekurang-kurangnya 3 kali kadar sejam.",
+"p": [],
+"q": [
+{
+"id": "swk-104x",
+"petik": "(a) in the case of an employee employed on a monthly, weekly, daily, hourly, or other similar rate of pay, be paid two days’ wages at the ordinary rate of pay"
+},
+{
+"id": "swk-104x",
+"petik": "not less than three times his hourly rate of pay"
+}
+],
+"n": "Kadar ini tidak wajib di bawah undang-undang jika gaji anda melebihi RM4,000 sebulan. Semak kontrak anda."
+},
+"kj": {
+"a": "Kerja lebih masa pada hari kelepasan dikira dengan pekali 1¾ (siang) atau 2 (malam). Pegawai syif yang gilirannya jatuh pada hari kelepasan am juga layak bayaran tambahan pada kadar hari kelepasan.",
+"p": [],
+"q": [
+{
+"id": "sr4-4.3.1b",
+"petik": "1. Kerja Siang 1 ⅛ kali 1 ¼ kali *1 ¾ kali 2. Kerja Malam 1 ¼ kali 1 ½ kali *2 kali"
+}
+],
+"n": "Ini peraturan untuk pegawai Persekutuan. Kakitangan negeri, badan berkanun dan pihak berkuasa tempatan perlu semak sama ada majikan mereka sudah menerima pakai pekeliling ini."
+}
+}
+},
+{
+"id": "gangguan-seksual",
+"taj": "Gangguan seksual",
+"kat": "Aduan dan perlindungan",
+"soalan": [
+"Bos sentuh saya, di mana nak buat aduan?",
+"Kena gangguan seksual di tempat kerja",
+"Rakan sekerja hantar mesej lucah"
+],
+"kata": "gangguan seksual sexual harassment sentuh raba lucah gatal tribunal adu aduan mesej",
+"jaw": {
+"sm": {
+"a": "Majikan wajib menyiasat aduan gangguan seksual. Jika majikan enggan, anda mesti diberitahu sebabnya dalam 30 hari dan boleh membawa aduan itu ke Jabatan Tenaga Kerja. Anda juga boleh terus ke Tribunal Antigangguan Seksual.",
+"p": [
+"Tribunal boleh memerintahkan pampasan sehingga RM250,000.",
+"Simpan mesej, tarikh, tempat dan nama saksi. Dalam bahaya segera, hubungi 999."
+],
+"q": [
+{
+"id": "ea-81B",
+"petik": "(1) Upon receipt of a complaint of sexual harassment, an employer or any class of employers shall inquire into the complaint in a manner prescribed by the Minister."
+},
+{
+"id": "ags-7",
+"petik": "(1) Tribunal hendaklah mempunyai bidang kuasa untuk mendengar dan menentukan apa-apa aduan gangguan seksual yang dibuat oleh mana-mana orang."
+}
+],
+"n": ""
+},
+"sb": {
+"a": "Majikan wajib menyiasat aduan gangguan seksual. Jika majikan enggan, anda mesti diberitahu sebabnya dalam 30 hari dan boleh membawa aduan itu ke Jabatan Tenaga Kerja Sabah. Anda juga boleh terus ke Tribunal Antigangguan Seksual.",
+"p": [
+"Tribunal boleh memerintahkan pampasan sehingga RM250,000.",
+"Simpan mesej, tarikh, tempat dan nama saksi. Dalam bahaya segera, hubungi 999."
+],
+"q": [
+{
+"id": "a1753-7R",
+"petik": "(1) Upon receipt of a complaint of sexual harassment, an employer or any class of employers shall inquire into the complaint in a manner prescribed by the Minister."
+},
+{
+"id": "ags-7",
+"petik": "(1) Tribunal hendaklah mempunyai bidang kuasa untuk mendengar dan menentukan apa-apa aduan gangguan seksual yang dibuat oleh mana-mana orang."
+}
+],
+"n": ""
+},
+"sw": {
+"a": "Majikan wajib menyiasat aduan gangguan seksual. Jika majikan enggan, anda mesti diberitahu sebabnya dalam 30 hari dan boleh membawa aduan itu ke Jabatan Tenaga Kerja Sarawak. Anda juga boleh terus ke Tribunal Antigangguan Seksual.",
+"p": [
+"Tribunal boleh memerintahkan pampasan sehingga RM250,000.",
+"Simpan mesej, tarikh, tempat dan nama saksi. Dalam bahaya segera, hubungi 999."
+],
+"q": [
+{
+"id": "a1754-9B",
+"petik": "(1) Upon receipt of a complaint of sexual harassment by any person mentioned in section 9a, an employer or any class of employers shall inquire into the complaint in a manner prescribed by the Minister."
+},
+{
+"id": "ags-7",
+"petik": "(1) Tribunal hendaklah mempunyai bidang kuasa untuk mendengar dan menentukan apa-apa aduan gangguan seksual yang dibuat oleh mana-mana orang."
+}
+],
+"n": ""
+},
+"kj": {
+"a": "Gangguan seksual oleh pegawai awam ialah kesalahan tatatertib, di dalam atau di luar pejabat. Anda boleh mengadu kepada Ketua Jabatan, dan juga terus ke Tribunal Antigangguan Seksual.",
+"p": [
+"Tribunal boleh memerintahkan pampasan sehingga RM250,000.",
+"Simpan mesej, tarikh, tempat dan nama saksi. Dalam bahaya segera, hubungi 999."
+],
+"q": [
+{
+"id": "p395-4A",
+"petik": "(1) Seseorang pegawai tidak boleh melakukan gangguan seksual terhadap orang lain, iaitu, seseorang pegawai tidak boleh— (a) membuat cubaan untuk merapati orang lain secara seksual, atau meminta layanan seksual daripada orang itu;"
+},
+{
+"id": "ags-7",
+"petik": "(1) Tribunal hendaklah mempunyai bidang kuasa untuk mendengar dan menentukan apa-apa aduan gangguan seksual yang dibuat oleh mana-mana orang."
+}
+],
+"n": ""
+}
+}
+},
+{
+"id": "diskriminasi",
+"taj": "Diskriminasi di tempat kerja",
+"kat": "Aduan dan perlindungan",
+"soalan": [
+"Majikan layan saya berbeza sebab bangsa",
+"Tak naik gaji sebab perempuan, boleh adu?",
+"Diskriminasi di tempat kerja"
+],
+"kata": "diskriminasi berat sebelah bangsa kaum jantina agama perempuan oku layan berbeza tidak adil",
+"jaw": {
+"sm": {
+"a": "Ketua Pengarah Tenaga Kerja boleh menyiasat dan memutuskan pertikaian tentang diskriminasi dalam pekerjaan, lalu mengeluarkan perintah. Majikan yang ingkar boleh didenda sehingga RM50,000.",
+"p": [
+"Seksyen ini untuk orang yang sudah bekerja, bukan untuk temu duga."
+],
+"q": [
+{
+"id": "ea-69F",
+"petik": "(1) The Director General may inquire into and decide any dispute between an employee and his employer in respect of any matter relating to discrimination in employment, and the Director General may, pursuant to such decision, make an order."
+},
+{
+"id": "ea-69F",
+"petik": "(2) An employer who fails to comply with any order of the Director General issued under subsection (1) commits an offence and shall, on conviction, be liable to a fine not exceeding fifty thousand ringgit"
+}
+],
+"n": ""
+},
+"sb": {
+"a": "Pengarah Tenaga Kerja Sabah boleh menyiasat dan memutuskan pertikaian tentang diskriminasi dalam pekerjaan, lalu mengeluarkan perintah. Majikan yang ingkar boleh didenda sehingga RM50,000.",
+"p": [
+"Seksyen ini untuk orang yang sudah bekerja, bukan untuk temu duga."
+],
+"q": [
+{
+"id": "a1753-18A",
+"petik": "(1) The Director may inquire into and decide any dispute between an employee and his employer in respect of any matter relating to discrimination in employment, and the Director may, pursuant to such decision, make an order."
+},
+{
+"id": "a1753-18A",
+"petik": "(2) An employer who fails to comply with any order of the Director issued under subsection (1) commits an offence and shall, on conviction, be liable to a fine not exceeding fifty thousand ringgit"
+}
+],
+"n": ""
+},
+"sw": {
+"a": "Pengarah Tenaga Kerja Sarawak boleh menyiasat dan memutuskan pertikaian tentang diskriminasi dalam pekerjaan, lalu mengeluarkan perintah. Majikan yang ingkar boleh didenda sehingga RM50,000.",
+"p": [
+"Seksyen ini untuk orang yang sudah bekerja, bukan untuk temu duga."
+],
+"q": [
+{
+"id": "a1754-19A",
+"petik": "(1) The Director may inquire into and decide any matter relating to discrimination in employment, and the Director may, pursuant to such inquiry, issue a directive or make an order to the employer as may be necessary or expedient to resolve the matter"
+},
+{
+"id": "a1754-19A",
+"petik": "(2) An employer who fails to comply with any directive or order of Director issued under subsection (1) commits an offence and shall, on conviction, be liable to a fine not exceeding fifty thousand ringgit"
+}
+],
+"n": ""
+},
+"kj": {
+"a": "Saluran aduan diskriminasi untuk pegawai awam belum ada dalam sumber laman ini.",
+"p": [],
+"q": [],
+"n": "Mulakan dengan Ketua Jabatan, unit integriti atau unit sumber manusia anda.",
+"tiada": true
+}
+}
+},
+{
+"id": "aduan",
+"taj": "Cara dan tempat membuat aduan",
+"kat": "Aduan dan perlindungan",
+"soalan": [
+"Di mana saya boleh buat aduan pasal majikan?",
+"Nak report majikan ke pejabat buruh",
+"Siapa boleh tolong tuntut gaji saya?"
+],
+"kata": "aduan adu report lapor pejabat buruh tenaga kerja jtk jtksm tuntut tuntutan tempat mahkamah buruh",
+"jaw": {
+"sm": {
+"a": "Buat aduan di Pejabat Tenaga Kerja terdekat. Mereka boleh menyiasat pertikaian gaji dan bayaran lain, lalu memerintahkan majikan membayar.",
+"p": [
+"Bawa kontrak, slip gaji, penyata bank dan rekod waktu kerja.",
+"Untuk buang kerja tidak adil, laluannya ialah Jabatan Perhubungan Perusahaan dan hadnya 60 hari."
+],
+"q": [
+{
+"id": "ea-69",
+"petik": "(1) The Director General may inquire into and decide any dispute between an employee and his employer in respect of wages or any other payments in cash due to such employee under— (a) any term of the contract of service between such employee and his employer;"
+}
+],
+"n": ""
+},
+"sb": {
+"a": "Buat aduan di Jabatan Tenaga Kerja Sabah. Mereka boleh menyiasat pertikaian gaji dan bayaran lain, lalu memerintahkan majikan membayar.",
+"p": [
+"Bawa kontrak, slip gaji, penyata bank dan rekod waktu kerja.",
+"Untuk buang kerja tidak adil, laluannya ialah Jabatan Perhubungan Perusahaan dan hadnya 60 hari."
+],
+"q": [
+{
+"id": "sabah-7A",
+"petik": "(1) The Director may inquire into and decide any dispute between an employee and his employer in respect of wages or any other payment in cash due to such employee under— (a) any term of the contract of service between such employee and his employer;"
+}
+],
+"n": ""
+},
+"sw": {
+"a": "Buat aduan di Jabatan Tenaga Kerja Sarawak. Mereka boleh menyiasat pertikaian gaji dan bayaran lain, lalu memerintahkan majikan membayar.",
+"p": [
+"Bawa kontrak, slip gaji, penyata bank dan rekod waktu kerja.",
+"Untuk buang kerja tidak adil, laluannya ialah Jabatan Perhubungan Perusahaan dan hadnya 60 hari."
+],
+"q": [
+{
+"id": "swk-8A",
+"petik": "(1) The Director may inquire into and decide any dispute between an employee and his employer in respect of wages or any other payment in cash due to such employee under— (a) any term of the contract of service between such employee and his employer;"
+}
+],
+"n": ""
+},
+"kj": {
+"a": "Pegawai awam biasanya bermula dengan Ketua Jabatan atau unit sumber manusia. Saluran rasmi yang khusus belum ada dalam sumber laman ini.",
+"p": [],
+"q": [],
+"n": "Untuk gangguan seksual, anda boleh terus ke Tribunal Antigangguan Seksual.",
+"tiada": true
+}
+}
+},
+{
+"id": "kerja-paksa",
+"taj": "Kerja paksa dan ugutan",
+"kat": "Aduan dan perlindungan",
+"soalan": [
+"Majikan kurung dan paksa saya kerja",
+"Majikan ugut tak bagi keluar asrama",
+"Apa itu buruh paksa?"
+],
+"kata": "paksa buruh paksa ugut kurung ancam tipu asrama tak bagi keluar forced labour pasport",
+"jaw": {
+"sm": {
+"a": "Mengugut, menipu atau memaksa pekerja untuk bekerja dan menghalang mereka keluar dari tempat kerja ialah jenayah. Hukumannya denda sehingga RM100,000, penjara sehingga 2 tahun, atau kedua-duanya.",
+"p": [
+"Jika anda dalam bahaya, hubungi 999 segera."
+],
+"q": [
+{
+"id": "ea-90B",
+"petik": "Any employer who threatens, deceives or forces an employee to do any activity, service or work and prevents that employee from proceeding beyond the place or area where such activity, service or work is done, commits an offence and shall, on conviction, be liable to a fine not exceeding one hundred thousand ringgit or to imprisonment for a term not exceeding two years or to both."
+}
+],
+"n": ""
+},
+"sb": {
+"a": "Mengugut, menipu atau memaksa pekerja untuk bekerja dan menghalang mereka keluar dari tempat kerja ialah jenayah. Hukumannya denda sehingga RM100,000, penjara sehingga 2 tahun, atau kedua-duanya.",
+"p": [
+"Jika anda dalam bahaya, hubungi 999 segera."
+],
+"q": [
+{
+"id": "a1753-18B",
+"petik": "Any employer who threatens, deceives or forces an employee to do any activity, service or work and prevents that employee from proceeding beyond the place or area where such activity, service or work is done, commits an offence and shall, on conviction, be liable to a fine not exceeding one hundred thousand ringgit or to imprisonment for a term not exceeding two years or to both."
+}
+],
+"n": ""
+},
+"sw": {
+"a": "Mengugut, menipu atau memaksa pekerja untuk bekerja dan menghalang mereka keluar dari tempat kerja ialah jenayah. Hukumannya denda sehingga RM100,000, penjara sehingga 2 tahun, atau kedua-duanya.",
+"p": [
+"Jika anda dalam bahaya, hubungi 999 segera."
+],
+"q": [
+{
+"id": "a1754-19B",
+"petik": "Any employer who threatens, deceives or forces an employee to do any activity, service or work and prevents that employee from proceeding beyond the place or area where such activity, service or work is done, commits an offence and shall, on conviction, be liable to a fine not exceeding one hundred thousand ringgit or to imprisonment for a term not exceeding two years or to both."
+}
+],
+"n": ""
+},
+"kj": {
+"a": "Sumber laman ini tidak ada peruntukan buruh paksa yang khusus untuk pegawai awam. Jika anda diugut atau dikurung, itu perkara polis.",
+"p": [],
+"q": [],
+"n": "Dalam bahaya, hubungi 999 segera.",
+"tiada": true
+}
+}
+}
+]

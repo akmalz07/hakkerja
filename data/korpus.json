@@ -1,0 +1,1090 @@
+{
+"sumber": {
+"ea": {
+"n": "Akta Kerja 1955",
+"k": "Akta 265",
+"t": "Cetakan semula setakat 1 Ogos 2023",
+"b": "en",
+"u": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1744567_BI/Reprint%20Act%20265%20%28Final%29.pdf"
+},
+"sabah": {
+"n": "Ordinan Buruh Sabah",
+"k": "Bab 67",
+"t": "Teks setakat 1 Oktober 2023",
+"b": "en",
+"u": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1859381_BI/Labour%20Ordinance%20of%20Sabah%20-%20Final%20%2831.10.2023%29.pdf"
+},
+"a1753": {
+"n": "Akta Ordinan Buruh Sabah (Pindaan) 2025",
+"k": "Akta A1753",
+"t": "Berkuat kuasa 1 Mei 2025",
+"b": "en",
+"u": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2759697_BM/Akta%20A1753%20Akta%20Ordinan%20Buruh%20Sabah%20%28Pindaan%29%202025.pdf"
+},
+"swk": {
+"n": "Ordinan Buruh Sarawak",
+"k": "Bab 76",
+"t": "Teks setakat 1 Oktober 2024",
+"b": "en",
+"u": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2162184_BI/Labour%20Ord.%20%5BSarawak%20Cap.76%5D%20as%20at%201%20Oct%202024%20Online%20Final.pdf"
+},
+"a1754": {
+"n": "Akta Ordinan Buruh Sarawak (Pindaan) 2025",
+"k": "Akta A1754",
+"t": "Berkuat kuasa 1 Mei 2025",
+"b": "en",
+"u": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2790645_BM/Akta%20A1754%20AKTA%20ORDINAN%20BURUH%20SARAWAK%20%28PINDAAN%29%202025.pdf"
+},
+"ira": {
+"n": "Akta Perhubungan Perusahaan 1967",
+"k": "Akta 177",
+"t": "Teks setakat 1 November 2021",
+"b": "en",
+"u": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1690019_BI/010721_Act%20177_final.pdf"
+},
+"pgm": {
+"n": "Perintah Gaji Minimum 2024",
+"k": "P.U. (A) 376/2024",
+"t": "Kadar penuh mulai 1 Ogos 2025",
+"b": "ms",
+"u": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/2541500/PUA%20376.pdf"
+},
+"ags": {
+"n": "Akta Antigangguan Seksual 2022",
+"k": "Akta 840",
+"t": "Teks BM asal",
+"b": "ms",
+"u": "https://lom.agc.gov.my/"
+},
+"p395": {
+"n": "Peraturan-Peraturan Pegawai Awam (Kelakuan dan Tatatertib) 1993",
+"k": "P.U. (A) 395/1993",
+"t": "Dikemas kini hingga 15 September 2025",
+"b": "ms",
+"u": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2207035_BM/P.U.%20%28A%29%20395.1993%20%28Dalam%20talian%202025%29.pdf"
+},
+"p1": {
+"n": "Peraturan-Peraturan Pegawai Awam (Pelantikan, Kenaikan Pangkat dan Penamatan Perkhidmatan) 2012",
+"k": "P.U. (A) 1/2012",
+"t": "Teks warta 1 Januari 2012",
+"b": "ms",
+"u": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/pua_20120101_P.U.%20%28A%29%201.pdf"
+},
+"sr5": {
+"n": "Pekeliling Perkhidmatan Sumber Manusia, Kemudahan Cuti",
+"k": "JPA SR.5",
+"t": "Versi dalam talian, Disember 2026",
+"b": "ms",
+"u": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Kemudahan-Cuti/"
+},
+"sr4": {
+"n": "Pekeliling Perkhidmatan Sumber Manusia, Waktu Bekerja",
+"k": "JPA SR.4",
+"t": "Versi dalam talian, Disember 2026",
+"b": "ms",
+"u": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Waktu-Bekerja/"
+},
+"sspa": {
+"n": "Pekeliling Perkhidmatan Bil. 1/2024 (SSPA)",
+"k": "PP 1/2024",
+"t": "Berkuat kuasa 1 Disember 2024",
+"b": "ms",
+"u": "https://docs.jpa.gov.my/docs/sspa/"
+}
+},
+"petak": [
+{
+"id": "ea-8",
+"s": "ea",
+"ruj": "Seksyen 8",
+"taj": "Hak menyertai kesatuan sekerja",
+"teks": "8. Nothing in any contract of service shall in any manner restrict the right of any employee who is a party to such contract— (a) to join a registered trade union; (b) to participate in the activities of a registered trade union, whether as an officer of such union or otherwise; or (c) to associate with any other persons for the purpose of organizing a trade union in accordance with the Trade Unions Act 1959 [Act 262]."
+},
+{
+"id": "ea-10",
+"s": "ea",
+"ruj": "Seksyen 10",
+"taj": "Kontrak bertulis",
+"teks": "10. (1) A contract of service for a specified period of time exceeding one month or for the performance of a specified piece of work, where the time reasonably required for the completion of the work exceeds or may exceed one month, shall be in writing. (2) In every written contract of service a clause shall be included setting out the manner in which such contract may be terminated by either party in accordance with this Part."
+},
+{
+"id": "ea-12",
+"s": "ea",
+"ruj": "Seksyen 12",
+"taj": "Notis penamatan kontrak",
+"teks": "12. (1) Either party to a contract of service may at any time give to the other party notice of his intention to terminate such contract of service. (2) The length of such notice shall be the same for both employer and employee and shall be determined by a provision made in writing for such notice in the terms of the contract of service, or, in the absence of such provision in writing, shall not be less than— (a) four weeks’ notice if the employee has been so employed for less than two years on the date on which the notice is given; (b) six weeks’ notice if he has been so employed for two years or more but less than five years on such date; (c) eight weeks’ notice if he has been so employed for five years or more on such date: Provided that this section shall not be taken to prevent either party from waiving his right to a notice under this subsection. (3) Notwithstanding anything contained in subsection (2), where the termination of service of the employee is attributable wholly or mainly to the fact that— (a) the employer has ceased, or intends to cease to carry on the business for the purposes of which the employee was employed; (b) the employer has ceased or intends to cease to carry on the business in the place at which the employee was contracted to work; (c) the requirements of that business for the employee to carry out work of a particular kind have ceased or diminished or are expected to cease or diminish; (d) the requirements of that business for the employee to carry out work of a particular kind in the place at which he was contracted to work have ceased or diminished or are expected to cease or diminish; (e) the employee has refused to accept his transfer to any other place of employment, unless his contract of service requires him to accept such transfer; or (f) a change has occurred in the ownership of the business for the purpose of which an employee is employed or of a part of such business, regardless of whether the change occurs by virtue of a sale or other disposition or by operation of law, the employee shall be entitled to, and the employer shall give to the employee, notice of termination of service, and the length of such notice shall be not less than that provided under paragraph (2)(a), (b) or (c), as the case may be, regardless of anything to the contrary contained in the contract of service. (4) Such notice shall be written and may be given at any time, and the day on which the notice is given shall be included in the period of the notice."
+},
+{
+"id": "ea-13",
+"s": "ea",
+"ruj": "Seksyen 13",
+"taj": "Penamatan tanpa notis",
+"teks": "13. (1) Either party to a contract of service may terminate such contract of service without notice or, if notice has already been given in accordance with section 12, without waiting for the expiry of that notice, by paying to the other party an indemnity of a sum equal to the amount of wages which would have accrued to the employee during the term of such notice or during the unexpired term of such notice. (2) Either party to a contract of service may terminate such contract of service without notice in the event of any wilful breach by the other party of a condition of the contract of service."
+},
+{
+"id": "ea-14",
+"s": "ea",
+"ruj": "Seksyen 14",
+"taj": "Penamatan atas sebab khas (salah laku)",
+"teks": "14. (1) An employer may, on the grounds of misconduct inconsistent with the fulfilment of the express or implied conditions of his service, after due inquiry— (a) dismiss without notice the employee; (b) downgrade the employee; or (c) impose any other lesser punishment as he deems just and fit, and where a punishment of suspension without wages is imposed, it shall not exceed a period of two weeks. (2) For the purposes of an inquiry under subsection (1), the employer may suspend the employee from work for a period not exceeding two weeks but shall pay him not less than half his wages for such period: Provided that if the inquiry does not disclose any misconduct on the part of the employee the employer shall forthwith restore to the employee the full amount of wages so withheld. (3) An employee may terminate his contract of service with his employer without notice where he or his dependants are immediately threatened by danger to the person by violence or disease such as such employee did not by his contract of service undertake to run."
+},
+{
+"id": "ea-15",
+"s": "ea",
+"ruj": "Seksyen 15",
+"taj": "Bila kontrak disifatkan dilanggar",
+"teks": "15. (1) An employer shall be deemed to have broken his contract of service with the employee if he fails to pay wages in accordance with Part III. (2) An employee shall be deemed to have broken his contract of service with the employer if he has been continuously absent from work for more than two consecutive working days without prior leave from his employer, unless he has a reasonable excuse for such absence and has informed or attempted to inform his employer of such excuse prior to or at the earliest opportunity during such absence."
+},
+{
+"id": "ea-19",
+"s": "ea",
+"ruj": "Seksyen 19",
+"taj": "Masa pembayaran gaji",
+"teks": "19. (1) Subject to subsection (2), every employer shall pay to each of his employees not later than the seventh day after the last day of any wage period the wages, less lawful deductions earned by such employee during such wage period. (2) Wages for work done on a rest day, gazetted public holiday referred to in paragraphs 60D(1)(a) and (b) and overtime referred to in section 60A shall be paid not later than the last day of the next wage period. (3) Notwithstanding subsections (1) and (2), if the Director General is satisfied that payment within such time is not reasonably practicable, he may, on the application of the employer, extend the time of payment by such number of days as he thinks fit."
+},
+{
+"id": "ea-20",
+"s": "ea",
+"ruj": "Seksyen 20",
+"taj": "Gaji semasa penamatan",
+"teks": "20. The wages, less lawful deductions, earned by but not yet paid to an employee whose contract of service terminates in accordance with subsection 11(1) or of section 12 shall be paid to such employee not later than the day on which such contract of service so terminates."
+},
+{
+"id": "ea-24",
+"s": "ea",
+"ruj": "Seksyen 24",
+"taj": "Potongan gaji yang sah",
+"teks": "24. (1) No deductions shall be made by an employer from the wages of an employee otherwise than in accordance with this Act. (2) It shall be lawful for an employer to make the following deductions: (a) deductions to the extent of any overpayment of wages made during the immediately preceding three months from the month in which deductions are to be made, by the employer to the employee by the employer’s mistake; (b) deductions for the indemnity due to the employer by the employee under subsection 13(1); (c) deductions for the recovery of advances of wages made under section 22 provided no interest is charged on the advances; and (d) deductions authorized by any other written law. (3) The following deductions shall only be made at the request in writing of the employee: (a) deductions in respect of the payments to a registered trade union or co-operative thrift and loan society of any sum of money due to the trade union or society by the employee on account of entrance fees, subscriptions, instalments and interest on loans, or other dues; and (b) deductions in respect of payments for any shares of the employer’s business offered for sale by the employer and purchased by the employee. (4) The following deductions shall not be made except at the request in writing of the employee and with the prior permission in writing of the Director General: (a) deductions in respect of payments into any superannuation scheme, provident fund, employer’s welfare scheme or insurance scheme established for the benefit of the employee; (b) deductions in respect of repayments of advances of wages made to an employee under section 22 where interest is levied on the advances and deductions in respect of the payments of the interest so levied; (c) deductions in respect of payments to a third party on behalf of the employee; (d) deductions in respect of payments for the purchase by the employee of any goods of the employer’s business offered for sale by the employer; and (e) deductions in respect of the rental for accommodation and the cost of services, food and meals provided by the employer to the employee at the employee’s request or under the terms of the employee’s contract of service. (5) The Director General shall not permit any deduction for payments under paragraph (4)(e) unless he is satisfied that the provision of the accommodation, services, food or meals is for the benefit of the employee. (6) Where an employee obtains foodstuff, provisions or other goods on credit from a shop the business of which is carried on by a co-operative society registered under the Co-operative Societies Act 1993 [Act 502], it shall be lawful for his employer, at the request in writing of the employee and with the agreement of the manager of the co-operative shop, to make deductions from the wages of the employee of an amount not exceeding the amount of the credit and to pay the amount so deducted to the manager in satisfaction of the employee’s debt. (7) Notwithstanding subsections (2), (3), (4) and (6) the Director General, on an application by an employer or a specified class or classes of employers, may permit any deduction for a specified purpose from the wages of an employee or a specified class or classes of employees subject to such conditions as he may deem fit to impose. (8) The total of any amounts deducted under this section from the wages of an employee in respect of any one month shall not exceed fifty per centum of the wages earned by that employee in that month. (9) The limitation in subsection (8) shall not apply to— (a) deductions from the indemnity payable by an employer to an employee under subsection 13(1); (b) deductions from the final payment of the wages of an employee for any amount due to the employer and remaining unpaid by the employee on the termination of the employee’s contract of service; and (c) deductions for the repayment of a housing loan which, subject to the prior permission in writing of the Director General, may exceed the fifty per centum limit by an additional amount of not more than twenty-five per centum of the wages earned."
+},
+{
+"id": "ea-25",
+"s": "ea",
+"ruj": "Seksyen 25",
+"taj": "Gaji dibayar melalui bank",
+"teks": "25. (1) The entire amount of wages earned by, or payable to, any employee in respect of any work done by him less any lawful deductions, shall be actually paid to him through payment into an account opened by a financial institution, being an account in the name of the employee or an account in the name of the employee jointly with one or more other persons as stipulated by the employee. (2) Every employee shall be entitled to recover in the courts so much of his wages, exclusive of sums lawfully deducted under Part IV, as shall not have been actually paid to him in accordance with subsection (1). (3) For the purposes of this Part, “financial institution includes— (a) a licensed bank and an approved issuer of a designated payment instrument under the Financial Services Act 2013 [Act 758]; (b) a licensed Islamic bank and an approved issuer of a designated Islamic payment instrument under the Islamic Financial Services Act 2013 [Act 759]; and (c) a prescribed institution under the Development Financial Institutions Act 2002 [Act 618]. (4) The Minister may, by order, specify any approved issuer of a designated payment instrument or any approved issuer of a designated Islamic payment instrument under paragraphs 3(a) and (b) to be a recognized approved issuer of a designated payment instrument or approved issuer of a designated Islamic payment instrument for the purpose of payment of wages under this Part."
+},
+{
+"id": "ea-37",
+"s": "ea",
+"ruj": "Seksyen 37",
+"taj": "Cuti dan elaun bersalin",
+"teks": "37. (1) (a) Every female employee shall be entitled— (i) to maternity leave for an eligible period in respect of each confinement; and (ii) subject to this Part, to receive from her employer a maternity allowance to be calculated or prescribed as provided in subsection (2) in respect of the eligible period. (aa) Where a female employee is entitled to maternity leave under subparagraph (a)(i), whether or not she is entitled to receive maternity allowance from her employer for the eligible period under paragraph (c), or whether or not she has fulfilled the conditions set out in paragraph (2)(a), she may, with the consent of her employer, commence work at any time during the eligible period if she has been certified fit to resume work by a registered medical practitioner. (b) Subject to section 40, maternity leave shall not commence earlier than a period of thirty days immediately preceding the confinement of a female employee or later than the day immediately following her confinement: Provided that where a medical officer or the registered medical practitioner appointed by the employer certifies that the female employee as a result of her advanced state of pregnancy is unable to perform her duties satisfactorily, the employee may be required to commence her maternity leave at any time during a period of fourteen days preceding the date of her confinement as determined in advance by the medical officer or the registered medical practitioner appointed by the employer. (bb) Where a female employee abstains from work to commence her maternity leave on a date earlier than the period of thirty days immediately preceding her confinement, such abstention shall not be treated as maternity leave and she shall not be entitled to any maternity allowance in respect of the days during which she abstains from work in excess of the period of thirty days immediately preceding her confinement. (c) Notwithstanding subparagraph (a)(ii), a female employee shall not be entitled to any maternity allowance if at the time of her confinement she has five or more surviving children. (d) For the purposes of this Part— (i) “children” means all natural children, irrespective of age; and (ii) “eligible period” means a period of maternity leave of not less than ninety-eight consecutive days. (2) (a) A female employee shall be entitled to receive maternity allowance for the eligible period from her employer if— (i) she has been employed by the employer for a period of, or periods amounting in the aggregate to, not less than ninety days during the nine months immediately before her confinement; and (ii) she has been employed by the employer at any time in the four months immediately before her confinement; (b) A female employee who is eligible for maternity allowance under paragraph (1)(a) shall be entitled to receive from the employer for each day of the eligible period a maternity allowance at her ordinary rate of pay for one day, or at the rate prescribed by the Minister under paragraph 102(2)(c), whichever is the greater. (c) A female employee employed on a monthly rate of pay shall be deemed to have received her maternity allowance if she continues to receive her monthly wages during her abstention from work during the eligible period without abatement in respect of the abstention. (d) Where a female employee claims maternity allowance under this section from more than one employer, she shall not be entitled to receive a maternity allowance of an amount exceeding in the aggregate the amount which she would be entitled to receive if her claim was made against one employer only. (3) Where there are more employers than one from whom the female employee would be entitled to claim maternity allowance in accordance with subsection (2) the employer who pays the maternity allowance shall be entitled to recover from such other employer, as a civil debt, a contribution which shall bear the same proportion to the amount of the maternity allowance paid to the female employee as the number of days on which she worked for such other employer during the period of nine months immediately preceding her confinement bears to the total number of days on which she worked during the said period: Provided that if the female employee has failed to comply with subsection 40(1) or (2), the employer who pays the maternity allowance shall not thereby be prevented from recovering contribution calculated in accordance with this subsection. (4) Any employer who terminates the service of a female employee during the period in which she is entitled to maternity leave commits an offence: Provided that for the purpose of this section, such termination shall not include termination on the ground of closure of the employer’s business."
+},
+{
+"id": "ea-41A",
+"s": "ea",
+"ruj": "Seksyen 41A",
+"taj": "Sekatan menamatkan pekerja mengandung",
+"teks": "41A. (1) Where a female employee is pregnant or is suffering from an illness arising out of her pregnancy, it shall be an offence for her employer to terminate her services or give her notice of termination of service, except on the grounds of— (a) wilful breach of a condition of the contract of service under subsection 13(2); (b) misconduct under subsection 14(1); or (c) closure of the employer’s business. (2) Where the service of a female employee under subsection (1) is terminated, the burden of proving that such termination is not on the ground of her pregnancy or on the ground of illness arising out of her pregnancy, shall rest on the employer."
+},
+{
+"id": "ea-59",
+"s": "ea",
+"ruj": "Seksyen 59",
+"taj": "Hari rehat",
+"teks": "59. (1) Every employee shall be allowed in each week a rest day of one whole day as may be determined from time to time by the employer, and where an employee is allowed more than one rest day in a week the last of such rest days shall be the rest day for the purposes of this Part: Provided that this subsection shall not apply during the period in which the employee is on maternity leave as provided under section 37, or on sick leave as provided under section 60F, or during the period of temporary disablement under the Workmen’s Compensation Act 1952 [Act 273], or under the Employees’ Social Security Act 1969. (1A) Notwithstanding subsection (1) and interpretation of the expression “day” in subsection 2(1), in the case of an employee engaged in shift work any continuous period of not less than thirty hours shall constitute a rest day. (1B) Notwithstanding subsection (1), the Director General, on a written application by an employer and subject to any conditions he may deem fit to impose, may permit the employer to grant the rest day for each week on any day of the month in which the rest days fall and the day so granted shall be deemed to be the employee’s rest day for the purposes of this section. (2) The employer shall prepare a roster before the commencement of the month in which the rest days fall informing the employee of the days appointed to be his rest days therein, and where the same day in each week has been appointed as the rest day for all employees in the place of employment, the employer may, in lieu of preparing a roster, display a notice at a conspicuous place in the place of employment informing the employee of the fixed rest day so appointed. (3) Every such roster and every particular recorded therein shall be preserved and shall be made available for inspection for a period not exceeding six years from the last day of the month in respect of which the roster was prepared or cause to be prepared. (4) Any employer who contravenes any of the provisions of this section commits an offence."
+},
+{
+"id": "ea-60",
+"s": "ea",
+"ruj": "Seksyen 60",
+"taj": "Kerja pada hari rehat",
+"teks": "60. (1) Except as provided in subsection 60A(2), no employee shall be compelled to work on a rest day unless he is engaged in work which by reason of its nature requires to be carried on continuously or continually by two or more shifts: Provided that in the event of any dispute the Director General shall have power to decide whether or not an employee is engaged in work which by reason of its nature requires to be carried on continuously or continually by two or more shifts. (2) (Omitted). (3) (a) In the case of an employee employed on a daily, hourly or other similar rate of pay who works on a rest day, he shall be paid for any period of work— (i) which does not exceed half his normal hours of work, one day’s wages at the ordinary rate of pay; or (ii) which is more than half but does not exceed his normal hours of work, two days’ wages at the ordinary rate of pay. (b) In the case of an employee employed on a monthly or weekly rate of pay who works on a rest day, he shall be paid for any period of work— (i) which does not exceed half his normal hours of work, wages equivalent to half the ordinary rate of pay for work done on that day; or (ii) which is more than half but which does not exceed his normal hours of work, one day’s wages at the ordinary rate of pay for work done on that day. (c) For any work carried out in excess of the normal hours of work on a rest day by an employee mentioned in paragraph (a) or (b), he shall be paid at a rate which is not less than two times his hourly rate of pay. (d) In the case of an employee employed on piece rates who works on a rest day, he shall be paid twice his ordinary rate per piece."
+},
+{
+"id": "ea-60A",
+"s": "ea",
+"ruj": "Seksyen 60A",
+"taj": "Waktu bekerja",
+"teks": "60A. (1) Except as hereinafter provided, an employee shall not be required under his contract of service to work— (a) more than five consecutive hours without a period of leisure of not less than thirty minutes duration; (b) more than eight hours in one day; (c) in excess of a spread over period of ten hours in one day; (d) more than forty-five hours in one week: Provided that— (i) for the purpose of paragraph (1)(a), any break of less than thirty minutes in the five consecutive hours shall not break the continuity of that five consecutive hours; (ii) an employee who is engaged in work which must be carried on continuously and which requires his continual attendance may be required to work for eight consecutive hours inclusive of a period or periods of not less than forty-five minutes in the aggregate during which he shall have the opportunity to have a meal; and (iii) where, by agreement under the contract of service between the employee and the employer, the number of hours of work on one or more days of the week is less than eight, the limit of eight hours may be exceeded on the remaining days of the week, but so that no employee shall be required to work for more than nine hours in one day or forty-five hours in one week. (1A) The Director General may, on the written application of an employer, grant permission to the employer to enter into a contract of service with any one or more of his employees, or with any class, category or description of his employees, requiring the employee or employees, or the class, category or description of employees, as the case may be, to work in excess of the limit of hours prescribed under paragraph (1)(a), (b), (c) and (d) but subject to such conditions, if any, as the Director General may deem proper to impose, if he is satisfied that there are special circumstances pertaining to the business or undertaking of the employer which renders it necessary or expedient to grant such permission: Provided that the Director General may at any time revoke the approval given under this subsection if he has reason to believe that it is expedient to do so. (1B) Any person who is dissatisfied with any decision of the Director General under subsection (1A) may, within thirty days of such decision being communicated to him, appeal in writing therefrom to the Minister. (1C) On an appeal made to him under subsection (1B) the Minister may make such decision or order thereon as appears just and such decision or order shall be final. (2) An employee may be required by his employer to exceed the limit of hours prescribed in subsection (1) and to work on a rest day, in the case of— (a) accident, actual or threatened, in or with respect to his place of work; (b) work, the performance of which is essential to the life of the community; (c) work essential for the defence or security of Malaysia; (d) urgent work to be done to machinery or plant; (e) an interruption of work which it was impossible to foresee; or (f) work to be performed by employees in any industrial undertaking essential to the economy of Malaysia or any essential service as defined in the Industrial Relations Act 1967: Provided that the Director General shall have the power to enquire into and decide whether or not the employer is justified in calling upon the employee to work in the circumstances specified in paragraphs (a) to (f). (3) (a) For any overtime work carried out in excess of the normal hours of work, the employee shall be paid at a rate not less than one and half times his hourly rate of pay irrespective of the basis on which his rate of pay is fixed. (b) In this section “overtime” means the number of hours of work carried out in excess of the normal hours of work per day: Provided that if any work is carried out after the spread over period of ten hours, the whole period beginning from the time that the said spread over period ends up to the time that the employee ceases work for the day shall be deemed to be overtime. (c) For the purposes of this section, section 60, paragraph 60D(3)(a) and section 60I, “normal hours of work” means the number of hours of work as agreed between an employer and an employee in the contract of service to be the usual hours of work per day and such hours of work shall not exceed the limits of hours prescribed in subsection (1). (4) (a) No employer shall require or permit an employee to work overtime exceeding such limit as may be prescribed by the Minister from time to time by regulations made under this Act, and the regulations so made may provide different limits for different classes, categories or descriptions of employees, and such regulations may also provide for such classes, categories or description of employees, as may be specified, to be excluded from their application: Provided that any work carried out on a rest day, or any of the gazetted public holidays referred to in subsection 60D(1), or on any paid holiday substituted there for under section 60D, shall not be construed as overtime work for the purposes of this subsection; And provided further that the Director General may, on application made to him in writing by an employer or by an employee or a group of employees, permit any particular employee, or any group, class, category or description of employees in any particular industry, undertaking or establishment to work overtime in excess of the limit of hours so prescribed, subject to such conditions, if any, as he may deem proper to impose. (aa) Any person who is dissatisfied with any decision of the Director General made under paragraph (a) may, within thirty days of such decision being communicated to him, appeal in writing therefrom to the Minister. (ab) In deciding any appeal made to him under paragraph (aa), the Minister may make such decision or order thereon as appears just and such decision or order shall be final. (b) For the purposes of the restriction on overtime under this subsection “overtime” shall have the meaning assigned thereto in paragraph (3)(b). (5) (Omitted). (6) The Minister may make regulations for the purpose of calculating the payment due for overtime to an employee employed on piece rates and prescribing matters relating to working at night. (7) Except in the circumstances described in paragraphs (2)(a), (b), (c), (d) and (e), no employer shall require any employee under any circumstances to work for more than twelve hours in any one day. (8) This section shall not apply to employees engaged in work which by its nature involves long hours of inactive or stand-by employment. (9) For the purposes of this Part “hours of work” means the time during which an employee is at the disposal of the employer and is not free to dispose of his own time and movements."
+},
+{
+"id": "ea-60C",
+"s": "ea",
+"ruj": "Seksyen 60C",
+"taj": "Kerja syif",
+"teks": "60C. (1) Notwithstanding paragraphs 60A(1)(b), (c) and (d), but subject to paragraph (1)(a) thereof, an employee who is engaged under his contract of service in shift work may be required by his employer to work more than eight hours in any one day or more than forty-five hours in any one week but the average number of hours worked over any period of three weeks, or over any period exceeding three weeks as may be approved by the Director General, shall not exceed forty-five per week. (1A) The approval of the Director General in subsection (l) may be granted if the Director General is satisfied that there are special circumstances pertaining to the business or undertaking of the employer which render it necessary or expedient for him to grant the permission subject to such conditions as he may deem fit to impose. (1B) The Director General may revoke the approval given under subsection (1A) at any time if he has reason to believe that it is expedient so to do. (2) Except in the circumstances described in paragraphs 60A(2)(a), (b), (c), (d) and (e), no employer shall require any employee who is engaged under his contract of service in shift work to work for more than twelve hours in any one day. (2A) The Minister may make regulations relating to the entitlement of allowance during shift work. (3) (Omitted)."
+},
+{
+"id": "ea-60D",
+"s": "ea",
+"ruj": "Seksyen 60D",
+"taj": "Hari kelepasan",
+"teks": "60D. (1) Every employee shall be entitled to a paid holiday at his ordinary rate of pay on the following days in any one calendar year: (a) on eleven of the gazetted public holidays, five of which shall be— (i) the National Day; (ii) the Birthday of the Yang di-Pertuan Agong; (iii) the Birthday of the Ruler or the Yang di-Pertua Negeri, as the case may be, of the State in which the employee wholly or mainly works under his contract of service, or the Federal Territory Day, if the employee wholly or mainly works in the Federal Territory; (iv) the Workers’ Day; and (v) Malaysia Day; and (b) on any day appointed as a public holiday for that particular year under section 8 of the Holidays Act 1951 [Act 369]: Provided that if any of the public holidays referred to in paragraphs (a) and (b) falls on— (i) a rest day; or (ii) any other public holiday referred to in paragraphs (a) and (b), the working day following immediately the rest day or the other public holiday shall be a paid holiday in substitution of the first mentioned public holiday. (1A) The employer shall exhibit conspicuously at the place of employment before the commencement of each calendar year a notice specifying the remaining six gazetted public holidays provided for in paragraph (1)(a) in respect of which his employees shall be entitled to paid holidays under paragraph (1)(a): Provided that by agreement between the employer and an employee any other day or days may be substituted for one or more of the remaining six gazetted public holidays provided for in paragraph (1)(a): And provided further that the employer may grant the employee any other day as a paid public holiday in substitution for any of the public holidays referred to in paragraph (1)(b). (1B) Where any of the public holidays or any other day substituted therefor as provided in subsection (1) or (1A) falls within the period during which an employee is on sick leave or annual leave to which the employee is entitled under this Act, or falls during the period of temporary disablement under the Workmen’s Compensation Act 1952, or under the Employees Social Security Act 1969, the employer shall grant another day as a paid holiday in substitution for such public holiday or the day substituted therefor. (2) Any employee who absents himself from work on the working day immediately preceding or immediately succeeding a public holiday or two or more consecutive public holidays or any day or days substituted therefore under this section without the prior consent of his employer shall not be entitled to any holiday pay for such holiday or consecutive holidays unless he has a reasonable excuse for such absence. (2A) An employee on a monthly rate of pay shall be deemed to have received his holiday pay if he receives from his employer his monthly wages, without abatement (other than as provided under subsection (2)) in respect of the holiday, for the month in which the holiday falls. (3) (a) Notwithstanding subsections (1), (1A) and (1B), any employee may be required by his employer to work on any paid holiday to which he is entitled under the said subsections and in such event he shall, in addition to the holiday pay he is entitled to for that day— (i) in the case of an employee employed on a monthly, weekly, daily, hourly, or other similar rate of pay, be paid two days’ wages at the ordinary rate of pay; or (ii) in the case of an employee employed on piece rates, be paid twice the ordinary rate per piece, regardless that the period of work done on that day is less than the normal hours of work. (aa) For any overtime work carried out by an employee referred to in subparagraph (a)(i) in excess of the normal hours of work on a paid public holiday, the employee shall be paid at a rate which is not less than three times his hourly rate of pay. (aaa) For any overtime work carried out by an employee referred to in subparagraph (a)(ii) in excess of the normal hours of work on any paid holiday, the employee shall be paid not less than three times the ordinary rate per piece. (b) An employee who works on a holiday shall be entitled to a travelling allowance for that day if payable to him under the terms of his agreement with his employer but such employee shall not be entitled under this subsection to receive an increased rate of any housing allowance or food allowance. (4) For the purposes of this section if any such holiday falls on a half working day, the ordinary rate of pay payable shall be that of a full working day."
+},
+{
+"id": "ea-60E",
+"s": "ea",
+"ruj": "Seksyen 60E",
+"taj": "Cuti tahunan",
+"teks": "60E. (1) An employee shall be entitled to paid annual leave of— (a) eight days for every twelve months of continuous service with the same employer if he has been employed by that employer for a period of less than two years; (b) twelve days for every twelve months of continuous service with the same employer if he has been employed by that employer for a period of two years or more but less than five years; and (c) sixteen days for every twelve months of continuous service with the same employer if he has been employed by that employer for a period of five years or more, and if he has not completed twelve months of continuous service with the same employer during the year in which his contract of service terminates, his entitlement to paid annual leave shall be in direct proportion to the number of completed months of service: Provided that any fraction of a day of annual leave so calculated which is less than one-half of a day shall be disregarded, and where the fraction of a day is one-half or more it shall be deemed to be one day; And provided further that where an employee absents himself from work without the permission of his employer and without reasonable excuse for more than ten per centum of the working days during the twelve months of continuous service in respect of which his entitlement to such leave accrues he shall not be entitled to such leave. (1A) The paid annual leave to which an employee is entitled under subsection (1) shall be in addition to rest days and paid holidays. (1B) Where an employee who is on paid annual leave becomes entitled to sick leave or maternity leave while on such annual leave, the employee shall be granted the sick leave or the maternity leave, as the case may be, and the annual leave shall be deemed to have not been taken in respect of the days for which sick leave or maternity leave is so granted. (2) The employer shall grant and the employee shall take such leave not later than twelve months after the end of every twelve months continuous service and any employee who fails to take such leave at the end of such period shall thereupon cease to be entitled thereto: Provided that an employee shall be entitled to payment in lieu of such annual leave if, at the request of his employer, he agrees in writing not to avail himself of any or all of his annual leave entitlement. (2A) Notwithstanding subsection (2), upon the termination of an employee’s contract of service, the employee shall be entitled to take before such termination takes place the paid annual leave due to be taken in the year in which the termination takes place in respect of the twelve months of service preceding the year in which the termination takes place, and, in addition, the leave accrued in respect of the completed months of service during the year in which the termination takes place. (3) The employer shall pay the employee his ordinary rate of pay for every day of paid annual leave, and an employee on a monthly rate of pay shall be deemed to have received the annual leave pay if he receives his monthly wages, without abatement in respect of such annual leave, for the month in which he takes such annual leave. (3A) If the contract of service has been terminated by either party before an employee has taken the paid annual leave to which he is entitled under this section, the employer shall pay the employee his ordinary rate of pay in respect of every day of such leave: Provided that this subsection shall not apply where an employee is dismissed under paragraph 14(1)(a). (3B) Where an employee is granted leave of absence without pay by his employer during any period of twelve months and the period of absence exceeds in the aggregate thirty days, that period of leave of absence shall be disregarded for the purpose of computing his length of service with the employer under this section. (4) The Minister may, by notification in the Gazette, fix the periods when and prescribe the manner in which annual leave shall be granted to employees in different types of employment or in different classes of industries."
+},
+{
+"id": "ea-60F",
+"s": "ea",
+"ruj": "Seksyen 60F",
+"taj": "Cuti sakit",
+"teks": "60F. (1) An employee shall, after examination at the expense of the employer— (a) by a registered medical practitioner duly appointed by the employer; or (b) if no such medical practitioner is appointed or, if having regard to the nature or circumstances of the illness, the services of the medical practitioner so appointed are not obtainable within a reasonable time or distance, by any other registered medical practitioner or by a medical officer, be entitled to paid sick leave,— (aa) where no hospitalization is necessary,— (i) of fourteen days in the aggregate in each calendar year if the employee has been employed for less than two years; (ii) of eighteen days in the aggregate in each calendar year if the employee has been employed for two years or more but less than five years; (iii) of twenty-two days in the aggregate in each calendar year if the employee has been employed for five years or more; or (bb) of sixty days in the aggregate in each calendar year if hospitalization is necessary, as may be certified by such registered medical practitioner or medical officer: Provided that if an employee is certified by such registered medical practitioner or medical officer to be ill enough to need to be hospitalized but is not hospitalized for any reason whatsoever, the employee shall be deemed to be hospitalized for the purposes of this section. (1A) An employee shall also be entitled to paid sick leave under paragraphs (1)(aa) and (bb) after examination by a dental surgeon as defined in the Dental Act 1971 [Act 51]: Provided that the entitlement for such sick leave shall be inclusive of the number of days provided for under paragraphs (1)(aa) and (bb). (2) An employee who absents himself on sick leave— (a) which is not certified by a registered medical practitioner or a medical officer as provided under subsection (1) or a dental surgeon as provided under subsection (1A); or (b) which is certified by such registered medical practitioner or medical officer or dental surgeon, but without informing or attempting to inform his employer of such sick leave within forty-eight hours of the commencement thereof, shall be deemed to absent himself from work without the permission of his employer and without reasonable excuse for the days on which he is so absent from work. (3) The employer shall pay the employee his ordinary rate of pay for every day of such sick leave, and an employee on a monthly rate of pay shall be deemed to have received his sick leave pay if he receives from his employer his monthly wages, without abatement in respect of the days on which he was on sick leave, for the month during which he was on such sick leave. (4) No employee shall be entitled to paid sick leave for the period during which the employee is entitled to maternity allowance under Part IX, or for any period during which he is receiving any compensation for disablement under the Workmen’s Compensation Act 1952, or any periodical payments for temporary disablement under the Employees Social Security Act 1969."
+},
+{
+"id": "ea-60FA",
+"s": "ea",
+"ruj": "Seksyen 60FA",
+"taj": "Cuti paterniti",
+"teks": "60FA. (1) Subject to subsection (3), a married male employee shall be entitled to a paid paternity leave at his ordinary rate of pay for a period of seven consecutive days in respect of each confinement. (2) The paternity leave under subsection (1) shall be restricted to five confinements irrespective of the number of spouses. (3) A married male employee shall be entitled to paternity leave from his employer if— (a) he has been employed by the same employer at least twelve months immediately before the commencement of such paternity leave; and (b) he has notified his employer of the pregnancy of his spouse at least thirty days from the expected confinement or as early as possible after the birth."
+},
+{
+"id": "ea-60P",
+"s": "ea",
+"ruj": "Seksyen 60P",
+"taj": "Aturan kerja fleksibel",
+"teks": "60P. (1) Subject to Part XII or anything contained in the contract of service, an employee may apply to an employer for a flexible working arrangement to vary the hours of work, days of work or place of work in relation to his employment. (2) Where there is a collective agreement, any application made by the employee under subsection (1) shall be consistent with the terms and conditions in the collective agreement."
+},
+{
+"id": "ea-60Q",
+"s": "ea",
+"ruj": "Seksyen 60Q",
+"taj": "Permohonan aturan kerja fleksibel",
+"teks": "60Q. (1) The employee shall make an application for flexible working arrangement under section 60P in writing and in the form and manner as may be determined by the Director General. (2) Upon the application made under subsection (1), an employer shall, within sixty days from the date such application is received, approve or refuse the application. (3) The employer shall inform the employee in writing of the employer’s approval or refusal of the application under subsection (1) and in the case of a refusal, the employer shall state the ground of such refusal."
+},
+{
+"id": "ea-69",
+"s": "ea",
+"ruj": "Seksyen 69",
+"taj": "Kuasa Ketua Pengarah menyiasat aduan",
+"teks": "69. (1) The Director General may inquire into and decide any dispute between an employee and his employer in respect of wages or any other payments in cash due to such employee under— (a) any term of the contract of service between such employee and his employer; (b) any of the provisions of this Act or any subsidiary legislation made thereunder; or (c) the provisions of the Wages Councils Act 1947 [Act 195] or any order made thereunder, and, in pursuance of such decision, may make an order in the prescribed form for the payment by the employer of such sum of money as he deems just without limitation of the amount thereof. (2) The powers of the Director General under subsection (1) shall include the power to hear and decide, in accordance with the procedure laid down in this Part, any claim by— (i) an employee against any person liable under section 33; (ii) a contractor for labour against a principal, contractor or sub-contractor for any sum which the contractor for labour claims to be due to him in respect of any labour provided by him under his contract with the contractor or sub-contractor; or (iii) an employer against his employee in respect of indemnity due to such employer under subsection 13(1), and to make such consequential orders as may be necessary to give effect to his decision. (3) In addition to the powers conferred by subsections (1) and (2), the Director General may inquire into and confirm or set aside any decision made by an employer under subsection 14(1) and the Director General may make such consequential orders as may be necessary to give effect to his decision: Provided that if the decision of the employer under paragraph 14(1)(a) is set aside, the consequential order of the Director General against such employer shall be confined to payment of indemnity in lieu of notice and other payments that the employee is entitled to as if no misconduct was committed by the employee: Provided further that the Director General shall not set aside any decision made by an employer under paragraph 14(1) (c) if such decision has not resulted in any loss in wages or other payments payable to the employee under his contract of service: And provided further that the Director General shall not exercise the power conferred by this subsection unless the employee has made a complaint to him under the provisions of this Part within sixty days from the date on which the decision under section 14 is communicated to him either orally or in writing by his employer. (3A) An order made by the Director General for the payment of money under this section shall carry interest at the rate of eight per centum per annum, or at such other rate not exceeding eight per centum per annum as the Director General may direct, the interest to be calculated commencing on the thirty-first day from the date of the making of the order until the day the order is satisfied: Provided that the Director General, on an application by an employer made within thirty days from the date of the making of the order, if he is satisfied that special circumstances exist, may determine any other date from which the interest is to be calculated. (4) Any person who fails to comply with any decision or order of the Director General made under this section commits an offence and shall be liable, on conviction, to a fine not exceeding fifty thousand ringgit; and shall also, in the case of a continuing offence, be liable to a daily fine not exceeding one thousand ringgit for each day the offence continues after conviction."
+},
+{
+"id": "ea-69F",
+"s": "ea",
+"ruj": "Seksyen 69F",
+"taj": "Diskriminasi dalam pekerjaan",
+"teks": "69F. (1) The Director General may inquire into and decide any dispute between an employee and his employer in respect of any matter relating to discrimination in employment, and the Director General may, pursuant to such decision, make an order. (2) An employer who fails to comply with any order of the Director General issued under subsection (1) commits an offence and shall, on conviction, be liable to a fine not exceeding fifty thousand ringgit; and shall also, in the case of a continuing offence, be liable to a daily fine not exceeding one thousand ringgit for each day the offence continues after conviction."
+},
+{
+"id": "ea-81A",
+"s": "ea",
+"ruj": "Seksyen 81A",
+"taj": "Aduan gangguan seksual",
+"teks": "81A. For the purpose of this Part, “complaint of sexual harassment” means any complaint relating to sexual harassment made— (i) by an employee against another employee; (ii) by an employee against any employer; or (iii) by an employer against an employee."
+},
+{
+"id": "ea-81B",
+"s": "ea",
+"ruj": "Seksyen 81B",
+"taj": "Siasatan aduan gangguan seksual",
+"teks": "81B. (1) Upon receipt of a complaint of sexual harassment, an employer or any class of employers shall inquire into the complaint in a manner prescribed by the Minister. (2) Subject to subsection (3), where an employer refuses to inquire into the complaint of sexual harassment as required under subsection (1), he shall, as soon as practicable but in any case not later than thirty days after the date of the receipt of the complaint, inform the complainant of the refusal and the reasons for the refusal in writing. (3) Notwithstanding subsection (2), an employer may refuse to inquire into any complaint of sexual harassment as required under subsection (1), if— (a) the complaint of sexual harassment has previously been inquired into and no sexual harassment has been proven; or (b) the employer is of the opinion that the complaint of sexual harassment is frivolous, vexatious or is not made in good faith. (4) Any complainant who is dissatisfied with the refusal of the employer to inquire into his complaint of sexual harassment, may refer the matter to the Director General. (5) The Director General after reviewing the matter referred to him under subsection (4)— (a) if he thinks the matter should be inquired into, direct the employer to conduct an inquiry; or (b) if he agrees with the decision of the employer not to conduct the inquiry, inform the person who referred the matter to him that no further action will be taken."
+},
+{
+"id": "ea-81D",
+"s": "ea",
+"ruj": "Seksyen 81D",
+"taj": "Aduan gangguan seksual kepada Ketua Pengarah",
+"teks": "81D. (1) If a complaint of sexual harassment is made to the Director General, the Director General shall assess the complaint and may direct an employer to inquire into such complaint. (2) The employer shall inquire into the complaint of sexual harassment when directed to do so under subsection (1) and submit a report of the inquiry to the Director General within thirty days from the date of such direction. (3) If a complaint of sexual harassment received by the Director General is made against an employer who is a sole proprietor, the Director General shall inquire into such complaint himself in a manner prescribed by the Minister. (4) Upon inquiry by the Director General of the complaint of sexual harassment under subsection (3), the Director General shall decide if sexual harassment is proven or not and such decision shall be informed to the complainant as soon as practicable. (5) Notwithstanding subsection (3), the Director General may refuse to inquire into any complaint of sexual harassment received under subsection (3), if— (a) the complaint of sexual harassment has previously been inquired into by the Director General and no sexual harassment has been proven; or (b) the Director General is of the opinion that the complaint of sexual harassment is frivolous, vexatious or is not made in good faith. (6) Where the Director General refuses to inquire into the complaint of sexual harassment received under subsection (3), he shall, as soon as practicable but in any case not later than thirty days after the date of the receipt of the complaint, inform the complainant of the refusal and the reasons for the refusal in writing."
+},
+{
+"id": "ea-101C",
+"s": "ea",
+"ruj": "Seksyen 101C",
+"taj": "Anggapan siapa pekerja dan majikan",
+"teks": "101C. (1) In any proceeding for an offence under this Act, in the absence of a written contract of service relating to any category of employee under the First Schedule, it shall be presumed until the contrary is proved that a person is an employee— (a) where his manner of work is subject to the control or direction of another person; (b) where his hours of work are subject to the control or direction of another person; (c) where he is provided with tools, materials or equipments by another person to execute work; (d) where his work constitutes an integral part of another person’s business; (e) where his work is performed solely for the benefit of another person; or (f) where payment is made to him in return for work done by him at regular intervals and such payment constitutes the majority of his income. (2) For the purpose of subsection (1), it shall be presumed until the contrary is proved that a person is an employer— (a) where he controls or directs the manner of work of another person; (b) where he controls or directs the hours of work of another person; (c) where he provides tools, materials or equipments to another person to execute work; (d) where the work of another person constitutes an integral part of his business; (e) where another person performs work solely for his benefit; or (f) whether or not payment is made by him in return for work done for him by another person. (3) The first-mentioned person in subsection (2) includes the agent, manager or factor of such first-mentioned person."
+},
+{
+"id": "ea-90B",
+"s": "ea",
+"ruj": "Seksyen 90B",
+"taj": "Buruh paksa",
+"teks": "90B . Any employer who threatens, deceives or forces an employee to do any activity, service or work and prevents that employee from proceeding beyond the place or area where such activity, service or work is done, commits an offence and shall, on conviction, be liable to a fine not exceeding one hundred thousand ringgit or to imprisonment for a term not exceeding two years or to both."
+},
+{
+"id": "ea-J1",
+"s": "ea",
+"ruj": "Jadual Pertama, butiran 1 dan 1A",
+"taj": "Siapa dilindungi dan had gaji RM4,000",
+"teks": "Employee: 1. Any person who has entered into a contract of service. 1A. Notwithstanding paragraph 1, the person whose wages exceeds four thousand ringgit a month. Provision not applicable: Subsections 60(3), 60A(3), 60C(2A), 60D(3) and 60D(4) and section 60J"
+},
+{
+"id": "a1753-J1",
+"s": "a1753",
+"ruj": "Jadual Pertama (baharu), butiran 1 dan 2",
+"taj": "Siapa dilindungi dan had gaji RM4,000",
+"teks": "Employee: 1. Any person who has entered into a contract of service 2. Notwithstanding paragraph 1, the person whose wages exceeds four thousand ringgit a month Provision not applicable: Definitions of “normal hours of work” and “overtime” in section 2, subsections (6) and (10) of section 103, subsection (6) of section 104, subsection (5) of section 104A, subsections (2), (3), (4) and (5) of section 104C, section 104F and Part IVA"
+},
+{
+"id": "a1754-J1",
+"s": "a1754",
+"ruj": "Jadual Pertama (baharu), butiran 1 dan 2",
+"taj": "Siapa dilindungi dan had gaji RM4,000",
+"teks": "Employee: 1. Any person who has entered into a contract of service 2. Notwithstanding paragraph 1, the person whose wages exceeds four thousand ringgit a month Provision not applicable: Definitions of “normal hours of work” and “overtime” in section 2, and subsections (6), (7), (8), (9) and (10) of section 104, and subsection (6) of section 105, and subsections (2), (3), (4) and (5) of section 105C, and section 105F, and paragraph (r) of subsection (2) of section 130O"
+},
+{
+"id": "sabah-11",
+"s": "sabah",
+"ruj": "Seksyen 11",
+"taj": "Notis penamatan kontrak",
+"teks": "11. (1) Either party to a contract of service may at any time give to the other party notice of his intention to terminate such contract of service. (2) The length of such notice shall be the same for both employer and employee and shall be determined by a provision made in writing for such notice in the terms of the contract of service, or, in the absence of such provision in writing, shall not be less than— (a) four weeks’ notice if the employee has been so employed for less than two years on the date on which the notice is given; (b) six weeks’ notice if he has been so employed for two years or more but less than five years on such date; (c) eight weeks’ notice if he has been so employed for five years or more on such date: Provided that this section shall not be taken to prevent either party from waiving his right to a notice under this subsection. (3) Notwithstanding anything contained in subsection (2), where the termination of service of the employee is attributable wholly or mainly to the fact that— (a) the employer has ceased, or intends to cease, to carry on the business for the purposes of which the employee was employed; (b) the employer has ceased, or intends to cease, to carry on the business in the place at which the employee was contracted to work; (c) requirements of that business for the employee to carry out work of a particular kind have ceased or diminished or are expected to cease or diminish; (d) the requirements of that business for the employee to carry out work of a particular kind in the place at which he was contracted to work have ceased or diminished or are expected to cease or diminish; (e) the employee has refused to accept his transfer to any other place of employment, unless his contract of service requires him to accept such transfer; or (f) a change has occurred in the ownership of the business for the purpose of which an employee is employed or of a part of such business, regardless of whether the change occurs by virtue of a sale or other disposition or by operation of law, the employee shall be entitled to, and the employer shall give to the employee, notice of termination of service, and the length of such notice shall be not less than that provided under paragraph 2(a), (b) or (c), as the case may be, regardless of anything to the contrary contained in the contract of service. (4) Such notice shall be written and may be given at any time, and the day on which the notice is given shall be included in the period of the notice."
+},
+{
+"id": "sabah-12",
+"s": "sabah",
+"ruj": "Seksyen 12",
+"taj": "Penamatan tanpa notis",
+"teks": "12. (1) Either party to a contract of service may terminate such contract of service without notice or, if notice has already been given in accordance with section 11, without waiting for the expiry of that notice, by paying to the other party an indemnity of a sum equal to the amount of wages which would have accrued to the employee during the term of such notice or during the unexpired term of such notice. (2) Either party to a contract of service may terminate such contract of service without notice in the event of any wilful breach by the other party of a condition of the contract of service."
+},
+{
+"id": "sabah-13",
+"s": "sabah",
+"ruj": "Seksyen 13",
+"taj": "Penamatan atas sebab khas (salah laku)",
+"teks": "13. (1) An employer may, on the grounds of misconduct inconsistent with the fulfilment of the express or implied conditions of his service, after due inquiry— (a) dismiss without notice the employee; (b) downgrade the employee; or (c) impose any other lesser punishment as he deems just and fit, and where a punishment of suspension without wages is imposed, it shall not exceed a period of two weeks. (2) For the purposes of an inquiry under subsection (1), the employer may suspend the employee from work for a period not exceeding two weeks but shall pay him not less than half his wages for such period: Provided that if the inquiry does not disclose any misconduct on the part of the employee, the employer shall forthwith restore to the employee the full amount of wages so withheld. (3) An employee may terminate his contract of service with his employer without notice where he or his dependants are immediately threatened by danger to the person by violence or disease such as such employee did not by his contract of service undertake to run."
+},
+{
+"id": "sabah-7A",
+"s": "sabah",
+"ruj": "Seksyen 7A",
+"taj": "Kuasa Pengarah menyiasat aduan",
+"teks": "7A. (1) The Director may inquire into and decide any dispute between an employee and his employer in respect of wages or any other payment in cash due to such employee under— (a) any term of the contract of service between such employee and his employer; (b) any of the provisions of this Ordinance or any subsidiary legislation made thereunder; or (c) the provisions of the Wages Councils Act 1947 [Act 195] or any order made thereunder, and, in pursuance of such decision, may make an order in the prescribed form for the payment by the employer of such sum of money as he deems just without limitation of the amount of such sum of money. (2) The powers of the Director under subsection (1) shall include the power to hear and decide, in accordance with the procedure laid down in this Chapter, any claim by— (a) an employee against any person liable under section 116C; (b) a subcontractor for labour against a contractor or subcontractor for any sum of money which the subcontractor for labour claims to be due to him in respect of any labour provided by him under his contract with the contractor or subcontractor; or (c) an employer against his employee in respect of indemnity due to such employer under subsection 12(1); (3) In addition to the powers conferred by subsections (1) and (2), the Director may inquire into and confirm or set aside any decision made by an employer to dismiss without notice, or downgrade or impose any other lesser punishment made by an employer under subsection 13(1) and the Director may make such consequential orders as may be necessary to give effect to his decision: Provided that if the decision of the employer under paragraph 13(1)(a) is set aside, the consequential order made by the Director against such employer shall be confined to payment of indemnity in lieu of notice and other payments that the employee is entitled to as if no misconduct was committed by the employee: Provided further that the Director shall not set aside any decision made by an employer when any other lesser punishment is imposed by an employer under paragraph 13(1)(c) if such decision has not resulted in any loss in wages or other payments payable to the employee under his contract of service: And provided further that the Director, shall not exercise the power conferred by this subsection unless the employee has made a complaint to him under the provisions of this Chapter within sixty days from the date on which the decision under section 13 is communicated to him either orally or in writing by his employer. (4) An order made by the Director for the payment of money under this section shall carry interest at the rate of eight per centum per annum, or at such other rate not exceeding eight per centum per annum as the Director may direct, the interest to be calculated commencing on the thirty-first day from the date of the making of the order until the day the order is satisfied: Provided that the Director, on an application by an employer made within thirty days from the date of the making of the order, if he is satisfied that special circumstances exist, may determine any other date from which the interest is to be calculated."
+},
+{
+"id": "sabah-104B",
+"s": "sabah",
+"ruj": "Seksyen 104B",
+"taj": "Hari rehat",
+"teks": "104B. (1) Every employee shall be allowed in each week a rest day of one whole day as may be determined from time to time by the employer, and where an employee is allowed more than one rest day in a week, the last of such rest days shall be the rest day for the purposes of this Chapter: Provided that this subsection shall not apply during the period in which the employee is on maternity leave as provided under section 83, or on sick leave as provided under section 104E, or during the period of temporary disablement under the Workmen’s Compensation Act 1952, or under the Employees’ Social Security Act 1969. (2) Notwithstanding subsection (1) and the interpretation of the expression “day” in section 2, in the case of an employee engaged in shift work any continuous period of not less than thirty hours shall constitute a rest day. (3) Notwithstanding subsection (1), the Director, on a written application by an employer and subject to any conditions he may deem fit to impose, may permit the employer to grant the rest day for each week on any day of the month in which the rest days fall and the day so granted shall be deemed to be the employee’s rest day for the purposes of this section. (4) The employer shall prepare a roster before the commencement of the month in which the rest days fall informing the employee of the days appointed to be his rest days therein, and where the same day in each week has been appointed as the rest day for all employees in the place of employment, the employer may, in lieu of preparing a roster, display a notice at a conspicuous place in the place of employment informing the employees of the fixed rest day so appointed. (5) Every such roster and every particular recorded therein shall be preserved and shall be made available for inspection for a period not exceeding six years from the last day of the month in respect of which the roster was prepared or cause to be prepared."
+},
+{
+"id": "sabah-104D",
+"s": "sabah",
+"ruj": "Seksyen 104D",
+"taj": "Cuti tahunan",
+"teks": "104D. (1) An employee shall be entitled to paid annual leave of— (a) eight days for every twelve months of continuous service with the same employer if he has been employed by that employer for a period of less than two years; (b) twelve days for every twelve months of continuous service with the same employer if he has been employed by that employer for a period of two years or more but less than five years; and (c) sixteen days for every twelve months of continuous service with the same employer if he has been employed by that employer for a period of five years or more, and if he has not completed twelve months of continuous service with the same employer during the year in which his contract of service terminates, his entitlement to paid annual leave shall be in direct proportion to the number of completed months of service: Provided that any fraction of a day of annual leave so calculated which is less than one-half of a day shall be disregarded, and where the fraction of a day is one-half or more it shall be deemed to be one day: And provided further that where an employee absents himself from work without the permission of his employer and without reasonable excuse for more than ten per centum of the working days during the twelve months of continuous service in respect of which his entitlement to such leave accrues he shall not be entitled to such leave. (2) The paid annual leave to which an employee is entitled under subsection (1) shall be in addition to rest days and paid holidays. (3) Where an employee who is on paid annual leave becomes entitled to sick leave or maternity leave while on such annual leave, the employee shall be granted the sick leave or maternity leave, as the case may be, and the annual leave shall be deemed to have not been taken in respect of the days for which sick leave or maternity leave is so granted. (4) The employer shall grant and the employee shall take such leave not later than twelve months after the end of every twelve months continuous service and any employee who fails to take such leave at the end of such period shall thereupon cease to be entitled thereto: Provided that an employee shall be entitled to payment in lieu of such annual leave if, at the request of his employer, he agrees in writing not to avail himself of any or all of his annual leave entitlement. (5) Notwithstanding subsection (4), upon the termination of an employee’s contract of service, the employee shall be entitled to take before such termination takes place the paid annual leave due to be taken in the year in which the termination takes place in respect of the twelve months of service preceding the year in which the termination takes place, and, in addition, the leave accrued in respect of the completed months of service during the year in which the termination takes place. (6) The employer shall pay the employee his ordinary rate of pay for every day of paid annual leave, and an employee on a monthly rate of pay shall be deemed to have received the annual leave pay if he receives his monthly wages, without abatement in respect of such annual leave, for the month in which he takes such annual leave. (7) If the contract of service has been terminated by either party before an employee has taken the paid annual leave to which he is entitled under this section, the employer shall pay the employee his ordinary rate of pay in respect of every day of such leave: Provided that this subsection shall not apply where an employee is dismissed under paragraph 13(1)(a). (8) Where an employee is granted leave of absence without pay by his employer during any period of twelve months and the period of absence exceeds in the aggregate thirty days, that period of leave of absence shall be disregarded for the purpose of computing his length of service with the employer under this section. (9) The Minister may, by notification in the Gazette, fix the periods when and prescribe the manner in which annual leave shall be granted to employees in different types of employment or in different classes of industries."
+},
+{
+"id": "sabah-113",
+"s": "sabah",
+"ruj": "Seksyen 113",
+"taj": "Potongan gaji yang sah",
+"teks": "113. (1) No deductions shall be made by an employer from the wages of an employee otherwise than in accordance with the provisions of this Ordinance. (2) It shall be lawful for an employer to make the following deductions: (a) deductions to the extent of any overpayment of wages made during the immediately preceding three months from the month in which deductions are to be made, by the employer to the employee by the employer’s mistake; (b) deductions for the indemnity due to the employer by the employee under subsection 12(1); (c) deductions for the recovery of advances of wages made under section 102 provided no interest is charged on the advances; and (d) deductions authorized by any other written law. (3) The following deductions shall only be made at the request in writing of the employee: (a) deductions in respect of the payments to a registered trade union or co-operative thrift and loan society of any sum of money due to the trade union or society by the employee on account of entrance fees, subscriptions, instalments and interest on loans or other dues; and (b) deductions in respect of the payments for any shares of the employer’s business offered for sale by the employer and purchased by the employee. (4) The following deductions shall not be made except at the request in writing of the employee and with the prior permission in writing of the Director: (a) deductions in respect of payments into any superannuation scheme, provident fund, employer’s welfare scheme or insurance scheme established for the benefit of the employee; (b) deductions in respect of repayments of advances of wages made to an employee under section 102 where interest is levied on the advances and deductions in respect of the payments of the interest so levied; (c) deductions in respect of payments to a third party on behalf of the employee; (d) deductions in respect of payments for the purchase by the employee of any goods of the employer’s business offered for sale by the employer; and (e) deductions in respect of the rental for accommodation and the cost of services, food and meals provided by the employer to the employee at the employee’s request or under the terms of the employee’s contract of service. (5) The Director shall not permit any deduction for payment under paragraph 4(e) unless he is satisfied that the provision of the accommodation, services, food or meals is for the benefit of the employee. (6) Where an employee obtains foodstuffs, provisions or other goods on credit from a shop the business of which is carried on by a co-operative society registered under the Co-operative Societies Act 1993 [Act 502], it shall be lawful for his employer, at the request in writing of the employee and with the agreement of the manager of the co-operative shop to make deductions from the wages of the employee of an amount not exceeding the amount of the credit and to pay the amount so deducted to the manager in satisfaction of the employee’s debt. (7) Notwithstanding subsections (2), (3), (4) and (6) the Director, on an application by an employer or a specified class or classes of employers, may permit any deduction for a specified purpose from the wages of an employee or a specified class or classes of employees subject to such conditions as he may deem fit to impose. (8) The total of any amounts deducted under this section from the wages of an employee in respect of any one month shall not exceed fifty per centum of the wages earned by that employee in that month. (9) The limitation in subsection (8) shall not apply to— (a) deductions from the indemnity payable by an employer to an employee under subsection 12(1); (b) deductions from the final payment of the wages of an employee for any amount due to the employer and remaining unpaid by the employee on the termination of the employee’s contract of service; and (c) deductions for the repayment of a housing loan which, subject to the prior permission in writing of the Director, may exceed the fifty per centum limit by an additional amount of not more than twenty-five per centum of the wages earned."
+},
+{
+"id": "swk-12",
+"s": "swk",
+"ruj": "Seksyen 12",
+"taj": "Notis penamatan kontrak",
+"teks": "12. (1) Either party to a contract of service may at any time give to the other party notice of his intention to terminate such contract of service. (2) The length of such notice shall be the same for both employer and employee and shall be determined by a provision made in writing for such notice in the terms of the contract of service, or, in the absence of such provision in writing, shall not be less than— (a) four weeks’ notice if the employee has been so employed for less than two years on the date on which the notice is given; (b) six weeks’ notice if he has been so employed for two years or more but less than five years on such date; (c) eight weeks’ notice if he has been so employed for five years or more on such date: Provided that this section shall not be taken to prevent either party from waiving his right to a notice under this subsection. (3) Notwithstanding anything contained in subsection (2), where the termination of service of the employee is attributable wholly or mainly to the fact that— (a) the employer has ceased, or intends to cease, to carry on the business for the purposes of which the employee was employed; (b) the employer has ceased, or intends to cease, to carry on the business in the place at which the employee was contracted to work; (c) requirements of that business for the employee to carry out work of a particular kind have ceased or diminished or are expected to cease or diminish; (d) the requirements of that business for the employee to carry out work of a particular kind in the place at which he was contracted to work have ceased or diminished or are expected to cease or diminish; (e) the employee has refused to accept his transfer to any other place of employment, unless his contract of service requires him to accept such transfer; or (f) a change has occurred in the ownership of the business for the purpose of which an employee is employed or of a part of such business, regardless of whether the change occurs by virtue of a sale or other disposition or by operation of law, the employee shall be entitled to, and the employer shall give to the employee, notice of termination of service, and the length of such notice shall be not less than that provided under paragraph (a), (b) or (c) of subsection (2), as the case may be, regardless of anything to the contrary contained in the contract of service. (4) Such notice shall be written and may be given at any time, and the day on which the notice is given shall be included in the period of the notice."
+},
+{
+"id": "swk-13",
+"s": "swk",
+"ruj": "Seksyen 13",
+"taj": "Penamatan tanpa notis",
+"teks": "13. (1) Either party to a contract of service may terminate such contract of service without notice or, if notice has already been given in accordance with section 12, without waiting for the expiry of that notice, by paying to the other party an indemnity of a sum equal to the amount of wages which would have accrued to the employee during the term of such notice or during the unexpired term of such notice. (2) Either party to a contract of service may terminate such contract of service without notice in the event of any wilful breach by the other party of a condition of the contract of service."
+},
+{
+"id": "swk-14",
+"s": "swk",
+"ruj": "Seksyen 14",
+"taj": "Penamatan atas sebab khas (salah laku)",
+"teks": "14. (1) An employer may, on the grounds of misconduct inconsistent with the fulfilment of the express or implied conditions of his service, after due inquiry— (a) dismiss without notice the employee; (b) downgrade the employee; or (c) impose any other lesser punishment as he deems just and fit, and where a punishment of suspension without wages is imposed, it shall not exceed a period of two weeks. (2) For the purposes of an inquiry under subsection (1), the employer may suspend the employee from work for a period not exceeding two weeks but shall pay him not less than half his wages for such period: Provided that if the inquiry does not disclose any misconduct on the part of the employee, the employer shall forthwith restore to the employee the full amount of wages so withheld. (3) An employee may terminate his contract of service with his employer without notice where he or his dependants are immediately threatened by danger to the person by violence or disease such as such employee did not by his contract of service undertake to run."
+},
+{
+"id": "swk-8A",
+"s": "swk",
+"ruj": "Seksyen 8A",
+"taj": "Kuasa Pengarah menyiasat aduan",
+"teks": "8A. (1) The Director may inquire into and decide any dispute between an employee and his employer in respect of wages or any other payment in cash due to such employee under— (a) any term of the contract of service between such employee and his employer; (b) any of the provisions of this Ordinance or any subsidiary legislation made thereunder; or (c) the provisions of the Wages Councils Act 1947 [Act 195] or any order made thereunder, and, in pursuance of such decision, may make an order in the prescribed form for the payment by the employer of such sum of money as he deems just without limitation of the amount of such sum of money. (2) The powers of the Director under subsection (1) shall include the power to hear and decide, in accordance with the procedure laid down in this Chapter, any claim by— (a) an employee against any person liable under section 117C; (b) a subcontractor for labour against a contractor or subcontractor for any sum of money which the subcontractor for labour claims to be due to him in respect of any labour provided by him under his contract with the contractor or subcontractor; or (c) an employer against his employee in respect of indemnity due to such employer under subsection (1) of section 13; (3) In addition to the powers conferred by subsections (1) and (2), the Director may inquire into and confirm or set aside any decision made by an employer to dismiss without notice, or downgrade or impose any other lesser punishment made by an employer under subsection (1) of section 14 and the Director may make such consequential orders as may be necessary to give effect to his decision: Provided that if the decision of the employer under paragraph (a) of subsection (1) of section 14 is set aside, the consequential order made by the Director against such employer shall be confined to payment of indemnity in lieu of notice and other payments that the employee is entitled to as if no misconduct was committed by the employee: Provided further that the Director shall not set aside any decision made by an employer when any other lesser punishment is imposed by an employer under paragraph (c) of subsection (1) of section 14 if such decision has not resulted in any loss in wages or other payments payable to the employee under his contract of service: And provided further that the Director, shall not exercise the power conferred by this subsection unless the employee has made a complaint to him under the provisions of this Chapter within sixty days from the date on which the decision under section 14 is communicated to him either orally or in writing by his employer. (4) An order made by the Director for the payment of money under this section shall carry interest at the rate of eight per centum per annum, or at such other rate not exceeding eight per centum per annum as the Director may direct, the interest to be calculated commencing on the thirty-first day from the date of the making of the order until the day the order is satisfied: Provided that the Director, on an application by an employer made within thirty days from the date of the making of the order, if he is satisfied that special circumstances exist, may determine any other date from which the interest is to be calculated."
+},
+{
+"id": "swk-105B",
+"s": "swk",
+"ruj": "Seksyen 105B",
+"taj": "Hari rehat",
+"teks": "105B. (1) Every employee shall be allowed in each week a rest day of one whole day as may be determined from time to time by the employer, and where an employee is allowed more than one rest day in a week, the last of such rest days shall be the rest day for the purposes of this Chapter: Provided that this subsection shall not apply during the period in which the employee is on maternity leave as provided under section 84, or on sick leave as provided under section 105E, or during the period of temporary disablement under the Workmen’s Compensation Act 1952, or under the Employees’ Social Security Act 1969. (2) Notwithstanding subsection (1) and the interpretation of the expression “day” in section 2, in the case of an employee engaged in shift work any continuous period of not less than thirty hours shall constitute a rest day. (3) Notwithstanding subsection (1), the Director, on a written application by an employer and subject to any conditions he may deem fit to impose, may permit the employer to grant the rest day for each week on any day of the month in which the rest days fall and the day so granted shall be deemed to be the employee’s rest day for the purposes of this section. (4) The employer shall prepare a roster before the commencement of the month in which the rest days fall informing the employee of the days appointed to be his rest days therein, and where the same day in each week has been appointed as the rest day for all employees in the place of employment, the employer may, in lieu of preparing a roster, display a notice at a conspicuous place in the place of employment informing the employees of the fixed rest day so appointed. (5) Every such roster and every particular recorded therein shall be preserved and shall be made available for inspection for a period not exceeding six years from the last day of the month in respect of which the roster was prepared or cause to be prepared."
+},
+{
+"id": "swk-105D",
+"s": "swk",
+"ruj": "Seksyen 105D",
+"taj": "Cuti tahunan",
+"teks": "105D. (1) An employee shall be entitled to paid annual leave of— (a) eight days for every twelve months of continuous service with the same employer if he has been employed by that employer for a period of less than two years; (b) twelve days for every twelve months of continuous service with the same employer if he has been employed by that employer for a period of two years or more but less than five years; and (c) sixteen days for every twelve months of continuous service with the same employer if he has been employed by that employer for a period of five years or more, and if he has not completed twelve months of continuous service with the same employer during the year in which his contract of service terminates, his entitlement to paid annual leave shall be in direct proportion to the number of completed months of service: Provided that any fraction of a day of annual leave so calculated which is less than one-half of a day shall be disregarded, and where the fraction of a day is one-half or more it shall be deemed to be one day: And provided further that where an employee absents himself from work without the permission of his employer and without reasonable excuse for more than ten per centum of the working days during the twelve months of continuous service in respect of which his entitlement to such leave accrues he shall not be entitled to such leave. (2) The paid annual leave to which an employee is entitled under subsection (1) shall be in addition to rest days and paid holidays. (3) Where an employee who is on paid annual leave becomes entitled to sick leave or maternity leave while on such annual leave, the employee shall be granted the sick leave or maternity leave, as the case may be, and the annual leave shall be deemed to have not been taken in respect of the days for which sick leave or maternity leave is so granted. (4) The employer shall grant and the employee shall take such leave not later than twelve months after the end of every twelve months continuous service and any employee who fails to take such leave at the end of such period shall thereupon cease to be entitled thereto: Provided that an employee shall be entitled to payment in lieu of such annual leave if, at the request of his employer, he agrees in writing not to avail himself of any or all of his annual leave entitlement. (5) Notwithstanding subsection (4), upon the termination of an employee’s contract of service, the employee shall be entitled to take before such termination takes place the paid annual leave due to be taken in the year in which the termination takes place in respect of the twelve months of service preceding the year in which the termination takes place, and, in addition, the leave accrued in respect of the completed months of service during the year in which the termination takes place. (6) The employer shall pay the employee his ordinary rate of pay for every day of paid annual leave, and an employee on a monthly rate of pay shall be deemed to have received the annual leave pay if he receives his monthly wages, without abatement in respect of such annual leave, for the month in which he takes such annual leave. (7) If the contract of service has been terminated by either party before an employee has taken the paid annual leave to which he is entitled under this section, the employer shall pay the employee his ordinary rate of pay in respect of every day of such leave: Provided that this subsection shall not apply where an employee is dismissed under paragraph (a) of subsection (1) of section 14. (8) Where an employee is granted leave of absence without pay by his employer during any period of twelve months and the period of absence exceeds in the aggregate thirty days, that period of leave of absence shall be disregarded for the purpose of computing his length of service with the employer under this section. (9) The Minister may, by notification in the Gazette, fix the periods when and prescribe the manner in which annual leave shall be granted to employees in different types of employment or in different classes of industries."
+},
+{
+"id": "swk-114",
+"s": "swk",
+"ruj": "Seksyen 114",
+"taj": "Potongan gaji yang sah",
+"teks": "114. (1) No deductions shall be made by an employer from the wages of an employee otherwise than in accordance with the provisions of this Ordinance. (2) It shall be lawful for an employer to make the following deductions: (a) deductions to the extent of any overpayment of wages made during the immediately preceding three months from the month in which deductions are to be made, by the employer to the employee by the employer’s mistake; (b) deductions for the indemnity due to the employer by the employee under subsection (1) of section 13; (c) deductions for the recovery of advances of wages made under section 103 provided no interest is charged on the advances; and (d) deductions authorized by any other written law. (3) The following deductions shall only be made at the request in writing of the employee: (a) deductions in respect of the payments to a registered trade union or co-operative thrift and loan society of any sum of money due to the trade union or society by the employee on account of entrance fees, subscriptions, instalments and interest on loans or other dues; and (b) deductions in respect of the payments for any shares of the employer’s business offered for sale by the employer and purchased by the employee. (4) The following deductions shall not be made except at the request in writing of the employee and with the prior permission in writing of the Director: (a) deductions in respect of payments into any superannuation scheme, provident fund, employer’s welfare scheme or insurance scheme established for the benefit of the employee; (b) deductions in respect of repayments of advances of wages made to an employee under section 103 where interest is levied on the advances and deductions in respect of the payments of the interest so levied; (c) deductions in respect of payments to a third party on behalf of the employee; (d) deductions in respect of payments for the purchase by the employee of any goods of the employer’s business offered for sale by the employer; and (e) deductions in respect of the rental for accommodation and the cost of services, food and meals provided by the employer to the employee at the employee’s request or under the terms of the employee’s contract of service. (5) The Director shall not permit any deduction for payment under paragraph (e) of subsection (4) unless he is satisfied that the provision of the accommodation, services, food or meals is for the benefit of the employee. (6) Where an employee obtains foodstuffs, provisions or other goods on credit from a shop the business of which is carried on by a co-operative society registered under the Co-operative Societies Act 1993 [Act 502], it shall be lawful for his employer, at the request in writing of the employee and with the agreement of the manager of the co-operative shop to make deductions from the wages of the employee of an amount not exceeding the amount of the credit and to pay the amount so deducted to the manager in satisfaction of the employee’s debt. (7) Notwithstanding subsections (2), (3), (4) and (6) the Director, on an application by an employer or a specified class or classes of employers, may permit any deduction for a specified purpose from the wages of an employee or a specified class or classes of employees subject to such conditions as he may deem fit to impose. (8) The total of any amounts deducted under this section from the wages of an employee in respect of any one month shall not exceed fifty per centum of the wages earned by that employee in that month. (9) The limitation in subsection (8) shall not apply to— (a) deductions from the indemnity payable by an employer to an employee under subsection (1) of section 13; (b) deductions from the final payment of the wages of an employee for any amount due to the employer and remaining unpaid by the employee on the termination of the employee’s contract of service; and (c) deductions for the repayment of a housing loan which, subject to the prior permission in writing of the Director, may exceed the fifty per centum limit by an additional amount of not more than twenty-five per centum of the wages earned."
+},
+{
+"id": "sabah-13A",
+"s": "sabah",
+"ruj": "Seksyen 13A",
+"taj": "Bila kontrak disifatkan dilanggar",
+"teks": "13A. (1) An employer shall be deemed to have broken his contract of service with the employee if he fails to pay wages in accordance with this Ordinance. (2) An employee shall be deemed to have broken his contract of service with the employer if he has been continuously absent from work for more than two consecutive working days without prior leave from his employer, unless he has reasonable excuse for such absence and has informed or attempted to inform his employer of such excuse prior to or at the earliest opportunity during such absence."
+},
+{
+"id": "swk-14A",
+"s": "swk",
+"ruj": "Seksyen 14A",
+"taj": "Bila kontrak disifatkan dilanggar",
+"teks": "14A. (1) An employer shall be deemed to have broken his contract of service with the employee if he fails to pay wages in accordance with this Ordinance. (2) An employee shall be deemed to have broken his contract of service with the employer if he has been continuously absent from work for more than two consecutive working days without prior leave from his employer, unless he has reasonable excuse for such absence and has informed or attempted to inform his employer of such excuse prior to or at the earliest opportunity during such absence. 15 ̶ 17. (Deleted by Act A1237)."
+},
+{
+"id": "sabah-9C",
+"s": "sabah",
+"ruj": "Seksyen 9C",
+"taj": "Hak menyertai kesatuan sekerja",
+"teks": "9C. Nothing in any contract of service shall in any manner restrict the right of any employee who is a party to such contract— (a) to join a registered trade union; (b) to participate in the activities of a registered trade union, whether as an officer of such union or otherwise; or (c) to associate with any other persons for the purpose of organizing a trade union in accordance with the Trade Unions Act 1959 [Act 262]."
+},
+{
+"id": "swk-10C",
+"s": "swk",
+"ruj": "Seksyen 10C",
+"taj": "Hak menyertai kesatuan sekerja",
+"teks": "10C. Nothing in any contract of service shall in any manner restrict the right of any employee who is a party to such contract— (a) to join a registered trade union; (b) to participate in the activities of a registered trade union, whether as an officer of such union or otherwise; or (c) to associate with any other persons for the purpose of organizing a trade union in accordance with the Trade Unions Act 1959 [Act 262]."
+},
+{
+"id": "sabah-83x",
+"s": "sabah",
+"ruj": "Seksyen 83(5)-(6)",
+"taj": "Kelayakan elaun bersalin",
+"teks": "(5) Notwithstanding subsection (1), a female employee shall not be entitled to any maternity allowance if at the time of her confinement she has five or more surviving children. (6) A female employee shall be entitled to receive maternity allowance for the eligible period from her employer if— (a) she has been employed by the employer at any time in the four months immediately before her confinement; and (b) she has been employed by the employer for a period of, or periods amounting in the aggregate to, not less than ninety days during the nine months immediately before her confinement"
+},
+{
+"id": "swk-84x",
+"s": "swk",
+"ruj": "Seksyen 84(5)-(6)",
+"taj": "Kelayakan elaun bersalin",
+"teks": "(5) Notwithstanding subsection (1), a female employee shall not be entitled to any maternity allowance if at the time of her confinement she has five or more surviving children. (6) A female employee shall be entitled to receive maternity allowance for the eligible period from her employer if— (a) she has been employed by the employer at any time in the four months immediately before her confinement; and (b) she has been employed by the employer for a period of, or periods amounting in the aggregate to, not less than ninety days during the nine months immediately before her confinement"
+},
+{
+"id": "sabah-103x",
+"s": "sabah",
+"ruj": "Seksyen 103(6)-(7)",
+"taj": "Kerja pada hari kelepasan",
+"teks": "(6) Notwithstanding subsections (1), (2) and (3), any employee may be required by his employer to work on any paid holiday to which he is entitled under those subsections, and in such event he shall, in addition to the holiday pay he is entitled to for that day— (a) in the case of an employee employed on a monthly, weekly, daily, hourly, or other similar rate of pay, be paid two days’ wages at the ordinary rate of pay; or (b) in the case of an employee employed on piece rates, be paid twice the ordinary rate per piece, regardless that the period of work done on that day is less than the normal hours of work. (7) For any overtime work carried out by an employee referred to in paragraph (6)(a) in excess of the normal hours of work on a paid public holiday, the employee shall be paid at a rate which is not less than three times his hourly rate of pay."
+},
+{
+"id": "swk-104x",
+"s": "swk",
+"ruj": "Seksyen 104(6)-(7)",
+"taj": "Kerja pada hari kelepasan",
+"teks": "(6) Notwithstanding subsections (1), (2) and (3), any employee may be required by his employer to work on any paid holiday to which he is entitled under those subsections, and in such event he shall, in addition to the holiday pay he is entitled to for that day— (a) in the case of an employee employed on a monthly, weekly, daily, hourly, or other similar rate of pay, be paid two days’ wages at the ordinary rate of pay; or (b) in the case of an employee employed on piece rate, be paid twice the ordinary rate per piece, regardless that the period of work done on that day is less than the normal hours of work. (7) For any overtime work carried out by an employee referred to in paragraph (a) of subsection (6) in excess of the normal hours of work on a paid public holiday, the employee shall be paid at a rate which is not less than three times his hourly rate of pay."
+},
+{
+"id": "sabah-104a",
+"s": "sabah",
+"ruj": "Seksyen 104(1)(a)-(c)",
+"taj": "Had waktu bekerja sehari",
+"teks": "(1) Except as provided in this section, an employee shall not be required under his contract of service to work— (a) more than five consecutive hours without a period of leisure of not less than thirty minutes duration; (b) more than eight hours in one day; (c) in excess of a spread over period of ten hours in one day;"
+},
+{
+"id": "sabah-104b",
+"s": "sabah",
+"ruj": "Seksyen 104(6)",
+"taj": "Bayaran kerja lebih masa",
+"teks": "(6) For any overtime work carried out in excess of the normal hours of work, the employee shall be paid at a rate which is not less than one and a half times his hourly rate of pay irrespective of the basis on which his rate of pay is fixed."
+},
+{
+"id": "sabah-104c",
+"s": "sabah",
+"ruj": "Seksyen 104(11)",
+"taj": "Had 12 jam sehari",
+"teks": "(11) Except in the circumstances described in paragraphs (5)(a), (b), (c), (d) and (e), no employer shall require any employee under any circumstances to work for more than twelve hours in any one day."
+},
+{
+"id": "swk-105a",
+"s": "swk",
+"ruj": "Seksyen 105(1)(a)-(c)",
+"taj": "Had waktu bekerja sehari",
+"teks": "(1) Except as provided in this section, an employee shall not be required under his contract of service to work— (a) more than five consecutive hours without a period of leisure of not less than thirty minutes duration; (b) more than eight hours in one day; (c) in excess of a spread over period of ten hours in one day;"
+},
+{
+"id": "swk-105b",
+"s": "swk",
+"ruj": "Seksyen 105(6)",
+"taj": "Bayaran kerja lebih masa",
+"teks": "(6) For any overtime work carried out in excess of the normal hours of work, the employee shall be paid at a rate which is not less than one and a half times his hourly rate of pay irrespective of the basis on which his rate of pay is fixed."
+},
+{
+"id": "swk-105c",
+"s": "swk",
+"ruj": "Seksyen 105(11)",
+"taj": "Had 12 jam sehari",
+"teks": "(11) Except in the circumstances described in paragraphs (a), (b), (c), (d) and (e) of subsection (5), no employer shall require any employee under any circumstances to work for more than twelve hours in any one day."
+},
+{
+"id": "sabah-104Ca",
+"s": "sabah",
+"ruj": "Seksyen 104C(1)",
+"taj": "Hari rehat tidak boleh dipaksa",
+"teks": "(1) Except as provided in subsection 104(5), no employee shall be compelled to work on a rest day unless he is engaged in work which by reason of its nature requires to be carried on continuously or continually by two or more shifts"
+},
+{
+"id": "sabah-104Cb",
+"s": "sabah",
+"ruj": "Seksyen 104C(2)-(4)",
+"taj": "Bayaran kerja pada hari rehat",
+"teks": "(2) An employee employed on a daily, hourly or other similar rate of pay who works on a rest day shall be paid for any period of work— (a) which does not exceed half his normal hours of work, one day’s wages at the ordinary rate of pay; or (b) which is more than half but does not exceed his normal hours of work, two days’ wages at the ordinary rate of pay. (3) An employee employed on a monthly rate of pay who works on a rest day shall be paid for any period of work— (a) which does not exceed half his normal hours of work, wages equivalent to half the ordinary rate of pay for work done on that day; or (b) which is more than half but which does not exceed his normal hours of work, one day’s wages at the ordinary rate of pay for work done on that day. (4) For any work carried out in excess of the normal hours of work on a rest day by an employee mentioned in subsection (2) or (3), he shall be paid at a rate which is not less than two times his hourly rate of pay."
+},
+{
+"id": "swk-105Ca",
+"s": "swk",
+"ruj": "Seksyen 105C(1)",
+"taj": "Hari rehat tidak boleh dipaksa",
+"teks": "(1) Except as provided in subsection (5) of section 105, no employee shall be compelled to work on a rest day unless he is engaged in work which by reason of its nature requires to be carried on continuously or continually by two or more shifts"
+},
+{
+"id": "swk-105Cb",
+"s": "swk",
+"ruj": "Seksyen 105C(2)-(4)",
+"taj": "Bayaran kerja pada hari rehat",
+"teks": "(2) An employee employed on a daily, hourly or other similar rate of pay who works on a rest day shall be paid for any period of work— (a) which does not exceed half his normal hours of work, one day’s wages at the ordinary rate of pay; or (b) which is more than half but does not exceed his normal hours of work, two days’ wages at the ordinary rate of pay. (3) An employee employed on a monthly rate of pay who works on a rest day shall be paid for any period of work— (a) which does not exceed half his normal hours of work, wages equivalent to half the ordinary rate of pay for work done on that day; or (b) which is more than half but which does not exceed his normal hours of work, one day’s wages at the ordinary rate of pay for work done on that day. (4) For any work carried out in excess of the normal hours of work on a rest day by an employee mentioned in subsection (2) or (3), he shall be paid at a rate which is not less than two times his hourly rate of pay."
+},
+{
+"id": "sabah-104Ea",
+"s": "sabah",
+"ruj": "Seksyen 104E(1)(aa)",
+"taj": "Cuti sakit",
+"teks": "(1) An employee shall after examination at the expense of the employer— (a) by a registered medical practitioner duly appointed by the employer; or (b) if no such registered medical practitioner is appointed or, if having regard to the nature or circumstances of the illness, the services of the registered medical practitioner so appointed are not obtainable within a reasonable time or distance, by any other registered medical practitioner or by a medical officer, be entitled to paid sick leave— (aa) where no hospitalization is necessary— (i) of fourteen days in the aggregate in each calendar year if the employee has been employed for less than two years; (ii) of eighteen days in the aggregate in each calendar year if the employee has been employed for two years or more but less than five years; (iii) of twenty-two days in the aggregate in each calendar year if the employee has been employed for five years or more;"
+},
+{
+"id": "sabah-104Eb",
+"s": "sabah",
+"ruj": "Seksyen 104E(1)(ab)",
+"taj": "Cuti sakit jika masuk wad",
+"teks": "(ab) of sixty days in the aggregate in each calendar year if hospitalisation is necessary, as may be certified by such registered medical practitioner or medical officer"
+},
+{
+"id": "swk-105Ea",
+"s": "swk",
+"ruj": "Seksyen 105E(1)(aa)",
+"taj": "Cuti sakit",
+"teks": "(1) An employee shall after examination at the expense of the employer— (a) by a registered medical practitioner duly appointed by the employer; or (b) if no such registered medical practitioner is appointed or, if having regard to the nature or circumstances of the illness, the services of the registered medical practitioner so appointed are not obtainable within a reasonable time or distance, by any other registered medical practitioner or by a medical officer, be entitled to paid sick leave— (aa) where no hospitalisation is necessary— (i) of fourteen days in the aggregate in each calendar year if the employee has been employed for less than two years; (ii) of eighteen days in the aggregate in each calendar year if the employee has been employed for two years or more but less than five years; (iii) of twenty-two days in the aggregate in each calendar year if the employee has been employed for five years or more;"
+},
+{
+"id": "swk-105Eb",
+"s": "swk",
+"ruj": "Seksyen 105E(1)(ab)",
+"taj": "Cuti sakit jika masuk wad",
+"teks": "(ab) of sixty days in the aggregate in each calendar year if hospitalisation is necessary, as may be certified by such registered medical practitioner or medical officer"
+},
+{
+"id": "a1753-18A",
+"s": "a1753",
+"ruj": "Seksyen 18A (baharu)",
+"taj": "Diskriminasi dalam pekerjaan",
+"teks": "(1) The Director may inquire into and decide any dispute between an employee and his employer in respect of any matter relating to discrimination in employment, and the Director may, pursuant to such decision, make an order. (2) An employer who fails to comply with any order of the Director issued under subsection (1) commits an offence and shall, on conviction, be liable to a fine not exceeding fifty thousand ringgit, and shall also, in the case of a continuing offence, be liable to a daily fine not exceeding one thousand ringgit for each day the offence continues after conviction."
+},
+{
+"id": "a1753-18B",
+"s": "a1753",
+"ruj": "Seksyen 18B (baharu)",
+"taj": "Buruh paksa",
+"teks": "Any employer who threatens, deceives or forces an employee to do any activity, service or work and prevents that employee from proceeding beyond the place or area where such activity, service or work is done, commits an offence and shall, on conviction, be liable to a fine not exceeding one hundred thousand ringgit or to imprisonment for a term not exceeding two years or to both."
+},
+{
+"id": "a1753-86A",
+"s": "a1753",
+"ruj": "Seksyen 86A (baharu)",
+"taj": "Sekatan menamatkan pekerja mengandung",
+"teks": "(1) Where a female employee is pregnant or is suffering from an illness arising out of her pregnancy, it shall be an offence for her employer to terminate her services or give her notice of termination of service, except on the grounds of— (a) wilful breach of a condition of the contract of service under subsection (2) of section 12; (b) misconduct under subsection (1) of section 13; or (c) closure of the employer’s business. (2) Where the service of a female employee under subsection (1) is terminated, the burden of proving that such termination is not on the ground of her pregnancy or on the ground of illness arising out of her pregnancy shall rest on the employer."
+},
+{
+"id": "a1753-104EA",
+"s": "a1753",
+"ruj": "Seksyen 104EA (baharu)",
+"taj": "Cuti paterniti",
+"teks": "(1) Subject to subsection (3), a married male employee shall be entitled to a paid paternity leave at his ordinary rate of pay for a period of seven consecutive days in respect of each confinement. (2) The paternity leave under subsection (1) shall be restricted to five confinements irrespective of the number of spouses. (3) A married male employee shall be entitled to paternity leave from his employer if— (a) he has been employed by the same employer at least twelve months immediately before the commencement of such paternity leave; and (b) he has notified his employer of the pregnancy of his spouse at least thirty days from the expected confinement or as early as possible after the birth. (4) A married male employee referred to under subsection (1) employed on a monthly rate of pay shall be deemed to have received the paternity leave pay if he continues to receive his monthly wages during his abstention from work during the paternity leave without abatement in respect of the abstention for the month in which he takes such paternity leave."
+},
+{
+"id": "a1753-108",
+"s": "a1753",
+"ruj": "Seksyen 108 (baharu)",
+"taj": "Masa pembayaran gaji",
+"teks": "(1) Subject to subsection (2), every employer shall pay to each of his employees not later than the seventh day after the last day of any wage period the wages, less lawful deductions earned by such employee during such wage period. (2) Wages for work done on a rest day, gazetted public holiday referred to in paragraphs (a) and (b) of subsection (1) of section 103 and overtime referred to in section 104 shall be paid not later than the last day of the next wage period. (3) Notwithstanding subsections (1) and (2), if the Director is satisfied that payment within such time is not reasonably practicable, he may, on the application of the employer, extend the time of payment by such number of days as he thinks fit."
+},
+{
+"id": "a1753-108A",
+"s": "a1753",
+"ruj": "Seksyen 108A (baharu)",
+"taj": "Gaji semasa penamatan",
+"teks": "The wages, less lawful deductions, earned by but not yet paid to an employee whose contract of service terminates in accordance with subsection (1) of section 10A or of section 11 shall be paid to such employee not later than the day on which such contract of service so terminates."
+},
+{
+"id": "a1753-120A",
+"s": "a1753",
+"ruj": "Seksyen 120A (baharu)",
+"taj": "Aturan kerja fleksibel",
+"teks": "(1) Subject to Chapter XIV or anything in the contract of service, an employee may apply to an employer for a flexible working arrangement to vary hours of work, days of work or place of work in relation to his employment. (2) Where there is a collective agreement, any application made by employee under subsection (1) shall be consistent with the terms and conditions in the collective agreement."
+},
+{
+"id": "a1753-120B",
+"s": "a1753",
+"ruj": "Seksyen 120B (baharu)",
+"taj": "Permohonan aturan kerja fleksibel",
+"teks": "(1) The employee shall make an application for flexible working arrangement under section 120A in writing and in the form and manner as may be determined by the Director. (2) Upon application made under subsection (1), an employer shall, within sixty days from the date such application is received, approve or refuse the application. (3) The employer shall inform the employee in writing of the employer’s approval or refusal of the application under subsection (1) and in the case of a refusal, the employer shall state the ground of such refusal."
+},
+{
+"id": "a1753-7R",
+"s": "a1753",
+"ruj": "Seksyen 7R (baharu)",
+"taj": "Siasatan aduan gangguan seksual",
+"teks": "(1) Upon receipt of a complaint of sexual harassment, an employer or any class of employers shall inquire into the complaint in a manner prescribed by the Minister. (2) Subject to subsection (3), where an employer refuses to inquire into the complaint of sexual harassment as required under subsection (1), he shall, as soon as practicable but in any case not later than thirty days after the date of the receipt of the complaint, inform the complainant of the refusal and the reasons for the refusal in writing. (3) Notwithstanding subsection (2), an employer may refuse to inquire into any complaint of sexual harassment as required under subsection (1) if— (a) the complaint of sexual harassment has previously been inquired into and no sexual harassment has been proven; or (b) the employer is of the opinion that the complaint of sexual harassment is frivolous, vexatious or is not made in good faith. (4) Any complainant who is dissatisfied with the refusal of the employer to inquire into his complaint of sexual harassment, may refer the matter to the Director."
+},
+{
+"id": "a1754-19A",
+"s": "a1754",
+"ruj": "Seksyen 19A (baharu)",
+"taj": "Diskriminasi dalam pekerjaan",
+"teks": "(1) The Director may inquire into and decide any matter relating to discrimination in employment, and the Director may, pursuant to such inquiry, issue a directive or make an order to the employer as may be necessary or expedient to resolve the matter in respect of— (a) any complaint by an employee; or (b) any complaint pursuant to any dispute between an employee and— (i) his employer; or (ii) another employee. (2) An employer who fails to comply with any directive or order of Director issued under subsection (1) commits an offence and shall, on conviction, be liable to a fine not exceeding fifty thousand ringgit and shall also, in the case of a continuing offence, be liable to a daily fine not exceeding one thousand ringgit for each day the offence continues after conviction."
+},
+{
+"id": "a1754-19B",
+"s": "a1754",
+"ruj": "Seksyen 19B (baharu)",
+"taj": "Buruh paksa",
+"teks": "Any employer who threatens, deceives or forces an employee to do any activity, service or work and prevents that employee from proceeding beyond the place or area where such activity, service or work is done, commits an offence and shall, on conviction, be liable to a fine not exceeding one hundred thousand ringgit or to imprisonment for a term not exceeding two years or to both."
+},
+{
+"id": "a1754-92B",
+"s": "a1754",
+"ruj": "Seksyen 92B (baharu)",
+"taj": "Sekatan menamatkan pekerja mengandung",
+"teks": "(1) Where a female employee is pregnant or is suffering from an illness arising out of her pregnancy, it shall be an offence for her employer to terminate her service or give her notice of termination of service, except on the grounds of— (a) wilful breach of a condition of the contract of service under subsection (2) of section 13; (b) misconduct under subsection (1) of section 14; or (c) closure of the employer’s business. (2) Where the service of a female employee under subsection (1) is terminated, the burden of proving that such termination is not on the ground of her pregnancy or on the ground of illness arising out of her pregnancy, shall rest on the employer."
+},
+{
+"id": "a1754-105EA",
+"s": "a1754",
+"ruj": "Seksyen 105EA (baharu)",
+"taj": "Cuti paterniti",
+"teks": "(1) Subject to subsection (3), a married male employee shall be entitled to a paid paternity leave at his ordinary rate of pay for a period of seven consecutive days in respect of each confinement. (2) The paternity leave under subsection (1) shall be restricted to five confinements irrespective of the number of spouses. (3) A married male employee shall be entitled to paternity leave from his employer if— (a) he has been employed by the same employer at least twelve months immediately before the commencement of such paternity leave; and (b) he has notified his employer of the pregnancy of his spouse at least thirty days from the expected confinement or as early as possible after the birth. (4) A married male employee referred to under subsection (1) employed on a monthly rate of pay shall be deemed to have received his paternity leave pay if he continues to receive his monthly wages during his abstention from work during the paternity leave period without abatement in respect of the abstention for the month in which he takes such paternity leave."
+},
+{
+"id": "a1754-109",
+"s": "a1754",
+"ruj": "Seksyen 109 (baharu)",
+"taj": "Masa pembayaran gaji",
+"teks": "(1) Subject to subsection (2), every employer shall pay to each of his employees not later than the seventh day after the last day of any wage period the wages, less lawful deductions earned by such employee during such wage period. (2) Wages for work done on a rest day, gazetted public holiday referred to in paragraphs (a) and (b) of subsection (1) of section 104 and overtime shall be paid not later than the last day of the next wage period. (3) Notwithstanding subsections (1) and (2), if the Director is satisfied that payment within such time is not reasonably practicable, he may, on the application of the employer, extend the time of payment by such number of days as he thinks fit."
+},
+{
+"id": "a1754-109A",
+"s": "a1754",
+"ruj": "Seksyen 109A (baharu)",
+"taj": "Gaji semasa penamatan",
+"teks": "(1) The wages, less lawful deductions, earned by but not yet paid to an employee shall be paid to such employee on the day on which such contract of service is terminated in accordance with— (a) subsection (1) of section 11a; or (b) section 12 by either party. (2) The wages earned by but not yet paid to an employee whose contract of service is terminated by his employer in accordance with section 12, such wages shall be paid to the employee on the day on which such contract of service is terminated or, if this is not possible, on the first day, not being a rest day or gazetted holiday, after the day on which such contract of service is terminated."
+},
+{
+"id": "a1754-121A",
+"s": "a1754",
+"ruj": "Seksyen 121A (baharu)",
+"taj": "Aturan kerja fleksibel",
+"teks": "(1) Subject to Chapter XIV or anything contained in the contract of service, an employee may apply to an employer for a flexible working arrangement to vary the hours of work, days of work or place of work in relation to his employment. (2) Where there is a collective agreement, any application made by the employee under subsection (1) shall be consistent with the terms and conditions in the collective agreement."
+},
+{
+"id": "a1754-121B",
+"s": "a1754",
+"ruj": "Seksyen 121B (baharu)",
+"taj": "Permohonan aturan kerja fleksibel",
+"teks": "(1) The employee shall make an application for flexible working arrangement under section 121A in writing and in the form and manner as may be determined by the Director. (2) Upon the application made under subsection (1), an employer shall, within sixty days from the date such application is received, approve or refuse the application. (3) The employer shall inform the employee in writing of the employer ’s approval or refusal of the application under subsection (1) and in the case of a refusal, the employer shall state the ground of such refusal."
+},
+{
+"id": "a1754-9B",
+"s": "a1754",
+"ruj": "Seksyen 9B (baharu)",
+"taj": "Siasatan aduan gangguan seksual",
+"teks": "(1) Upon receipt of a complaint of sexual harassment by any person mentioned in section 9a, an employer or any class of employers shall inquire into the complaint in a manner prescribed by the Minister. (2) Subject to subsection (3), where an employer refuses to inquire into the complaint of sexual harassment as required under subsection (1), he shall, as soon as practicable but in any case not later than thirty days after the date of the receipt of the complaint, inform the complainant of the refusal and the reasons for the refusal in writing. (3) Notwithstanding subsection (2), an employer may refuse to inquire into any complaint of sexual harassment as required under subsection (1) if— (a) the complaint of sexual harassment has previously been inquired into and no sexual harassment has been proven; or (b) the employer is of the opinion that the complaint of sexual harassment is frivolous, vexatious or is not made in good faith. (4) Any complainant who is dissatisfied with the refusal of the employer to inquire into his complaint of sexual harassment, may refer the matter to the Director."
+},
+{
+"id": "a1753-cb",
+"s": "a1753",
+"ruj": "Pindaan Seksyen 2(1)",
+"taj": "Tempoh cuti bersalin 98 hari",
+"teks": "“eligible period” means a period of maternity leave of not less than ninety-eight consecutive days;"
+},
+{
+"id": "a1754-cb",
+"s": "a1754",
+"ruj": "Seksyen 84(11)(b) (baharu)",
+"taj": "Tempoh cuti bersalin 98 hari",
+"teks": "“eligible period” means a period of maternity leave of not less than ninety-eight consecutive days."
+},
+{
+"id": "a1753-83",
+"s": "a1753",
+"ruj": "Seksyen 83(1) (baharu)",
+"taj": "Hak cuti dan elaun bersalin",
+"teks": "(1) Every female employee shall be entitled— (a) to maternity leave for an eligible period in respect of each confinement; and 20 Undang-Undang Malaysia Akta A1753 (b) subject to this Chapter, to receive from her employer a maternity allowance to be calculated or prescribed as provided in this section in respect of the eligible period."
+},
+{
+"id": "a1754-84",
+"s": "a1754",
+"ruj": "Seksyen 84(1) (baharu)",
+"taj": "Hak cuti dan elaun bersalin",
+"teks": "(1) Every female employee shall be entitled— (a) to maternity leave for an eligible period in respect of each confinement; and (b) subject to this Chapter, to receive from her employer a maternity allowance to be calculated or prescribed as provided in subsection (2) in respect of the eligible period."
+},
+{
+"id": "a1753-103",
+"s": "a1753",
+"ruj": "Pindaan Seksyen 103",
+"taj": "Bilangan hari kelepasan am",
+"teks": "Seksyen 103 Ordinan dipinda— (a) dalam perenggan (1)(a)— (i) dengan menggantikan perkataan “fourteen” dengan perkataan “fifteen”; (ii) dengan menggantikan perkataan “four” dengan perkataan “five”; 24 Undang-Undang Malaysia Akta A1753 (iii) dalam subperenggan (iii), dengan memotong perkataan “and” di hujung subperenggan itu; (iv) dalam subperenggan (iv), dengan menggantikan perkataan “the Workers’ Day:” dengan perkataan “the Labour Day; and”; dan (v) dengan memasukkan selepas subperenggan (iv) subperenggan yang berikut: “(v) the Malaysia Day:”; dan (b) dalam perenggan (1)(b), dengan menggantikan proviso dengan proviso yang berikut: “Provided that if any of the public holidays referred to in paragraphs (a) and (b) falls on— (i) a rest day; or (ii) any other public holiday referred to in paragraphs (a) and (b), the working day following immediately the rest day or the other public holiday shall be a paid holiday in substitution of the first mentioned public holiday."
+},
+{
+"id": "a1754-104",
+"s": "a1754",
+"ruj": "Pindaan Seksyen 104",
+"taj": "Bilangan hari kelepasan am",
+"teks": "Seksyen 104 Ordinan dipinda dalam subseksyen (1)— (a) dalam perenggan (a)— (i) dengan menggantikan perkataan “sixteen” dengan perkataan “eighteen”; (ii) dengan menggantikan perkataan “four” dengan perkataan “six”; (iii) dalam subperenggan (iii), dengan memotong perkataan “and” di hujung subperenggan itu; 26 Undang-Undang Malaysia Akta A1754 (iv) dengan menggantikan subperenggan (iv) dengan subperenggan yang berikut: “(iv) the Workers’ Celebration Day;” dan (v) dengan memasukkan selepas subperenggan (iv) subperenggan yang berikut: “(v) the Malaysia Day; and (vi) the Sarawak Independence Day:”; dan (b) dalam perenggan (b), dengan menggantikan proviso dengan proviso yang berikut: “Provided that if any of the public holidays referred to in paragraphs (a) and (b) falls on— (i) a rest day; or (ii) any other public holiday referred to in paragraphs (a) and (b), the working day following immediately the rest day or the other public holiday shall be a paid holiday in substitution of the first mentioned public holiday."
+},
+{
+"id": "a1753-104",
+"s": "a1753",
+"ruj": "Pindaan Seksyen 104",
+"taj": "Had 45 jam seminggu",
+"teks": "Seksyen 104 Ordinan dipinda— (a) dalam nota birai, dengan memasukkan selepas perkataan “work” perkataan “and working at night”; (b) dalam subseksyen (1), dengan menggantikan perkataan “forty-eight” di mana-mana jua terdapat dengan perkataan “forty-five”; dan (c) dalam subseksyen (10), dengan memasukkan selepas perkataan “rates” perkataan “and prescribing matters relating to working at night”."
+},
+{
+"id": "a1754-105",
+"s": "a1754",
+"ruj": "Pindaan Seksyen 105",
+"taj": "Had 45 jam seminggu",
+"teks": "Seksyen 105 Ordinan dipinda— (a) dalam nota birai, dengan memasukkan selepas perkataan “work” perkataan “and working at night”; (b) dalam subseksyen (1), dengan menggantikan perkataan “forty-eight” di mana-mana jua terdapat dengan perkataan “forty-five”; dan (c) dalam subseksyen (10), dengan memasukkan selepas perkataan “rates” perkataan “and prescribing matters relating to working at night”."
+},
+{
+"id": "ira-20",
+"s": "ira",
+"ruj": "Seksyen 20",
+"taj": "Rayuan buang kerja tanpa sebab yang adil",
+"teks": "20. (1) Where a workman, irrespective of whether he is a member of a trade union of workmen or otherwise, considers that he has been dismissed without just cause or excuse by his employer, he may make representations in writing to the Director General to be reinstated in his former employment; the representations may be filed at the office of the Director General nearest to the place of employment from which the workman was dismissed. (1A) The Director General shall not entertain any representations under subsection (1) unless such representations are filed within sixty days of the dismissal: Provided that where a workman is dismissed with notice he may file a representation at any time during the period of such notice but not later than sixty days from the expiry thereof. (2) Upon receipt of the representations the Director General shall take such steps as he may consider necessary or expedient so that an expeditious settlement thereof is arrived at. (3) Where the Director General is satisfied that there is no likelihood of the representations being settled under subsection (2), the Director General shall refer the representations to the Court for an award. (4) Where an award has been made under subsection (3), the award shall operate as a bar to any action for damages by the workman in any court in respect of wrongful dismissal. (5) This section shall not apply to the dismissal of a workman in circumstances arising out of a contravention of section 59 where proceedings have been commenced before a court in respect of an offence under subsection 59(1); where, while proceedings are pending under this section, proceedings arising out of the same dismissal are commenced before a court in respect of an offence under subsection 59(1), the proceedings under this section shall not be proceeded with further. (6) In any proceedings under subsection (2)— (a) an employer may— (i) represent himself or be represented by his duly authorized employee; (ii) where he is a member of a trade union of employers, be represented by any officer or employee of such trade union employers; (iii) notwithstanding anything to the contrary contained in any written law relating to the registration of trade unions, be represented by any official of an organization of employers registered in Malaysia (not being a trade union of employers); or (iv) be represented by any other person except an advocate and solicitor, duly authorized by the employer in writing and subject to the permission of the Director General; and (b) a workman may— (i) represent himself; (ii) where he is a member of a trade union of workmen, be represented by any officer or employee of such trade union of workmen; (iii) notwithstanding anything to the contrary contained in any written law relating to the registration of trade unions, be represented by any official of an organization of workmen registered in Malaysia (not being a trade union of workmen); or (iv) be represented by any other person except an advocate and solicitor, duly authorized by the workman in writing and subject to the permission of the Director General. (6A) In any proceeding under this section, where a workman being under a mental disability and not having a guardian ad litem, a next- of-kin of the workman may apply to the High Court for an order to appoint a guardian ad litem for the workman. (7) Save as provided in subsection (6), a workman or employer shall not be represented by an advocate. (8) For the purpose of carrying out his functions under this section the Director General— (a) shall have the power to direct either party to furnish to him, within such period as may be specified in that direction, such information as he may consider necessary or relevant; and (b) may, if he deems it necessary or expedient, direct any person engaged in or connected directly or indirectly with the dismissals to attend a conference to be presided over by the Director General or such person as he may appoint at such time and place as may be specified in the direction. (9) Where a workman who has made a representation under subsection (1) attends none of the conferences under paragraph (8)(b) without any reasonable excuse, the representation shall be deemed to have been withdrawn."
+},
+{
+"id": "ira-52",
+"s": "ira",
+"ruj": "Seksyen 52",
+"taj": "Perkhidmatan Kerajaan dikecualikan",
+"teks": "52. (1) Parts II, III, IV, V and VI shall not apply to any Government service or to any service of any statutory authority or to any workman employed by Government or by any statutory authority. (2) The provisions of this Act relating to trade dispute other than subsections 26(2) and 30(4) shall apply to any matter referred to or brought to the notice of the Court under this Act. (3) Notwithstanding subsection (1), Part VI shall apply to any service of or to any workman employed by, a statutory authority in which the Minister, after consultation with such statutory authority, by order published in the Gazette prescribe the name of the statutory authority."
+},
+{
+"id": "pgm-3",
+"s": "pgm",
+"ruj": "Perenggan 3",
+"taj": "Kadar gaji minimum",
+"teks": "(1) Kadar gaji minimum yang kena dibayar kepada seseorang pekerja berkuat kuasa mulai 1 Februari 2025 hendaklah seperti yang berikut: 2 P.U. (A) 376 Kadar gaji minimum Bulanan Harian Setiap jam Bilangan hari bekerja dalam seminggu RM1,700 6 5 4 RM8.72 RM65.38 RM78.46 RM98.08"
+},
+{
+"id": "pgm-2",
+"s": "pgm",
+"ruj": "Perenggan 2",
+"taj": "Siapa yang dikecualikan",
+"teks": "Perintah ini tidak terpakai bagi pekhidmat domestik sebagaimana yang ditakrifkan di bawah subseksyen 2(1) Akta Kerja 1955 [Akta 265], subseksyen 2(1) Ordinan Buruh Sabah [Bab 67] dan subseksyen 2(1) Ordinan Buruh Sarawak [Bab 76]."
+},
+{
+"id": "pgm-5",
+"s": "pgm",
+"ruj": "Perenggan 5",
+"taj": "Gaji minimum untuk semua majikan mulai 1 Ogos 2025",
+"teks": "(1) Kadar gaji minimum yang kena dibayar kepada seseorang pekerja berkuat kuasa mulai 1 Ogos 2025 hendaklah seperti yang berikut: Kadar gaji minimum Bulanan Harian Setiap jam Bilangan hari bekerja dalam seminggu RM1,700 6 5 4 RM8.72 RM65.38 RM78.46 RM98.08"
+},
+{
+"id": "ags-2",
+"s": "ags",
+"ruj": "Seksyen 2",
+"taj": "Maksud gangguan seksual",
+"teks": "“gangguan seksual” ertinya apa-apa kelakuan tidak diingini yang bersifat seksual, dalam apa-apa bentuk, sama ada secara lisan, bukan lisan, visual, isyarat atau fizikal, yang ditujukan kepada seseorang yang secara munasabahnya menyinggung atau menghina atau merupakan suatu ancaman kepada kesejahteraannya;"
+},
+{
+"id": "ags-7",
+"s": "ags",
+"ruj": "Seksyen 7",
+"taj": "Bidang kuasa Tribunal",
+"teks": "(1) Tribunal hendaklah mempunyai bidang kuasa untuk mendengar dan menentukan apa-apa aduan gangguan seksual yang dibuat oleh mana-mana orang. 10 Undang-Undang Malaysia Akta 840 (2) Aduan gangguan seksual yang dibuat di bawah subseksyen (1) hendaklah merujuk pada gangguan seksual yang berlaku selepas Akta ini mula berkuat kuasa. (3) Suatu aduan gangguan seksual yang dirujukkan kepada Tribunal di bawah Akta ini adalah tertakluk kepada Akta Had Masa 1953 [Akta 254]."
+},
+{
+"id": "ags-19",
+"s": "ags",
+"ruj": "Seksyen 19",
+"taj": "Award Tribunal",
+"teks": "(1) Tribunal hendaklah membuat awardnya tanpa kelengahan dan, jika dapat dilaksanakan, dalam masa enam puluh hari dari hari pertama pendengaran di hadapan Tribunal bermula."
+},
+{
+"id": "ags-20",
+"s": "ags",
+"ruj": "Seksyen 20",
+"taj": "Perintah Tribunal",
+"teks": "(1) Dalam membuat suatu award di bawah seksyen 19, Tribunal boleh membuat mana-mana satu atau lebih perintah yang berikut: (a) suatu perintah bagi responden untuk mengeluarkan suatu pernyataan permohonan maaf kepada pengadu sebagaimana yang dinyatakan dalam perintah itu; (b) jika aduan itu berhubung dengan apa-apa perbuatan gangguan seksual yang dilakukan di khalayak ramai, suatu perintah bagi responden untuk menyiarkan suatu pernyataan permohonan maaf kepada pengadu dalam apa-apa cara sebagaimana yang dinyatakan dalam perintah itu; (c) suatu perintah bagi responden untuk membayar apa-apa pampasan atau ganti rugi yang tidak melebihi dua ratus lima puluh ribu ringgit bagi apa-apa kehilangan atau kerosakan yang ditanggung oleh pengadu berkenaan dengan perbuatan gangguan seksual itu; atau"
+},
+{
+"id": "p395-4A",
+"s": "p395",
+"ruj": "Peraturan 4A",
+"taj": "Gangguan seksual",
+"teks": "4A. (1) Seseorang pegawai tidak boleh melakukan gangguan seksual terhadap orang lain, iaitu, seseorang pegawai tidak boleh— (a) membuat cubaan untuk merapati orang lain secara seksual, atau meminta layanan seksual daripada orang itu; atau (b) melakukan apa-apa perbuatan yang bersifat seksual berhubung dengan orang lain, dalam keadaan yang, setelah mengambil kira segala hal keadaan, akan menyebabkan seseorang yang waras tersinggung, terhina atau terugut. (2) Sebutan dalam subperaturan (1) tentang perlakuan sesuatu perbuatan yang bersifat seksual kepada orang lain— (a) termasuklah perbuatan sesuatu pernyataan yang bersifat seksual kepada, atau di hadapan, orang lain itu sama ada pernyataan itu dibuat secara lisan, bertulis atau dengan apa-apa lain; (b) tidak terhad kepada pelakuan perbuatan itu di tempat kerja atau dalam waktu kerja sahaja selagi pelakuan itu memburukkan atau mencemarkan nama perkhidmatan awam."
+},
+{
+"id": "p395-24",
+"s": "p395",
+"ruj": "Peraturan 24",
+"taj": "Tidak hadir bertugas",
+"teks": "24. Ketidakhadiran untuk bertugas oleh seseorang pegawai tanpa cuti atau tanpa terlebih dahulu mendapat kebenaran atau tanpa sebab yang munasabah boleh menyebabkan pegawai itu dikenakan tindakan tatatertib."
+},
+{
+"id": "p395-27",
+"s": "p395",
+"ruj": "Peraturan 27",
+"taj": "Emolumen semasa tidak hadir",
+"teks": "27. (1) Jika seseorang pegawai telah didapati bersalah kerana tidak hadir untuk bertugas tanpa cuti atau tanpa terlebih dahulu mendapat kebenaran atau tanpa sebab yang munasabah, pegawai itu tidak berhak kepada apa-apa emolumen bagi tempoh ketidakhadirannya dan segala emolumen sedemikian hendaklah disifatkan telah terlucut hak walaupun Pihak Berkuasa Tatatertib yang berkenaan tidak mengarahkan pelucuthakan itu. (2) Seseorang pegawai yang emolumennya telah terlucut hak di bawah subperaturan (1) hendaklah diberitahu secara bertulis mengenai pelucuthakan itu. (3) Pelucuthakan emolumen oleh sebab subperaturan (1) bukanlah suatu hukuman tatatertib."
+},
+{
+"id": "p395-34",
+"s": "p395",
+"ruj": "Peraturan 34",
+"taj": "Syarat prosiding buang kerja atau turun pangkat",
+"teks": "34. (1) Tertakluk pada subperaturan (2), tiada seorang pegawai pun boleh dibuang kerja atau diturunkan pangkat dalam apa-apa prosiding tatatertib di bawah Bahagian ini, melainkan jika pegawai itu telah terlebih dahulu diberitahu secara bertulis mengenai alasan-alasan yang berdasarkannya tindakan itu dicadangkan dan pegawai itu telah diberi peluang yang munasabah untuk didengar. (2) Subperaturan (1) tidak terpakai dalam hal yang berikut: (a) jika seseorang pegawai telah dibuang kerja atau diturunkan pangkat atas alasan kelakuan yang berkenaan dengannya suatu pertuduhan jenayah telah dibuktikan terhadapnya; (b) jika Pihak Berkuasa Tatatertib yang berkenaan berpuas hati bahawa kerana sesuatu sebab, yang hendaklah direkodkan olehnya secara bertulis, tidaklah semunasabahnya praktik untuk menjalankan kehendak subperaturan (1); (c) jika Yang di-Pertuan Agong berpuas hati bahawa demi kepentingan keselamatan Persekutuan atau mana-mana bahagiannya tidaklah suai manfaat untuk menjalankan kehendak subperaturan (1); atau (d) jika apa-apa perintah tahanan, pengawasan, kediaman terhad, buang negeri atau deportasi telah dibuat terhadap pegawai itu atau jika apa-apa bentuk sekatan atau pengawasan dengan bon atau selainnya telah dikenakan ke atas pegawai itu, di bawah mana-mana undang-undang yang berhubungan dengan keselamatan Persekutuan atau mana-mana bahagiannya, pencegahan jenayah, tahanan pencegahan, kediaman terhad, buang negeri, imigresen, atau perlindungan wanita dan gadis."
+},
+{
+"id": "p395-36",
+"s": "p395",
+"ruj": "Peraturan 36",
+"taj": "Prosiding hukuman lebih ringan",
+"teks": "36. (1) Jika ditentukan di bawah subperaturan 35(2) bahawa kesalahan tatatertib yang diadukan terhadap seseorang pegawai adalah daripada jenis yang patut dikenakan suatu hukuman yang lebih ringan daripada buang kerja atau turun pangkat, Pengerusi Pihak Berkuasa Tatatertib yang berkenaan yang disebut dalam perenggan 35(1)(a) atau (b), setelah berpuas hati bahawa wujud suatu kesalahan tatatertib, hendaklah memaklumkan pegawai itu melalui notis di bawah peraturan 52 fakta kesalahan tatatertib yang dikatakan telah dilakukan olehnya dan hendaklah memberi pegawai itu peluang untuk membuat representasi bertulis dalam tempoh dua puluh satu hari dari tarikh dia dimaklumkan mengenai fakta itu. (2) Jika Pihak Berkuasa Tatatertib yang berkenaan berpendapat bahawa representasi pegawai itu menghendaki penjelasan lanjut, Pihak Berkuasa Tatatertib itu boleh menghendaki pegawai itu supaya memberikan penjelasan lanjut dalam suatu tempoh sebagaimana yang ditetapkan oleh Pihak Berkuasa Tatatertib itu. (3) Jika, setelah menimbangkan representasi pegawai itu dan, jika penjelasan lanjut diberikan, penjelasan lanjut pegawai itu, Pihak Berkuasa Tatatertib yang berkenaan— (a) mendapati pegawai itu bersalah atas kesalahan tatatertib yang dikatakan telah dilakukan olehnya, Pihak Berkuasa Tatatertib itu hendaklah mengenakan ke atas pegawai itu mana-mana satu atau lebih hukuman selain buang kerja atau turun pangkat sebagaimana yang dinyatakan dalam peraturan 38 sebagaimana yang difikirkan sesuai oleh Pihak Berkuasa Tatatertib itu; atau (b) mendapati pegawai itu tidak bersalah, Pihak Berkuasa Tatatertib itu hendaklah membebaskannya."
+},
+{
+"id": "p395-37",
+"s": "p395",
+"ruj": "Peraturan 37",
+"taj": "Prosiding buang kerja atau turun pangkat",
+"teks": "37. (1) Jika ditentukan di bawah subperaturan 35(2) bahawa kesalahan tatatertib yang diadukan terhadap seseorang pegawai adalah daripada jenis yang patut dikenakan hukuman buang kerja atau turun pangkat, Pengerusi Pihak Berkuasa Tatatertib yang berkenaan yang kepadanya kes itu dirujukkan hendaklah menimbangkan segala maklumat yang ada. (2) Jika didapati oleh Pengerusi Pihak Berkuasa Tatatertib yang berkenaan bahawa wujud suatu kes prima facie terhadap pegawai itu, Pengerusi Pihak Berkuasa Tatatertib yang berkenaan hendaklah— (a) mengarahkan supaya suatu pertuduhan yang mengandungi fakta kesalahan tatatertib yang dikatakan telah dilakukan oleh pegawai itu dan alasan-alasan yang berdasarkannya pegawai itu dicadangkan supaya dibuang kerja atau diturunkan pangkatnya dihantar kepada pegawai itu; dan (b) menghendaki pegawai itu untuk membuat, dalam tempoh dua puluh satu hari dari tarikh dia dimaklumkan pertuduhan itu melalui notis di bawah peraturan 52, suatu representasi bertulis yang mengandungi alasan-alasan yang padanya dia bergantung untuk membebaskan dirinya. (3) Jika, setelah menimbangkan representasi yang dibuat menurut subperaturan (1), Pihak Berkuasa Tatatertib yang berkenaan berpendapat bahawa kesalahan tatatertib yang dilakukan oleh pegawai itu tidak mewajarkan hukuman buang kerja atau turun pangkat, Pihak Berkuasa Tatatertib yang berkenaan boleh mengenakan ke atas pegawai itu apa-apa hukuman yang lebih ringan yang dinyatakan dalam peraturan 38 sebagaimana yang difikirkan sesuai oleh Pihak Berkuasa Tatatertib itu. (4) Jika pegawai itu tidak membuat apa-apa representasi dalam tempoh yang dinyatakan dalam perenggan (2)(b), atau jika pegawai itu telah membuat representasi sedemikian tetapi representasi itu tidak dapat membersihkan dirinya sehingga memuaskan hati Pihak Berkuasa Tatatertib yang berkenaan, Pihak Berkuasa Tatatertib itu hendaklah terus menimbangkan dan membuat keputusan tentang pembuangan kerja atau penurunan pangkat pegawai itu. (5) Jika Pihak Berkuasa Tatatertib yang berkenaan berpendapat bahawa kes terhadap pegawai itu menghendaki penjelasan lanjut, Pihak Berkuasa Tatatertib boleh menubuhkan suatu Jawatankuasa Penyiasatan bagi maksud mendapatkan penjelasan lanjut sedemikian."
+},
+{
+"id": "p395-38",
+"s": "p395",
+"ruj": "Peraturan 38",
+"taj": "Jenis hukuman tatatertib",
+"teks": "38. Jika seseorang pegawai didapati bersalah atas suatu kesalahan tatatertib, mana-mana satu atau apa-apa gabungan dua atau lebih hukuman yang berikut, bergantung kepada keseriusan kesalahan itu, boleh dikenakan ke atas pegawai itu: (a) amaran; (b) denda; (c) lucut hak emolumen; (d) tangguh pergerakan gaji; (e) turun gaji; (f) turun pangkat; (g) buang kerja."
+},
+{
+"id": "p395-43",
+"s": "p395",
+"ruj": "Peraturan 43",
+"taj": "Tahan kerja untuk siasatan",
+"teks": "43. (1) Tanpa menjejaskan peraturan 28 dan 44, jika seseorang pegawai dikatakan atau semunasabahnya disyaki telah melakukan suatu kesalahan jenayah atau suatu kesalahan tatatertib yang serius, Pihak Berkuasa Tatatertib yang berkenaan yang mempunyai bidang kuasa untuk mengenakan hukuman buang kerja atau turun pangkat ke atas pegawai itu boleh menahan kerja pegawai itu bagi suatu tempoh tidak melebihi dua bulan bagi maksud memudahkan penyiasatan terhadap pegawai itu. (2) Dalam memutuskan sama ada hendak menahan kerja seseorang pegawai di bawah subperaturan (1), Pihak Berkuasa Tatatertib yang berkenaan hendaklah mengambil kira faktor-faktor yang berikut: (a) sama ada pengataan itu atau kesalahan yang disyaki itu adalah secara langsung berhubungan dengan tugas pegawai itu; dan (b) sama ada kehadiran pegawai itu di pejabat akan menggendalakan penyiasatan. (3) Jika, dalam tempoh seseorang pegawai itu ditahan kerja— (a) prosiding jenayah telah dimulakan terhadap pegawai itu di mana-mana mahkamah; atau (b) tindakan tatatertib telah diambil terhadapnya dengan tujuan pembuangan kerja atau penurunan pangkatnya, perintah penahanan kerja yang dibuat di bawah subperaturan (1) hendaklah terhenti berkuat kuasa mulai dari tarikh prosiding jenayah itu dimulakan atau tindakan tatatertib itu diambil terhadap pegawai itu; dan Pihak Berkuasa Tatatertib yang berkenaan hendaklah mengambil apa-apa tindakan selanjutnya sebagaimana yang difikirkannya patut di bawah peraturan 44. (4) Seseorang pegawai yang telah ditahan kerja di bawah peraturan ini berhak menerima emolumen penuhnya dalam tempoh penahanan kerjanya."
+},
+{
+"id": "p395-5",
+"s": "p395",
+"ruj": "Peraturan 5",
+"taj": "Pekerjaan luar",
+"teks": "5. (1) Melainkan jika dan setakat yang dia dikehendaki atau dibenarkan untuk berbuat demikian dalam perjalanan tugasnya sebagai seorang pegawai perkhidmatan awam, seseorang pegawai tidak boleh— (a) mengambil bahagian, sama ada secara langsung atau tidak langsung, dalam pengurusan atau urusan apa-apa pengusahaan komersial, pertanian atau perindustrian; (b) mengusahakan bagi mendapatkan upah apa-apa kerja dengan mana-mana institusi, syarikat, firma atau individu persendirian; (c) sebagai seorang pakar, memberikan apa-apa laporan atau memberikan apa-apa keterangan, sama ada secara percuma atau dengan dibayar upah; atau (d) bertugas sebagai seorang wasi, pentadbir atau penerima. (2) Walau apa pun subperaturan (1), seseorang pegawai boleh, dengan terlebih dahulu mendapat kebenaran bertulis daripada Ketua Jabatannya, menjalankan mana-mana aktiviti atau melaksanakan mana-mana perkhidmatan yang dinyatakan dalam subperaturan itu, sama ada bagi faedahnya atau bagi faedah saudara-maranya yang dekat atau mana-mana badan tidak mencari keuntungan yang baginya dia menjadi seorang pemegang jawatan."
+},
+{
+"id": "p395-19",
+"s": "p395",
+"ruj": "Peraturan 19",
+"taj": "Membuat pernyataan awam",
+"teks": "19. (1) Seseorang pegawai tidak boleh, secara lisan atau bertulis atau dengan apa-apa cara lain— (a) membuat apa-apa pernyataan awam yang boleh memudaratkan apa-apa dasar, rancangan atau keputusan Kerajaan tentang apa-apa isu; (b) membuat apa-apa pernyataan awam yang boleh memalukan atau memburukkan nama Kerajaan; (c) membuat apa-apa ulasan tentang kelemahan apa-apa dasar, rancangan atau keputusan Kerajaan; atau Peraturan-Peraturan Pegawai Awam 29 (Kelakuan dan Tatatertib) (d) mengedarkan apa-apa pernyataan atau ulasan, sama ada yang dibuat olehnya atau mana-mana orang lain."
+},
+{
+"id": "p1-28",
+"s": "p1",
+"ruj": "Peraturan 28",
+"taj": "Tempoh percubaan",
+"teks": "28. (1) Setiap pegawai yang dilantik dikehendaki berkhidmat dalam percubaan bagi tempoh enam bulan hingga dua puluh empat bulan. (2) Walau apa pun subperaturan (1), Suruhanjaya boleh, dalam hal keadaan khas, memendekkan tempoh percubaan seseorang pegawai atau mengecualikan seseorang pegawai daripada tempoh percubaan."
+},
+{
+"id": "p1-52",
+"s": "p1",
+"ruj": "Peraturan 52",
+"taj": "Peluang menunjukkan sebab",
+"teks": "52. Perkhidmatan seseorang pegawai tidak boleh ditamatkan di bawah peraturan 48 dan 49 dan subperaturan 50(1) dan (2) melainkan jika pegawai itu telah diberi peluang untuk menunjukkan sebab, dalam tempoh tidak kurang daripada empat belas hari dari tarikh penerimaan notis untuk menunjukkan sebab, mengapa perkhidmatannya tidak boleh ditamatkan."
+},
+{
+"id": "p1-53",
+"s": "p1",
+"ruj": "Peraturan 53",
+"taj": "Notis penamatan perkhidmatan",
+"teks": "53. (1) Yang di-Pertuan Agong boleh menamatkan perkhidmatan seseorang pegawai selepas memberinya suatu notis bertulis atau sebulan gaji sebagai ganti notis jika— (a) pegawai itu tidak memberi jawapan kepada notis untuk menunjukkan sebab di bawah peraturan 52 dalam tempoh yang ditetapkan; dan (b) Yang di-Pertuan Agong berpuas hati bahawa tiada sebab yang munasabah wujud untuk tidak menamatkan perkhidmatan pegawai itu. (2) Bagi maksud peraturan 48, 49 dan 50, tempoh notis bertulis yang dinyatakan dalam subperaturan (1) ialah tiga puluh hari. (3) Walau apa pun subperaturan (2), bagi pegawai yang dilantik selain pelantikan tetap, tempoh notis bertulis itu hendaklah— (a) mengikut syarat pelantikan pegawai itu; atau (b) jika tempoh itu tidak diperuntukkan dalam syarat pelantikannya, tiga puluh hari."
+},
+{
+"id": "p1-54",
+"s": "p1",
+"ruj": "Peraturan 54",
+"taj": "Notis peletakan jawatan",
+"teks": "54. (1) Tertakluk kepada peraturan 56, seseorang pegawai yang berhasrat untuk meletakkan jawatan hendaklah mengemukakan notis bertulis— (a) bagi pegawai yang dilantik secara tetap, tiga puluh hari sebelum peletakan jawatan itu berkuat kuasa atau sebulan gaji sebagai ganti notis; dan 38 P.U. (A) 1 (b) bagi pegawai yang dilantik selain dari secara tetap, mengikut syarat pelantikan pegawai itu, atau jika tempoh itu tidak diperuntukkan dalam syarat pelantikannya, tiga puluh hari sebelum peletakan jawatan itu berkuat kuasa atau sebulan gaji sebagai ganti notis. (2) Notis peletakan jawatan itu hendaklah dihantar oleh pegawai itu kepada Ketua Jabatan dan Ketua Jabatan hendaklah mengeluarkan akuan terima kepada pegawai itu dan memberikan salinannya kepada Ketua Perkhidmatan apabila menerima notis peletakan jawatan itu. (3) Ketua Jabatan hendaklah merekodkan peletakan jawatan pegawai itu ke dalam rekod perkhidmatan pegawai itu."
+},
+{
+"id": "p1-56",
+"s": "p1",
+"ruj": "Peraturan 56",
+"taj": "Pemendekan notis",
+"teks": "56. Ketua Jabatan boleh membenarkan tempoh notis peletakan jawatan mana-mana pegawai dipendekkan atas mana-mana sebab yang berikut: (a) pegawai itu ditawarkan pelantikan ke mana-mana jawatan dalam perkhidmatan awam Negeri, pihak berkuasa berkanun, pihak berkuasa tempatan atau syarikat yang Kerajaan mempunyai kepentingan; (b) pegawai itu atau pasangannya, anak atau ibu bapa pegawai itu menghidapi masalah kesihatan; 39 P.U. (A) 1 (c) pegawai itu menghadiri kursus atau latihan; atau (d) apa-apa sebab lain yang diluluskan oleh Ketua Pengarah Perkhidmatan Awam."
+},
+{
+"id": "sr5-5.1.1",
+"s": "sr5",
+"ruj": "Ceraian SR.5.1.1",
+"taj": "Kadar Cuti Rehat tahunan",
+"teks": "Jadual 3: Kadar Kelayakan Cuti Rehat Tahunan di bawah PP Bil. 14/2008 Kumpulan/Gred Kurang 10 tahun Perkhidmatan yang Melayakkan Genap 10 tahun Perkhidmatan yang Melayakkan Pengurusan Tertinggi 25 hari 25 hari 31 - 54 25 hari 25 hari 21 - 30 25 hari 25 hari 1 - 20 20 hari 25 hari (iv) bagi pegawai lantikan pertama mulai 1 Januari 2009, kadar kelayakan Cuti Rehat tahunan ditetapkan mengikut peruntukan dalam PP Bil. 14/2008 adalah seperti dalam Jadual 3 di atas. 5. Melalui PP Bil. 14/2008 juga, kadar kelayakan Cuti Rehat tahunan bagi pegawai lantikan kontrak dan sementara adalah ditetapkan seperti dalam Jadual 4 berikut: Jadual 4: Kadar Kelayakan Cuti Rehat Tahunan bagi Pegawai Perkhidmatan Awam* Lantikan Kontrak dan Sementara mulai 1 Januari 2009 Kumpulan/Gred Kadar Kelayakan Cuti Rehat Pengurusan Tertinggi 25 hari 31 - 54 25 hari 21 - 30 25 hari 1 - 20 20 hari *",
+"u": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Kemudahan-Cuti/74/"
+},
+{
+"id": "sr5-5.1.2",
+"s": "sr5",
+"ruj": "Ceraian SR.5.1.2",
+"taj": "Cuti Separuh Gaji",
+"teks": "5. Kemudahan Cuti Separuh Gaji diberikan atas sebab-sebab kesihatan sanak saudara yang rapat meliputi keluarga pegawai sendiri (isteri/ suami, anak kandung), anak angkat, anak pelihara, anak angkat de facto, anak tiri tanggungan, ibu bapa, ibu bapa tiri, ibu bapa angkat, ibu bapa mentua, adik-beradik, nenek dan datuk pegawai. 6. Kadar Cuti Separuh Gaji adalah maksimum 180 hari sepanjang perkhidmatan. Pegawai yang memohon Cuti Separuh Gaji perlu mempunyai perkhidmatan yang melayakkan, iaitu satu tahun perkhidmatan melayakkan 30 hari tempoh Cuti Separuh Gaji. 7. Pegawai hendaklah mengemukakan sijil sakit sanak saudara pegawai yang rapat daripada pengamal perubatan berdaftar bagi tujuan Cuti Separuh Gaji. 8. Pegawai boleh diberikan Cuti Separuh Gaji atas sebab-sebab kesihatan sanak saudara yang rapat di luar negara.",
+"u": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Kemudahan-Cuti/81/"
+},
+{
+"id": "sr5-5.1.6",
+"s": "sr5",
+"ruj": "Ceraian SR.5.1.6",
+"taj": "Bawa ke hadapan cuti",
+"teks": "3. Pegawai Perkhidmatan Awam Persekutuan yang tidak dapat mengambil cuti rehatnya kerana kepentingan perkhidmatan dibenarkan mengumpul baki cuti rehatnya yang ia berkelayakan dalam tempoh dua tahun perkhidmatan, ke tahun ketiga. Cuti tahun pertama yang tidak dihabiskan dalam tahun ketiga akan luput pada akhir tahun ketiga.",
+"u": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Kemudahan-Cuti/110/"
+},
+{
+"id": "sr5-5.2.2",
+"s": "sr5",
+"ruj": "Ceraian SR.5.2.2",
+"taj": "Cuti Menjaga Anak",
+"teks": "5. Terdapat dua (2) jenis kemudahan Cuti Menjaga Anak, iaitu Cuti Menjaga Anak yang bersambung daripada Cuti Bersalin dan Cuti Menjaga Anak yang tidak terikat dengan Cuti Bersalin. 6. Kelayakan kemudahan Cuti Menjaga Anak yang bersambung daripada Cuti Bersalin adalah seperti yang berikut: (i) terhad kepada pegawai wanita yang bersalin; dan (ii) tempoh keseluruhan kemudahan Cuti Menjaga Anak termasuk Cuti Menjaga Anak yang tidak terikat dengan tempoh Cuti Bersalin terhad sehingga lima (5) tahun sepanjang tempoh perkhidmatan. 7. Kelayakan kemudahan Cuti Menjaga Anak yang tidak terikat dengan Cuti Bersalin adalah seperti yang berikut:  93 (i) melibatkan pegawai wanita dan lelaki yang mempunyai: (a) anak kandung; (b) anak tiri tanggungan; (c) anak angkat de facto; (d) anak angkat; dan (e) anak pelihara. (ii) tempoh dibenarkan terhad sehingga satu (1) tahun sepanjang tempoh perkhidmatan atau sehingga anak mencapai umur lima (5) tahun, mengikut mana yang terdahulu; dan (iii) bagi pegawai wanita, tempoh di perenggan 7 (ii) dikira sebagai sebahagian daripada tempoh lima (5) tahun yang diperuntukkan di perenggan 6 (ii) di atas.",
+"u": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Kemudahan-Cuti/150/"
+},
+{
+"id": "sr5-5.3.1",
+"s": "sr5",
+"ruj": "Ceraian SR.5.3.1",
+"taj": "Cuti Haji",
+"teks": "3. Kemudahan Cuti Haji dalam Perintah Am 34 dan 35 Bab C adalah dikekalkan dengan pindaan berikut: (i) Cuti Haji boleh diluluskan kepada pegawai beragama Islam yang berjawatan tetap; (ii) Ketua Jabatan boleh meluluskan Cuti Haji bergaji penuh sehingga 40 hari, termasuk Hari Rehat Mingguan, Hari Kelepasan Mingguan dan Hari Kelepasan Am. Sekiranya tempoh haji adalah melebihi 40 hari, ia adalah berdasarkan kepada tempoh yang ditetapkan oleh pengelola jemaah haji mengikut mana yang lebih tinggi; (iii) Cuti Haji hanya boleh diluluskan sekali sahaja dalam tempoh perkhidmatan;",
+"u": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Kemudahan-Cuti/172/"
+},
+{
+"id": "sr5-5.4.1",
+"s": "sr5",
+"ruj": "Ceraian SR.5.4.1",
+"taj": "Cuti Bersalin",
+"teks": "4. Kelayakan dan peraturan kemudahan Cuti Bersalin ditetapkan seperti berikut: (i) kadar kelayakan Cuti Bersalin bergaji penuh ialah sebanyak 490 hari sepanjang tempoh perkhidmatan seseorang pegawai; (ii) tempoh maksimum Cuti Bersalin bagi setiap kelahiran adalah 98 hari dan tempoh mandatori minimum Cuti Bersalin ialah 60 hari bagi setiap kelahiran. Pegawai diberi fleksibiliti untuk menentukan sendiri tempoh Cuti Bersalin antara 60 hingga 98 hari bagi setiap kelahiran; (iii) pegawai yang berhasrat untuk kembali bertugas lebih awal daripada tempoh minimum 60 hari boleh memohon untuk memendekkan Cuti Bersalin bagi tempoh tidak kurang daripada 42 hari, tertakluk kepada pengesahan daripada pengamal perubatan berdaftar bahawa pegawai tersebut berada dalam keadaan sihat dan sesuai untuk kembali bertugas; dan (iv) Cuti Bersalin bermula pada tarikh pegawai bersalin. Walau bagaimanapun, pegawai boleh memilih untuk menggunakan Cuti Bersalin lebih awal dari tarikh bersalin iaitu pada bila-bila masa dalam tempoh 14 hari dari tarikh dijangka bersalin.",
+"u": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Kemudahan-Cuti/184/"
+},
+{
+"id": "sr5-5.4.9",
+"s": "sr5",
+"ruj": "Ceraian SR.5.4.9",
+"taj": "Cuti Sakit",
+"teks": "4. Pelaksanaan kemudahan Cuti Sakit adalah seperti yang berikut: (i) diberikan kepada pegawai yang telah disahkan tidak sihat untuk bertugas oleh pengamal perubatan berdaftar atau oleh sebuah Lembaga Perubatan atau oleh seorang ahli Panel Doktor; (ii) Pengesahan tidak sihat hendaklah dibuktikan dengan sijil sakit; (iii) jumlah cuti sakit sama ada berasaskan sijil sakit swasta atau sijil sakit kerajaan yang diterima daripada pengamal perubatan berdaftar boleh diberikan adalah tidak melebihi 180 hari dalam sesuatu tahun kalendar dengan ketetapan seperti yang berikut: (a) kelulusan Cuti Sakit bagi 90 hari pertama diluluskan oleh Ketua Jabatan;",
+"u": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Kemudahan-Cuti/228/"
+},
+{
+"id": "sr5-5.4.8",
+"s": "sr5",
+"ruj": "Ceraian SR.5.4.8",
+"taj": "Cuti Sakit Lanjutan",
+"teks": "5. Pelaksanaan kemudahan Cuti Sakit Lanjutan adalah seperti yang berikut: (i) diberikan kepada pegawai yang masih tidak sihat untuk bertugas semula dengan perakuan Lembaga Perubatan setelah menggunakan cuti sakit bergaji penuh selama 180 hari dan cuti rehat/ cuti rehat khas yang berkelayakan seperti diperuntukkan dalam Perintah Am Bab C dan Ceraian SR.5.4.9. (ii) Ketua Jabatan hendaklah memohon supaya satu Lembaga Perubatan ditubuhkan untuk memeriksa kesihatan pegawai seperti diperuntukkan dalam Perintah Am 18 Bab C, yang mana: (a) sijil sakit boleh diterima bagi tujuan Cuti Sakit Lanjutan secara separuh gaji sementara menunggu Laporan Lembaga Perubatan; atau (b) pegawai hendaklah diberi cuti tanpa gaji jika tidak mengemukakan sijil sakit bagi tempoh menunggu laporan Lembaga Perubatan berkenaan. (iii) Cuti Sakit Lanjutan secara separuh gaji yang boleh dipertimbangkan adalah seperti yang berikut: (a) tidak melebihi 90 hari bagi tempoh satu (1) tahun kalendar; dan (b) dengan perakuan Lembaga Perubatan bahawa pegawai masih tidak sihat untuk bertugas dan ada harapan untuk sembuh.",
+"u": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Kemudahan-Cuti/224/"
+},
+{
+"id": "sr5-5.4.10",
+"s": "sr5",
+"ruj": "Ceraian SR.5.4.10",
+"taj": "Cuti Kecederaan",
+"teks": "2. Kemudahan Cuti Kecederaan diperuntukkan di bawah Perintah Am 27 dan 28 Bab C (Cuti) Tahun 1974 sebagai Cuti Sakit tambahan bergaji penuh kepada pegawai yang tercedera semasa bertugas. Kemudahan ini diluluskan oleh Kuasa Tertentu berdasarkan perakuan Lembaga Perubatan setelah kelayakan Cuti Sakit bergaji penuh sebanyak 180 hari habis digunakan.",
+"u": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Kemudahan-Cuti/231/"
+},
+{
+"id": "sr5-5.6.1",
+"s": "sr5",
+"ruj": "Ceraian SR.5.6.1",
+"taj": "Cuti Gantian",
+"teks": "3. Pelaksanaan kemudahan ini adalah seperti yang berikut: (i) Cuti Gantian diberikan kepada pegawai yang diarahkan menjalankan tugas lebih masa pada hari bekerja biasa, hari rehat mingguan, hari kelepasan mingguan atau hari kelepasan am tetapi tidak berkelayakan mendapat bayaran lebih masa atau sebarang bayaran khas lain; (ii) Cuti Gantian yang boleh diluluskan adalah sama banyak dengan masa dipanggil bertugas lebih masa iaitu 9 jam kerja lebih masa boleh diberi satu (1) hari Cuti Gantian; (iii) Cuti Gantian boleh digunakan dalam tempoh enam (6) bulan dari tarikh kelulusan Ketua Jabatan dan tidak tertakluk kepada tahun semasa; dan (iv) Cuti Gantian hendaklah diluluskan oleh Ketua Jabatan.",
+"u": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Kemudahan-Cuti/265/"
+},
+{
+"id": "sr5-5.7.1a",
+"s": "sr5",
+"ruj": "Ceraian SR.5.7.1",
+"taj": "CTR Kelompok: had 20 hari",
+"teks": "6. CTR Kelompok merupakan gabungan 13 CTR sedia ada dengan tujuh (7) CTR baharu. Bilangan hari CTR Kelompok adalah maksimum 20 hari setahun kalendar. Penggunaannya adalah fleksibel mengikut keperluan pegawai tertakluk kepada kelulusan Ketua Jabatan. Pegawai boleh mengambil mana-mana CTR mengikut syarat ditetapkan dan mengatur bilangan hari CTR yang diambil mengikut keperluan seperti Jadual 1.  212 Jadual 1: Pelaksanaan CTR Kelompok Bil. CTR Kelompok Kaedah Penggunaan 1. Isteri Bersalin Bilangan hari fleksibel mengikut syarat khusus Jumlah keseluruhan bilangan hari CTR Kelompok yang diambil ialah maksimum 20 hari setahun kalendar 2. Urusan Kematian Ahli Keluarga Terdekat 3. Menjaga Ahli Keluarga Sakit 4. Umrah 5. Keagamaan 6. Mengambil Peperiksaan Bilangan hari ditetapkan mengikut syarat khusus 7. Hadir Mahkamah Luar Ibu Pejabat 8. Menghadiri Aktiviti Koperasi 9. Lawatan Kebudayaan Di Luar Negeri 10. Pertandingan Musabaqah Al-Quran 11. Jurulatih Program Latihan Khidmat Negara (PLKN) 12. Aktiviti Khidmat Masyarakat 13. Sumbangan Ilmu Peringkat Antarabangsa 14. Program Pertukaran Peringkat Antarabangsa 15. Menghadiri mesyuarat/ bengkel/ seminar anjuran Pihak Pekerja MBK 16. Hari Mengundi 17. Rawatan Hemodialisis 18. Perayaan (Good Friday, Deepavali, Christmas Eve, Hari Raya Haji Kedua dan Thaipusam) 7. Syarat umum pemberian CTR Kelompok adalah seperti yang berikut: (i) bilangan hari CTR Kelompok adalah maksimum 20 hari satu (1) tahun kalendar tertakluk kepada syarat khusus di Lampiran SR.5.7.1(A); (ii) pegawai layak memohon CTR tertakluk kepada baki CTR Kelompok; (iii) tempoh cuti termasuk Hari Rehat Mingguan, Hari Kelepasan Mingguan dan Hari Kelepasan Am;  213 (iv) sekiranya pegawai memerlukan tempoh melebihi maksimum 20 hari atas sebab-sebab tertentu, maka pegawai boleh memohon untuk menggunakan kemudahan Cuti Rehat, Cuti Rehat Khas atau cuti-cuti lain yang berkelayakan; dan (v) kelulusan permohonan adalah tertakluk kepada pertimbangan Ketua Jabatan.",
+"u": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Kemudahan-Cuti/269/"
+},
+{
+"id": "sr5-5.7.1b",
+"s": "sr5",
+"ruj": "Ceraian SR.5.7.1",
+"taj": "CTR Kelompok: isteri bersalin dan kematian",
+"teks": "1. Isteri Bersalin (i) Diberikan kepada pegawai lelaki untuk membantu urusan ketika isterinya bersalin; (ii) Bermula pada tarikh isteri pegawai bersalin atau pada hari berikutnya jika isterinya bersalin selepas waktu pejabat; (iii) Masa selepas waktu pejabat juga terpakai bagi Hari Rehat Mingguan, Hari Kelepasan Mingguan dan Hari Kelepasan Am; (iv) Dihadkan kepada lima (5) kali sepanjang tempoh perkhidmatan; (v) Dipanjangkan kepada Pegawai Perkhidmatan Pendidikan yang diarah bertugas semasa cuti penggal persekolahan atau bertugas semasa penggal persekolahan; (vi) Mengemukakan salinan perakuan bersalin isterinya kepada Ketua Jabatan; dan (vii) Direkodkan dalam Buku Perkhidmatan Kerajaan (kenyataan perkhidmatan dan kenyataan cuti). Bilangan hari yang boleh diambil adalah di antara satu (1) hingga 20 hari dalam satu (1) tahun kalendar.  216 BIL. CTR KELOMPOK SYARAT KHUSUS TEMPOH 2. Urusan Kematian Ahli Keluarga Terdekat (i) Diperuntukkan kepada pegawai untuk menziarahi jenazah dan membantu urusan berkaitan dengan ahli keluarga terdekat; (ii) Boleh digunakan bagi urusan pengebumian jenazah ahli keluarga terdekat itu dan untuk membantu waris-waris jenazah tersebut untuk urusan-urusan lain yang berkaitan; (iii) Ahli keluarga terdekat adalah suami, isteri, ibu kandung atau ibu angkat, bapa kandung atau bapa angkat, ibu mentua, bapa mentua, anak kandung, anak angkat yang sah di sisi undang-undang, anak angkat de facto, anak pelihara, adik-beradik, nenek dan datuk kepada pegawai; (iv) Bagi maksud kemudahan yang diperuntukkan untuk urusan kematian ibu mentua atau bapa mentua, kemudahan ini adalah terhad bagi seorang ibu mentua dan seorang bapa mentua sahaja sepanjang tempoh perkhidmatan Kerajaan; (v) Bermula pada tarikh kematian ahli keluarga terdekat atau pada hari berikutnya jika ahli keluarga berkenaan meninggal dunia selepas waktu pejabat; Bilangan hari yang boleh diambil adalah di antara satu (1) hingga 20 hari satu dalam (1) tahun kalendar.",
+"u": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Kemudahan-Cuti/273/"
+},
+{
+"id": "sr5-5.7.1c",
+"s": "sr5",
+"ruj": "Ceraian SR.5.7.1",
+"taj": "CTR Kelompok: senarai urusan",
+"teks": "Jadual 1: Pelaksanaan CTR Kelompok Bil. CTR Kelompok Kaedah Penggunaan 1. Isteri Bersalin Bilangan hari fleksibel mengikut syarat khusus Jumlah keseluruhan bilangan hari CTR Kelompok yang diambil ialah maksimum 20 hari setahun kalendar 2. Urusan Kematian Ahli Keluarga Terdekat 3. Menjaga Ahli Keluarga Sakit 4. Umrah 5. Keagamaan 6. Mengambil Peperiksaan Bilangan hari ditetapkan mengikut syarat khusus 7. Hadir Mahkamah Luar Ibu Pejabat 8. Menghadiri Aktiviti Koperasi 9. Lawatan Kebudayaan Di Luar Negeri 10. Pertandingan Musabaqah Al-Quran 11. Jurulatih Program Latihan Khidmat Negara (PLKN) 12. Aktiviti Khidmat Masyarakat 13. Sumbangan Ilmu Peringkat Antarabangsa 14. Program Pertukaran Peringkat Antarabangsa 15. Menghadiri mesyuarat/ bengkel/ seminar anjuran Pihak Pekerja MBK 16. Hari Mengundi 17. Rawatan Hemodialisis 18. Perayaan (Good Friday, Deepavali, Christmas Eve, Hari Raya Haji Kedua dan Thaipusam)",
+"u": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Kemudahan-Cuti/270/"
+},
+{
+"id": "sr4-4.1.1",
+"s": "sr4",
+"ruj": "Ceraian SR.4.1.1",
+"taj": "Waktu Bekerja Fleksi",
+"teks": "5. Dengan pelaksanaan WBF ini, waktu pejabat adalah bermula dari pukul 7.30 pagi hingga 6.00 petang kecuali pada hari Khamis di negeri Kedah, Kelantan dan Terengganu iaitu bermula dari pukul 7.30 pagi hingga 4.30 petang. Hari dan tempoh waktu bekerja sehari adalah seperti di Jadual 1 berikut: Jadual 1: Hari dan Tempoh Waktu Bekerja Negeri Hari Waktu Masuk (pagi) Waktu Pulang (petang) Tempoh Waktu Bekerja Sehari Perlis, Pulau Pinang, Perak, Selangor, Negeri Sembilan, Melaka, Pahang, Johor, Sabah, Sarawak dan Wilayah Persekutuan (Kuala Lumpur, Putrajaya dan Labuan) Isnin hingga Jumaat 7.30 - 9.00 4.30 - 6.00 9 jam Kedah, Kelantan dan Terengganu Ahad hingga Rabu 7.30 - 9.00 4.30 - 6.00 9 jam Khamis 7.30 - 9.00 3.00 – 4.30 7 jam 30 minit",
+"u": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Waktu-Bekerja/14/"
+},
+{
+"id": "sr4-4.1.2",
+"s": "sr4",
+"ruj": "Ceraian SR.4.1.2",
+"taj": "Bekerja Dari Rumah",
+"teks": "6. Pegawai boleh dipertimbangkan untuk BDR berdasarkan syarat-syarat dan peraturan yang ditetapkan dalam Pekeliling Perkhidmatan ini. 7. BDR memperuntukkan pegawai melaksanakan tugas hakiki atau tugas-tugas rasmi lain dari Rumah pada hari bekerjanya sama ada secara sepenuh hari atau separuh hari bagi sesuatu tempoh, mengikut kesesuaian tertakluk kepada kepentingan perkhidmatan awam dan diambil kira sebagai hadir bertugas. PRINSIP PELAKSANAAN BDR 8. Pegawai boleh BDR apabila: (i) mendapat arahan daripada Kerajaan; (ii) mendapat arahan atau kebenaran daripada Ketua Jabatan; dan (iii) membuat permohonan dan mendapat kelulusan daripada Ketua Jabatan.",
+"u": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Waktu-Bekerja/33/"
+},
+{
+"id": "sr4-4.2.1",
+"s": "sr4",
+"ruj": "Ceraian SR.4.2.1",
+"taj": "Pulang awal satu jam ketika mengandung",
+"teks": "5. Pelaksanaan umum kemudahan ini adalah seperti berikut: (i) kemudahan ini diperuntukkan kepada semua pegawai Perkhidmatan Awam lantikan tetap dan kontrak (contract of service); (ii) pegawai wanita yang mengandung lima bulan dan ke atas boleh dibenarkan menggunakan kemudahan ini; (iii) pegawai boleh dibenarkan menggunakan kemudahan ini pada bila-bila masa, bermula apabila pegawai wanita mengandung lima bulan dan ke atas; (iv) kemudahan ini akan tamat sehari selepas tarikh akhir yang diluluskan atau pada tarikh mulanya Cuti Bersalin, mengikut mana yang terdahulu; dan (v) penggunaan kemudahan ini adalah berdasarkan permohonan pegawai dan kelulusan Ketua Jabatan.",
+"u": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Waktu-Bekerja/90/"
+},
+{
+"id": "sr4-4.2.2",
+"s": "sr4",
+"ruj": "Ceraian SR.4.2.2",
+"taj": "Meninggalkan pejabat dalam waktu bekerja",
+"teks": "a) pegawai hendaklah mendapatkan kelulusan daripada Pegawai Penyelia terlebih dahulu sebelum meninggalkan pejabat dalam waktu bekerja dengan menggunakan borang seperti di Lembaran SR.4.2.2(A) atau melalui aplikasi elektronik (contoh: aplikasi Human Resource Management Information System [HRMIS]). b) kebenaran untuk meninggalkan pejabat ini boleh diberi bagi tujuan menyelesaikan urusan persendirian pegawai yang terpaksa dilakukan dalam waktu bekerja. Pegawai hendaklah memberi keutamaan kepada tugas dan tanggungjawabnya sekiranya urusan persendirian tersebut boleh diselesaikan menerusi perkhidmatan atas talian atau perkhidmatan yang disediakan di luar waktu bekerja; c) Pegawai Penyelia hendaklah menggunakan budi bicaranya untuk memberi kebenaran kepada pegawai meninggalkan pejabat dalam waktu bekerja bagi urusan persendirian setelah mengambil kira kepentingan perkhidmatan; d) tempoh maksimum yang dibenarkan untuk tujuan meninggalkan pejabat dalam waktu bekerja hendaklah tidak melebihi 4 jam sehari atau separuh daripada waktu bekerja sehari (tidak termasuk waktu rehat), mana yang lebih rendah.",
+"u": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Waktu-Bekerja/98/"
+},
+{
+"id": "sr4-4.3.1a",
+"s": "sr4",
+"ruj": "Ceraian SR.4.3.1",
+"taj": "Siapa layak Elaun Lebih Masa",
+"teks": "9. Pegawai yang diarah kerja lebih masa adalah layak dipertimbangkan ELM kecuali pegawai seperti di Jadual 1 berikut: Jadual 1: Tidak Layak Dipertimbangkan ELM Bil. Perkara a. Pegawai Kumpulan Pengurusan Tertinggi; b. Pegawai Kumpulan Pengurusan dan Profesional; c. Angkatan Tentera Malaysia; d. Polis Diraja Malaysia; e. Pegawai Penguat kuasa Maritim; f. Pegawai Penjara; g. Pegawai Bomba; h. Pegawai Perkhidmatan Pendidikan Kumpulan Pelaksana yang mengajar di sekolah atau institusi pendidikan yang menikmati Cuti Rehat Khas; i. Pegawai yang Bekerja Dari Rumah (BDR); j. Pegawai yang menjadi peserta kursus/ seminar/ perhimpunan/ perarakan/ perbarisan dan seumpamanya; dan k. Pegawai yang telah diberi Cuti Gantian atau diberi Bayaran Khas Lain untuk kerja lebih masanya.",
+"u": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Waktu-Bekerja/116/"
+},
+{
+"id": "sr4-4.3.1b",
+"s": "sr4",
+"ruj": "Ceraian SR.4.3.1",
+"taj": "Formula dan pekali Elaun Lebih Masa",
+"teks": "12. Kadar bayaran ELM adalah mengikut formula seperti berikut: Gaji Pokok x 12 bulan x Pekali x Jumlah Jam KLM 313 hari x 8 jam 13. Pekali bayaran ELM adalah mengikut jenis Kerja Lebih Masa dengan kadar seperti berikut:  111 Bil. Jenis PEKALI Hari Bekerja Biasa Hari Rehat Biasa Hari Kelepasan 1. Kerja Siang 1 ⅛ kali 1 ¼ kali *1 ¾ kali 2. Kerja Malam 1 ¼ kali 1 ½ kali *2 kali",
+"u": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Waktu-Bekerja/117/"
+},
+{
+"id": "sr4-4.4.1",
+"s": "sr4",
+"ruj": "Ceraian SR.4.4.1",
+"taj": "Waktu Bekerja Syif",
+"teks": "7. Pelaksanaan bagi Waktu Bekerja Syif adalah mengikut syarat-syarat seperti berikut: (i) jumlah jam bekerja seminggu adalah 45 jam termasuk waktu rehat; (ii) sekiranya jumlah jam bekerja adalah kurang 45 jam seminggu, maka pengiraan 45 jam secara purata selama empat (4) minggu berturutan boleh diambil kira; (iii) sekiranya, jumlah purata jam bekerja bagi tempoh empat (4) minggu berturutan melebihi 45 jam, tempoh jam yang lebih itu hendaklah dianggap sebagai kerja lebih masa. Ini kerana pegawai telah bekerja melebihi jumlah jam bekerja yang ditetapkan oleh Kerajaan; (iv) jumlah jam bekerja sehari adalah di antara lapan (8) jam hingga 12 jam termasuk satu (1) jam rehat dalam tempoh waktu bekerja tersebut; (v) Ketua Jabatan dibenarkan untuk menyusun giliran hari bekerja antara empat (4) hari hingga enam (6) hari seminggu tertakluk kepada jumlah jam bekerja seminggu dipatuhi. Seminggu ialah tempoh tujuh (7) hari yang berterusan bermula pada hari Isnin; (vi) pegawai juga hendaklah diberikan minimum satu (1) hari rehat atau maksimum tiga (3) hari rehat dalam seminggu tertakluk kepada penyusunan giliran jadual bertugas.",
+"u": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Waktu-Bekerja/171/"
+},
+{
+"id": "sspa-43",
+"s": "sspa",
+"ruj": "Perenggan 43",
+"taj": "Gaji Permulaan Terendah",
+"teks": "Susulan penetapan kelayakan masuk minimum dalam perkhidmatan awam di bawah SSPA adalah SPM atau setaraf, GPT ditambah baik kepada RM1,500 sebulan bagi pegawai di Gred 1."
+}
+]
+}

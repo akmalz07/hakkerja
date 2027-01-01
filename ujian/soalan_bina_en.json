@@ -1,0 +1,406 @@
+{
+"bahasa": "en",
+"nota": "Set pembangunan Bahasa Inggeris, ditulis oleh pembina projek",
+"soalan": [
+[
+"how long notice do i need to give before leaving my job",
+"sm",
+"notis"
+],
+[
+"contract does not mention notice, how many weeks",
+"sm",
+"notis"
+],
+[
+"worked 3 years, what notice should the company give me",
+"sm",
+"notis"
+],
+[
+"i want to leave today without serving notice",
+"sm",
+"tanpa-notis"
+],
+[
+"salary in lieu of notice how does it work",
+"sm",
+"tanpa-notis"
+],
+[
+"can they terminate me on the spot for misconduct",
+"sm",
+"buang-kerja"
+],
+[
+"accused of stealing and dismissed with no inquiry",
+"sm",
+"buang-kerja"
+],
+[
+"wrongfully terminated, where do i appeal",
+"sm",
+"tak-adil"
+],
+[
+"time limit for unfair dismissal claim",
+"sm",
+"tak-adil"
+],
+[
+"suspended for two weeks, is it half pay",
+"sm",
+"gantung"
+],
+[
+"how long do i have to reply to a show cause letter",
+"sm",
+"tunjuk-sebab"
+],
+[
+"what punishments can a disciplinary board give",
+"sm",
+"tunjuk-sebab"
+],
+[
+"i did not turn up for three days, what can happen",
+"sm",
+"ponteng"
+],
+[
+"how is retrenchment benefit calculated",
+"sm",
+"retrench"
+],
+[
+"company closing down, do we get anything",
+"sm",
+"retrench"
+],
+[
+"can probation be extended to one year",
+"sm",
+"percubaan"
+],
+[
+"no black and white from my employer",
+"sm",
+"kontrak"
+],
+[
+"i earn RM5,500, am i covered by the employment act",
+"sm",
+"siapa"
+],
+[
+"are foreign workers protected",
+"sm",
+"siapa"
+],
+[
+"boss says no unions allowed",
+"sm",
+"kesatuan"
+],
+[
+"can a teacher sell insurance on the side",
+"sm",
+"kerja-luar"
+],
+[
+"posted about the ministry on twitter, can i get in trouble",
+"sm",
+"media-sosial"
+],
+[
+"salary is always late, what is the deadline",
+"sm",
+"gaji-lewat"
+],
+[
+"my employer has not paid me since october",
+"sm",
+"gaji-lewat"
+],
+[
+"is RM1,600 a month below the minimum wage",
+"sm",
+"gaji-minimum"
+],
+[
+"cashier shortage deducted from my salary",
+"sm",
+"potongan"
+],
+[
+"can they deduct for uniform",
+"sm",
+"potongan"
+],
+[
+"when do i get my last paycheck after resigning",
+"sm",
+"gaji-akhir"
+],
+[
+"i work 50 hours a week is that ok",
+"sm",
+"waktu-kerja"
+],
+[
+"do i get a lunch break",
+"sm",
+"waktu-kerja"
+],
+[
+"12 hour night shift rules",
+"sm",
+"syif"
+],
+[
+"overtime rate on a normal working day",
+"sm",
+"lebih-masa"
+],
+[
+"salary RM4,500, do i still get OT",
+"sm",
+"lebih-masa"
+],
+[
+"forced to work 7 days a week",
+"sm",
+"hari-rehat"
+],
+[
+"how much extra for working on my off day",
+"sm",
+"hari-rehat"
+],
+[
+"can i request hybrid work",
+"sm",
+"fleksi"
+],
+[
+"how long does the employer have to answer a flexible work request",
+"sm",
+"fleksi"
+],
+[
+"can i go to the bank for an hour during office hours",
+"sm",
+"keluar-pejabat"
+],
+[
+"annual leave after 5 years of service",
+"sm",
+"cuti-tahunan"
+],
+[
+"how many vacation days for new staff",
+"sm",
+"cuti-tahunan"
+],
+[
+"does unused annual leave get forfeited",
+"sm",
+"bawa-cuti"
+],
+[
+"cash out my leave balance",
+"sm",
+"bawa-cuti"
+],
+[
+"how many sick days do i get",
+"sm",
+"cuti-sakit"
+],
+[
+"hospitalisation leave how many days",
+"sm",
+"cuti-sakit"
+],
+[
+"used up all my sick leave because of cancer",
+"sm",
+"sakit-panjang"
+],
+[
+"i broke my leg at work",
+"sm",
+"sakit-panjang"
+],
+[
+"maternity leave how many days",
+"sm",
+"bersalin"
+],
+[
+"am i paid during maternity if i just joined",
+"sm",
+"bersalin"
+],
+[
+"they want to terminate me because i am pregnant",
+"sm",
+"mengandung"
+],
+[
+"paternity leave for my third child",
+"sm",
+"cuti-bapa"
+],
+[
+"husband leave when wife delivers",
+"sm",
+"cuti-bapa"
+],
+[
+"grandmother passed away, can i take leave",
+"sm",
+"kematian"
+],
+[
+"need time to look after my sick father",
+"sm",
+"jaga-keluarga"
+],
+[
+"can i take a year off to raise my child",
+"sm",
+"jaga-anak"
+],
+[
+"going for hajj next year, is it paid",
+"sm",
+"haji-umrah"
+],
+[
+"leave for sitting an exam as a government officer",
+"sm",
+"ctr-lain"
+],
+[
+"called as a court witness",
+"sm",
+"ctr-lain"
+],
+[
+"boss gives a replacement day instead of overtime pay",
+"sm",
+"cuti-gantian"
+],
+[
+"is chinese new year compulsory holiday",
+"sm",
+"cuti-umum"
+],
+[
+"public holiday on my rest day",
+"sm",
+"cuti-umum"
+],
+[
+"working on christmas, how much am i paid",
+"sm",
+"kerja-cuti-umum"
+],
+[
+"supervisor keeps sending dirty jokes",
+"sm",
+"gangguan-seksual"
+],
+[
+"how to report sexual harassment",
+"sm",
+"gangguan-seksual"
+],
+[
+"paid less than my colleagues because of my religion",
+"sm",
+"diskriminasi"
+],
+[
+"where is the labour office and how do i complain",
+"sm",
+"aduan"
+],
+[
+"how to claim unpaid money from employer",
+"sm",
+"aduan"
+],
+[
+"employer keeps us locked in the hostel",
+"sm",
+"kerja-paksa"
+],
+[
+"they threaten us so we cannot leave",
+"sm",
+"kerja-paksa"
+],
+[
+"how do i withdraw my EPF",
+"sm",
+null
+],
+[
+"what is the best laptop",
+"sm",
+null
+],
+[
+"how to apply for a work permit",
+"sm",
+null
+],
+[
+"when will i receive my pension",
+"sm",
+null
+],
+[
+"income tax relief for parents",
+"sm",
+null
+],
+[
+"my landlord kept my deposit",
+"sm",
+null
+],
+[
+"how do i renew my passport",
+"sm",
+null
+],
+[
+"recipe for nasi lemak",
+"sm",
+null
+],
+[
+"can i get SOCSO for my knee",
+"sm",
+null
+],
+[
+"who won the football match",
+"sm",
+null
+],
+[
+"how to divorce in malaysia",
+"sm",
+null
+],
+[
+"house loan interest rate",
+"sm",
+null
+]
+]
+}

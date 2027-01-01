@@ -1,0 +1,117 @@
+{
+ "tarikh": "2027-01-01",
+ "pertama": {
+  "nota": "Larian pertama dengan enjin yang dibekukan sebelum soalan bebas dilihat oleh enjin",
+  "n": 85,
+  "kaedah": [
+   {
+    "n": "Carian kata kunci (BM25)",
+    "h1": 69,
+    "h3": 76
+   },
+   {
+    "n": "Gabungan kedua-duanya",
+    "h1": 60,
+    "h3": 71
+   },
+   {
+    "n": "Model makna (multilingual-e5-small)",
+    "h1": 49,
+    "h3": 63
+   }
+  ],
+  "sumber": [
+   {
+    "n": "FAQ JPA, cuti",
+    "k": "kj",
+    "jum": 20,
+    "h1": 14,
+    "h3": 15
+   },
+   {
+    "n": "FAQ JPA, Cuti Tanpa Rekod",
+    "k": "kj",
+    "jum": 19,
+    "h1": 19,
+    "h3": 19
+   },
+   {
+    "n": "FAQ JPA, waktu bekerja",
+    "k": "kj",
+    "jum": 28,
+    "h1": 25,
+    "h3": 25
+   },
+   {
+    "n": "FAQ firma guaman",
+    "k": "sm",
+    "jum": 18,
+    "h1": 11,
+    "h3": 17
+   }
+  ],
+  "luar": {
+   "n": 36,
+   "tolak": 35
+  },
+  "ragu": 54
+ },
+ "selepas": {
+  "nota": "Selepas dibaiki dengan melihat kesilapan larian pertama, jadi bukan lagi ujian bebas",
+  "n": 119,
+  "h1": 105,
+  "h3": 118,
+  "luar": {
+   "n": 2,
+   "tolak": 2
+  }
+ },
+ "bina": {
+  "n": 86,
+  "h1": 76,
+  "h3": 85,
+  "luar": {
+   "n": 16,
+   "tolak": 13
+  }
+ },
+ "inggeris": {
+  "pertama": {
+   "nota": "Larian pertama carian Bahasa Inggeris, enjin dibekukan dahulu. Semua soalan tentang sektor swasta.",
+   "n": 46,
+   "h1": 33,
+   "h3": 39,
+   "luar": {
+    "n": 18,
+    "tolak": 11
+   },
+   "ragu": 13
+  },
+  "selepas": {
+   "nota": "Selepas dibaiki, bukan lagi ujian bebas",
+   "n": 46,
+   "h1": 42,
+   "h3": 45,
+   "luar": {
+    "n": 18,
+    "tolak": 9
+   }
+  },
+  "bina": {
+   "n": 68,
+   "h1": 61,
+   "h3": 66,
+   "luar": {
+    "n": 12,
+    "tolak": 12
+   }
+  },
+  "sumber": [
+   "JustLogin",
+   "DNH",
+   "MahWengKwai",
+   "Jobstreet",
+   "Kaizen CPA"
+  ]
+ }
+}

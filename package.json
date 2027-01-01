@@ -1,0 +1,8 @@
+{
+  "name": "hakkerja",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Pembantu hak pekerja Malaysia untuk sektor swasta dan Kerajaan, dengan petikan undang-undang yang disemak",
+  "scripts": { "test": "node --test ujian/uji.js", "start": "python3 -m http.server 8000", "nilai": "node ujian/nilai.js ujian/soalan_bina.json --salah" }
+}
